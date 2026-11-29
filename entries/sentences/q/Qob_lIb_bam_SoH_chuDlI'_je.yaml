@@ -7,15 +7,8 @@ entry:
   status: canonical
   section: extra
   definition: You and your people are in danger.
-  notes: The expected prefix on {bam:v} is {bo-:v:pref}, since the subject is plural
-    and second-person. However, occasionally and under certain circumstances, in a
-    sentence with a compound second- and third-person subject, a non-prefixed verb
-    is used. There is scant evidence that this usage is becoming more widespread in
-    casual speech, and perhaps Uhura was speaking informally or idiomatically. This
-    sentence shouldn't be taken as textbook Klingon, but might be an example of colloquial
-    Klingon.[2]
-  hidden_notes: Possibly {bo-:v:pref} was mixed up with {lI-:v:pref} during filming
-    or editing, which forced {lIb:v} to be created.
+  notes: The expected prefix on {bam:v} is {bo-:v:pref}, since the subject is plural and second-person. However, occasionally and under certain circumstances, in a sentence with a compound second- and third-person subject, a non-prefixed verb is used. There is scant evidence that this usage is becoming more widespread in casual speech, and perhaps Uhura was speaking informally or idiomatically. This sentence shouldn't be taken as textbook Klingon, but might be an example of colloquial Klingon.[2]
+  hidden_notes: Possibly {bo-:v:pref} was mixed up with {lI-:v:pref} during filming or editing, which forced {lIb:v} to be created.
   components: '{Qob:n}, {lIb:v}, {bam:v}, {SoH:n}, {chuD:n}, {-lI'':n}, {je:conj}'
   sources:
     raw: '[1] {Star Trek Into Darkness:src}, [2] {KLI mailing list 2020.05.22:src}'
@@ -40,3 +33,6 @@ entry:
       definition: Sinä ja väkesi olette välittömässä vaarassa.
     fr:
       definition: Vous et votre peuple êtes en danger.
+    it:
+      definition: Tu e la tua gente siete in pericolo.
+      notes: Il prefisso previsto su {bam:v} e' {bo-:v:pref}, poiche' il soggetto e' plurale e di seconda persona. Tuttavia, occasionalmente e in certe circostanze, in una frase con soggetto composto di seconda e terza persona, si usa un verbo senza prefisso. Ci sono scarse prove che questo uso si stia diffondendo nel parlato informale, e forse Uhura parlava in modo informale o idiomatico. Questa frase non va presa come Klingon da manuale, ma potrebbe essere un esempio di Klingon colloquiale.[2]

@@ -30,7 +30,7 @@ from index_loader import load_index, slug_to_id, slug_to_file, entry_sort_key, e
 # ==============================================================================
 
 # Languages in XML column order
-LANGUAGES = ['de', 'fa', 'sv', 'ru', 'zh_HK', 'pt', 'fi', 'fr']
+LANGUAGES = ['de', 'fa', 'sv', 'ru', 'zh_HK', 'pt', 'fi', 'fr', 'it']
 
 # Klingon letter to file mapping
 LETTER_TO_FILE = {
