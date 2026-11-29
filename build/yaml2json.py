@@ -24,7 +24,7 @@ from index_loader import load_index, slug_to_id, entry_sort_key
 # Constants - Must match xml2json.py exactly
 # ==============================================================================
 
-LANGUAGES = ['de', 'fa', 'sv', 'ru', 'zh_HK', 'pt', 'fi', 'fr']
+LANGUAGES = ['de', 'fa', 'sv', 'ru', 'zh_HK', 'pt', 'fi', 'fr', 'it']
 
 LOCALES = OrderedDict([
     ('de', 'Deutsch'),
@@ -36,6 +36,7 @@ LOCALES = OrderedDict([
     ('pt', 'Português'),
     ('fi', 'Suomi'),
     ('fr', 'Français'),
+    ('it', 'Italiano'),
 ])
 
 SUPPORTED_LOCALES = ['de', 'en', 'sv']

@@ -29,11 +29,8 @@ entries:
     ▶ {ghaH:n}/{''oH:n}/{chaH:n}/{bIH:n}:{pagh:n:1h,nolink} = {0:v:pref}
 
 
-    The imperative verb prefix when {pagh:n:1h,nolink} is the object is {yI-:v:pref}
-    if the command is given to a single person, and {pe-:v:pref} if it is given to
-    multiple people.'
-  hidden_notes: This was defined as "nothing, none" in {TKD:src} and as "no one" in
-    {KGT:src}.
+    The imperative verb prefix when {pagh:n:1h,nolink} is the object is {yI-:v:pref} if the command is given to a single person, and {pe-:v:pref} if it is given to multiple people.'
+  hidden_notes: This was defined as "nothing, none" in {TKD:src} and as "no one" in {KGT:src}.
   search_tags: nobody
   sources:
     raw: '[1] {TKD:src}, [2] {KGT:src}'
@@ -49,8 +46,7 @@ entries:
       definition: ingenting, inget, ingen
     ru:
       definition: ничего, ничто, ноль, никто, ни один
-      notes: 'Глагольные префиксы, когда {pagh:n:1h,nolink} является объектом (т.е,
-        объект отсутствует):
+      notes: 'Глагольные префиксы, когда {pagh:n:1h,nolink} является объектом (т.е, объект отсутствует):
 
         ▶ {jIH:n:1h}:{pagh:n:1h,nolink} = {jI-:v:pref}
 
@@ -63,9 +59,7 @@ entries:
         ▶ {ghaH:n}/{''oH:n}/{chaH:n}/{bIH:n}:{pagh:n:1h,nolink} = {0:v:pref}
 
 
-        Глагольный префикс повелительного наклонения, когда {pagh:n:1h,nolink} является
-        объектом {yI-:v:pref}, есл команда отдана одному лицу, и {pe-:v:pref}, если
-        команда отдана множеству лиц.'
+        Глагольный префикс повелительного наклонения, когда {pagh:n:1h,nolink} является объектом {yI-:v:pref}, есл команда отдана одному лицу, и {pe-:v:pref}, если команда отдана множеству лиц.'
     zh_HK:
       definition: 沒有、無、沒有人
     pt:
@@ -74,6 +68,22 @@ entries:
       definition: ei mitään, ei kukaan
     fr:
       definition: rien, aucun, personne
+    it:
+      definition: nulla, niente, nessuno
+      notes: 'Prefissi verbali quando {pagh:n:1h,nolink} e'' il complemento oggetto (cioe'' non c''e'' complemento oggetto):
+
+        ▶ {jIH:n:1h}:{pagh:n:1h,nolink} = {jI-:v:pref}
+
+        ▶ {maH:n:1h}:{pagh:n:1h,nolink} = {ma-:v:pref}
+
+        ▶ {SoH:n}:{pagh:n:1h,nolink} = {bI-:v:pref}
+
+        ▶ {tlhIH:n}:{pagh:n:1h,nolink} = {Su-:v:pref}
+
+        ▶ {ghaH:n}/{''oH:n}/{chaH:n}/{bIH:n}:{pagh:n:1h,nolink} = {0:v:pref}
+
+
+        Il prefisso verbale imperativo quando {pagh:n:1h,nolink} e'' il complemento oggetto e'' {yI-:v:pref} se il comando e'' dato a una sola persona, e {pe-:v:pref} se e'' dato a piu'' persone.'
 - entry_name: pagh
   slug: pagh_n_2
   part_of_speech: n:2,num
@@ -105,3 +115,5 @@ entries:
       definition: nolla
     fr:
       definition: zéro
+    it:
+      definition: zero
