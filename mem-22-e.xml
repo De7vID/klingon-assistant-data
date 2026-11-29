@@ -11,6 +11,7 @@
       <column name="definition_pt">a vogal {e:sen:nolink}</column>
       <column name="definition_fi">vokaali {e:sen:nolink}</column>
       <column name="definition_fr">la voyelle {e:sen:nolink}</column>
+      <column name="definition_it">la vocale {e:sen:nolink}</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -23,6 +24,7 @@
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci se réfère au son, pas à la lettre ou au glyphe.</column>
+      <column name="notes_it">Questo si riferisce al suono, non a una lettera o glifo.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -34,6 +36,7 @@
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -43,6 +46,7 @@
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KLI mailing list 2009.07.27:src}</column>
     </table>
     <table name="mem">
@@ -58,6 +62,7 @@
       <column name="definition_pt">oportunidade, chance, abertura</column>
       <column name="definition_fi">mahdollisuus, tilaisuus</column>
       <column name="definition_fr">opportunité, chance, occasion, possibilité</column>
+      <column name="definition_it">opportunità, occasione</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{jon:v}, {nargh:v:2}, {pel'aQDaj ghorpa':sen:idiom}, {'eq:v}, {paS:v}</column>
@@ -76,6 +81,9 @@ In einer klingonischen Bar ruft der Barmann ({chom:n}) {'eb Qav:n} für "letzte 
       <column name="notes_fr">On dit qu'une opportunité est capturée ({jon:v}), et si l'on rate une opportunité, on dit qu'elle se serait échappée ({nargh:v:2}).[3] "Tuer le temps" est {'ebmey jonHa':sen}.[5]
 
 Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tournée".[4]</column>
+      <column name="notes_it">Si dice che un'opportunità viene catturata ({jon:v}), e se qualcuno perde un'opportunità, si dice che sia fuggita ({nargh:v:2}).[3] "Ammazzare il tempo" si dice {'ebmey jonHa':sen}.[5]
+
+In un bar klingon, il barista ({chom:n}) grida {'eb Qav:n} per "ultimo giro".[4]</column>
       <column name="hidden_notes">This was defined as "opportunity" in {TKD:src} and as "chance, opening" in {KGT:src}.</column>
       <column name="components"></column>
       <column name="examples">
@@ -96,6 +104,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
 ▶ {jIpaSqu'mo' narghpu' qaSuchmeH 'eb.:sen:nolink} "Parce que je suis très tard, l'opportunité de te visiter s'est échappée."[3]
 ▶ {qaSuch vIneH 'ach narghpu' 'eb. jIpaSqu'.:sen:nolink} "Je veux te visiter, mais l'opportunité s'est échappée. Je suis très tard."[3]
 ▶ {qaSuchlaHbe'. jIpaSqu' vaj narghpu' 'eb.:sen:nolink} "Je ne peux pas te visiter. Je suis très tard, donc l'opportunité s'est échappée."[3]</column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -105,6 +114,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}, [2] {KGT:src}, [3] {s.e 1998.01.18:src}, [4] {CK:src}, [5] {KLI mailing list 2020.03.30:src}</column>
     </table>
         <table name="mem">
@@ -120,6 +130,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">nível de risco, chance, probabilidades</column>
           <column name="definition_fi">riskitaso, mahdollisuus, todennäköisyys</column>
           <column name="definition_fr">risque, chance</column>
+          <column name="definition_it">livello di rischio, probabilità</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">{bam:v}, {ghaytan:adv}, {chaq:adv}</column>
@@ -132,6 +143,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Littéralement "niveau d'opportunité" ou "niveau de chance." On assume que le numéro est un pourcentage sauf s'il est specifié autrement, donc {'eb patlh 20:n:nolink} signifie "chance de 20%." Si on ne l'exprime pas en pourcentage, on specifie le niveau de risque: {'eb patlh vagh loch wej:n:nolink} "niveau de risque 3 sur 5" ou "chance de 3 sur 5". L'expression avec {'eb patlh:n:nolink} est l'object de {bam:v} "faire face à", qui suit une proposition ou une autre phrase qui exprime à quoi il s'applique.[1]</column>
+          <column name="notes_it">Letteralmente "livello di opportunità" o "livello di possibilità". Si assume che il numero sia una percentuale, salvo diversa indicazione, quindi {'eb patlh 20:n:nolink} significa "20 percento di probabilità". Quando non espresso come percentuale, si specifica il livello di rischio: {'eb patlh vagh loch wej:n:nolink} "livello di rischio 3 su 5" o "probabilità 3 su 5". La frase {'eb patlh:n:nolink} è l'oggetto di {bam:v} "affrontare", e segue una proposizione o un'altra frase che spiega a cosa si applica.[1]</column>
           <column name="hidden_notes"></column>
           <column name="components">{'eb:n}, {patlh:n:1}</column>
           <column name="examples">
@@ -149,6 +161,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="examples_fr">
 ▶ {bIHeghmeH 'eb patlh 20 (vatlhvI') Dabam.:sen:nolink} Tu as une chance de 20% de mourir.[1]
 ▶ {chaq bIHegh. 'eb patlh wa' loch vagh Dabam.:sen:nolink} Peut-être tu vas mourir. La probabilité est un sur cinq.[1]</column>
+          <column name="examples_it"></column>
           <column name="search_tags">probability, risk</column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -158,6 +171,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Saarbrücken qepHom'a' 2025:src}</column>
         </table>
         <table name="mem">
@@ -173,6 +187,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">última chamada</column>
           <column name="definition_fi">viimeinen kuulutus, viimeiset hetket (tilata)</column>
           <column name="definition_fr">dernière tournée, dernier service</column>
+          <column name="definition_it">ultimo giro</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also"></column>
@@ -185,6 +200,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Ceci est crié par le barman ({chom:n}) dans un bar ({tach:n}) klingon avant qu'on arrête le service des boissons alcooliques.</column>
+          <column name="notes_it">Questo viene gridato dal barista ({chom:n}) in un bar klingon ({tach:n}) prima che si smetta di servire bevande alcoliche.</column>
           <column name="hidden_notes"></column>
           <column name="components">{'eb:n}, {Qav:v}</column>
           <column name="examples"></column>
@@ -196,6 +212,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -205,6 +222,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {CK:src}</column>
         </table>
         <table name="mem">
@@ -220,6 +238,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">matar o tempo</column>
           <column name="definition_fi">tappaa aikaa</column>
           <column name="definition_fr">tuer le temps</column>
+          <column name="definition_it">ammazzare il tempo</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">
@@ -233,6 +252,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Ceci signifie littéralement "relâcher (ou dé-capturer) des opportunités".</column>
+          <column name="notes_it">Significa letteralmente "rilasciare (o liberare) le opportunita'".</column>
           <column name="hidden_notes"></column>
           <column name="components">{'eb:n}, {-mey:n}, {jonHa':v}</column>
           <column name="examples"></column>
@@ -244,6 +264,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -253,6 +274,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {KLI mailing list 2020.03.30:src}</column>
         </table>
     <table name="mem">
@@ -268,6 +290,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="definition_pt">berílio</column>
       <column name="definition_fi">beryllium</column>
       <column name="definition_fr">béryllium</column>
+      <column name="definition_it">berillio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -280,6 +303,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est le quatrième élément du tableau périodique.</column>
+      <column name="notes_it">Questo è il quarto elemento della tavola periodica.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -291,6 +315,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -300,6 +325,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 32 (2025):src}</column>
     </table>
     <table name="mem">
@@ -315,6 +341,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="definition_pt">aparelho para destilar {HIq:n}</column>
       <column name="definition_fi">{HIq:n}in tislauslaite</column>
       <column name="definition_fr">appareil pour distiller {HIq:n}</column>
+      <column name="definition_it">apparecchio per distillare {HIq:n}</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{'ebHIv pa':n}, {'ebHIv qach:n}</column>
@@ -327,6 +354,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est l'appareil, qui s'utilise pour distiller des mixtures différentes pour donner des formes acceptables de {HIq:n}.[1]</column>
+      <column name="notes_it">Questo è l'apparecchio usato per distillare vari composti in una forma accettabile di {HIq:n}.[1]</column>
       <column name="hidden_notes">To not move ({vIHbe':sen@@vIH:v, -be':v}) is to be "still" (which is also a noun referring to an apparatus for distilling alcohol).</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -338,6 +366,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -347,6 +376,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2020:src}</column>
     </table>
         <table name="mem">
@@ -362,6 +392,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">destilaria (sala)</column>
           <column name="definition_fi">tislaamo (huone)</column>
           <column name="definition_fr">distillerie (salle)</column>
+          <column name="definition_it">distilleria (stanza)</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">{'ebHIv qach:n}</column>
@@ -374,6 +405,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr"></column>
+          <column name="notes_it"></column>
           <column name="hidden_notes"></column>
           <column name="components">{'ebHIv:n}, {pa':n:1}</column>
           <column name="examples"></column>
@@ -385,6 +417,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -394,6 +427,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Saarbrücken qepHom'a' 2020:src}</column>
         </table>
         <table name="mem">
@@ -409,6 +443,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">destilaria (edifício)</column>
           <column name="definition_fi">tislaamo (rakennus)</column>
           <column name="definition_fr">distillerie (bâtiment)</column>
+          <column name="definition_it">distilleria (edificio)</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">{'ebHIv pa':n}</column>
@@ -421,6 +456,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr"></column>
+          <column name="notes_it"></column>
           <column name="hidden_notes"></column>
           <column name="components">{'ebHIv:n}, {qach:n}</column>
           <column name="examples"></column>
@@ -432,6 +468,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -441,6 +478,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Saarbrücken qepHom'a' 2020:src}</column>
         </table>
     <table name="mem">
@@ -456,6 +494,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="definition_pt">cloro</column>
       <column name="definition_fi">kloori</column>
       <column name="definition_fr">chlore</column>
+      <column name="definition_it">cloro</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -468,6 +507,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est le 17e élément du tableau périodique.</column>
+      <column name="notes_it">Questo è il 17° elemento della tavola periodica.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -479,6 +519,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -488,6 +529,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 32 (2025):src}</column>
     </table>
     <table name="mem">
@@ -503,6 +545,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="definition_pt">clímax (sexual)</column>
       <column name="definition_fi">orgasmi</column>
       <column name="definition_fr">orgasme (sexuel)</column>
+      <column name="definition_it">climax (sessuale)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{ghuch:v}</column>
@@ -515,6 +558,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Il y a aussi un mot familier, {HutmaH:n:2}, littéralement "quatre-vingt-dix", utilisé dans la locution familière {HutmaH chav:sen@@HutmaH:n:2, chav:v}.[1]</column>
+      <column name="notes_it">Esiste anche un termine gergale, {HutmaH:n:2}, letteralmente "novanta", usato nell'espressione gergale {HutmaH chav:sen@@HutmaH:n:2, chav:v}.[1]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -526,6 +570,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">orgasm</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -535,6 +580,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {cha' monmey:src} ({Saarbrücken qepHom'a' 2020:src})</column>
     </table>
     <table name="mem">
@@ -550,6 +596,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="definition_pt">brigadeiro</column>
       <column name="definition_fi">prikaatikenraali</column>
       <column name="definition_fr">brigadier</column>
+      <column name="definition_it">brigadiere</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -562,6 +609,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä on upseeriston ({yaS:n:1h}) neljänneksi korkein sotilasarvo.[2]</column>
       <column name="notes_fr">Ceci est le 4e rang des {yaS:n:1h}.[2]</column>
+      <column name="notes_it">Questo è il quarto grado dei {yaS:n:1h}.[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -573,6 +621,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -582,6 +631,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA:src}, [2] {KGT p.52:src}</column>
     </table>
     <table name="mem">
@@ -597,6 +647,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="definition_pt">tabuleiro</column>
       <column name="definition_fi">lauta</column>
       <column name="definition_fr">planche</column>
+      <column name="definition_it">tavola</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{'echletHom:n}</column>
@@ -609,6 +660,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -624,6 +676,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -633,6 +686,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Klingon Monopoly:src}</column>
     </table>
         <table name="mem">
@@ -648,6 +702,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">touchpad</column>
           <column name="definition_fi">kosketuslevy</column>
           <column name="definition_fr">pavé tactile, touchpad</column>
+          <column name="definition_it">touchpad</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">{nItlh 'echlet:n}, {'eQway':n}</column>
@@ -660,6 +715,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr"></column>
+          <column name="notes_it">Si riferisce a un dispositivo di input per computer.</column>
           <column name="hidden_notes"></column>
           <column name="components">{'echlet:n}, {Hab:v}</column>
           <column name="examples"></column>
@@ -671,6 +727,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de">Trackpad</column>
           <column name="search_tags_fa"></column>
@@ -680,6 +737,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr">trackpad</column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Saarbrücken qepHom'a' 2014:src}</column>
         </table>
         <table name="mem">
@@ -695,6 +753,7 @@ Dans un bar klingon, le barman ({chom:n}) crie {'eb Qav:n} pour "dernière tourn
           <column name="definition_pt">cartão</column>
           <column name="definition_fi">kortti</column>
           <column name="definition_fr">carte</column>
+          <column name="definition_it">carta</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">{nav:n}, {qoS:n}, {rIb:v}</column>
@@ -713,6 +772,9 @@ Die Farben in einem Kartenspiel heißen {Degh:n:1}.</column>
           <column name="notes_fr">Dans le Monopoly klingon, {'echletHom:n:nolink} s'utilise pour les différents types de carte dans le jeu.[1] Dans {TNK:src}, {QIn 'echletHom:n} s'utilise pour dire "carte postale".
 
 Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
+          <column name="notes_it">Nel Monopoly klingon, {'echletHom:n:nolink} si usa per i vari tipi di carte del gioco.[1] In {TNK:src}, {QIn 'echletHom:n} si usa per dire "cartolina".
+
+I semi di un mazzo di carte si chiamano {Degh:n:1}.</column>
           <column name="hidden_notes"></column>
           <column name="components">{'echlet:n}, {-Hom:n}</column>
           <column name="examples">
@@ -730,6 +792,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
           <column name="examples_fr">
 ▶ {Chance 'echletHommey Community Chest 'echletHommey je qa' quv 'echletHommey vIq 'echletHommey je:sen:nolink} "Les cartes COMBAT et HONNEUR remplacent les cartes Chance et Caisse de Communité"[1]
 ▶ {'echletHom Dopvam yIcha':sen:nolink} "Montre ce côté de la carte"[1]</column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -739,6 +802,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Klingon Monopoly:src}, [2] {TNK:src}</column>
         </table>
         <table name="mem">
@@ -754,6 +818,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
           <column name="definition_pt">deck de cartas</column>
           <column name="definition_fi">korttipakka</column>
           <column name="definition_fr">paquet de cartes, jeu de cartes</column>
+          <column name="definition_it">mazzo di carte</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also"></column>
@@ -766,6 +831,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Si les cartes sont rangées par couleur et chaque couleur est organisé en ordre de valeurs, on n'a pas seulement un {'echletHom vey:n:nolink}, mais aussi quatre {'echletHom qolmey:n@@'echletHom:n, qol:n:1h, -mey:n}.[2]</column>
+          <column name="notes_it">Se le carte fossero ordinate per seme, e all'interno di ogni seme in ordine numerico, allora non si avrebbe solo un {'echletHom vey:n:nolink}, ma anche quattro {'echletHom qolmey:n@@'echletHom:n, qol:n:1h, -mey:n}.[2]</column>
           <column name="hidden_notes"></column>
           <column name="components">{'echletHom:n}, {vey:n}</column>
           <column name="examples"></column>
@@ -777,6 +843,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -786,6 +853,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {qep'a' 25 (2018):src}, [2] {Saarbrücken qepHom'a' 2021:src}</column>
         </table>
     <table name="mem">
@@ -801,6 +869,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="definition_pt">rastejar</column>
       <column name="definition_fi">ryömiä</column>
       <column name="definition_fr">ramper, marcher à quatre pattes</column>
+      <column name="definition_it">strisciare, gattonare, camminare a quattro zampe</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{qIv:n}, {tor:v:1}, {ngov:v}</column>
@@ -813,6 +882,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -824,6 +894,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -833,6 +904,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 25 (2018):src}</column>
     </table>
     <table name="mem">
@@ -848,6 +920,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="definition_pt">uma pessoa arrogante ou altiva</column>
       <column name="definition_fi">ylimielinen tai kopea henkilö</column>
       <column name="definition_fr">une personne arrogante ou hautaine</column>
+      <column name="definition_it">una persona arrogante o altezzosa</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{mIy:v}, {votlh:v}</column>
@@ -860,6 +933,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci se réfère à une personne qui est {nguq:v}.</column>
+      <column name="notes_it">Si riferisce a una persona che è {nguq:v}.</column>
       <column name="hidden_notes">Mister Ed is a famous horse from television, and {jen:v} means "high". An arrogant person is said to be sitting on a "high horse". Since {'eD:v:1} means "crawl", perhaps this refers to a person who thinks they are high up when they are actually crawling.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -871,6 +945,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -880,6 +955,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {HQ 12.3, Sep. 2003:src}</column>
     </table>
     <table name="mem">
@@ -895,6 +971,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="definition_pt">propulsores de decolagem/pouso</column>
       <column name="definition_fi">lentoonlähtö- ja laskeutumismoottorit</column>
       <column name="definition_fr">propulseurs de décollage/atterrissage</column>
+      <column name="definition_it">propulsori di decollo/atterraggio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{chuyDaH:n}, {lolSeHcha:n}, {muDDaq 'eDSeHcha lulaQlu'bogh:n}</column>
@@ -907,6 +984,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ce mot est pluriel. Sa forme singulière est inconnue. Il semble consister des éléments {SeH:n:archaic,hyp} et {cha:n} (où un homophone), et un élément qui est ou {'eD:v:1} ou un homonyme de signification inconnue.</column>
+      <column name="notes_it">Questa parola è plurale. La sua forma singolare è sconosciuta. Sembra composta dagli elementi {SeH:n:archaic,hyp} e {cha:n} (o un loro omofono), e da un elemento che è o {'eD:v:1} o un omofono di significato ignoto.</column>
       <column name="hidden_notes">Some information was revealed about {SeH:n:archaic,hyp,nolink} at {qep'a' 27 (2020):src}.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -918,6 +996,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -927,6 +1006,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {BoP:src}, [2] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -942,6 +1022,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="definition_pt">terceiro tom da escala musical não-atônica</column>
       <column name="definition_fi">yhdeksänsävelisen musiikkiasteikon kolmas sävel</column>
       <column name="definition_fr">troisième note de la gamme musicale nonatonique</column>
+      <column name="definition_it">terza nota della scala musicale a nove toni</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -954,6 +1035,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Les tons de la gamme musicale klingonne (voir {yutlhegh:n}) sont: {yu:n:nolink}, {bIm:n}, {'egh:n}, {loS:n:2}, {vagh:n:2}, {jav:n:2}, {Soch:n:2}, {chorgh:n:2}, {yu:n:nolink}.</column>
+      <column name="notes_it">Le note della scala musicale klingon (vedi {yutlhegh:n}) sono: {yu:n:nolink}, {bIm:n}, {'egh:n}, {loS:n:2}, {vagh:n:2}, {jav:n:2}, {Soch:n:2}, {chorgh:n:2}, {yu:n:nolink}.</column>
       <column name="hidden_notes">The third tone of the musical scale is "me", and {-'egh:v:suff} is the "self" suffix.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -965,6 +1047,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -974,6 +1057,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -989,6 +1073,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="definition_pt">Atenção! Pronto!</column>
       <column name="definition_fi">Valmiina!</column>
       <column name="definition_fr">Prêt!</column>
+      <column name="definition_it">Pronto!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{SuH:excl}</column>
@@ -1001,6 +1086,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Cette expression montre, que le locuteur va donner un ordre.</column>
+      <column name="notes_it">Questa espressione indica che il parlante sta per dare un ordine.</column>
       <column name="hidden_notes">This is written "Ready!" in {TKD 5.5:src}, but as "ready" in the word lists.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1012,6 +1098,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1021,6 +1108,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -1036,6 +1124,7 @@ Les couleurs dans un jeu de cartes s'appellent {Degh:n:1}.</column>
       <column name="definition_pt">e (juntando sentenças)</column>
       <column name="definition_fi">ja (yhdistää lauseita, verbejä)</column>
       <column name="definition_fr">et (entre phrases)</column>
+      <column name="definition_it">e (tra frasi)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{qoj:conj}, {je:conj}</column>
@@ -1054,6 +1143,9 @@ Wenn mehrere Sätze verbunden werden, wird nur die letzte Konjunktion gebraucht.
       <column name="notes_fr">La conjonction {'ej:conj} n'a pas d'implications temporaires ou séquentielles.[2] Pour exprimer ces significations on utilise {ghIq:adv} ou {ngugh:adv}.
 
 Quand on relie plusieures phrases, seulement la conjonction finale est nécessaire. Voir l'exemple à {qoj:conj}.</column>
+      <column name="notes_it">La congiunzione {'ej:conj} non ha alcuna implicazione temporale o sequenziale.[2] Per esprimere questi significati si usa {ghIq:adv} oppure {ngugh:adv}.
+
+Quando si collegano più frasi, è necessaria solo la congiunzione finale. Vedere l'esempio sotto {qoj:conj}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1065,6 +1157,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1074,6 +1167,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}, [2] {s.k 1998.03.20:src}</column>
     </table>
     <table name="mem">
@@ -1089,6 +1183,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="definition_pt">a propósito, entre parênteses</column>
       <column name="definition_fi">muuten</column>
       <column name="definition_fr">d'ailleurs, au fait, entre parenthèses</column>
+      <column name="definition_it">a proposito, tra parentesi</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1101,6 +1196,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci va au commencement de la phrase. Ici est la forme complète. Dans les conversations de tous les jours, {'ej:conj} et/ou {De':n} (et même {vI-:v:pref}) sont souvent omis. Les grammariens klingons discutent si le {De'chel:adv} résultant devrait être considéré un adverbial à part entière.[1]</column>
+      <column name="notes_it">Questo va all'inizio di una frase. Questa è la forma completa. Nella conversazione quotidiana, {'ej:conj} e/o {De':n} (e perfino {vI-:v:pref}) sono spesso omessi. I grammatici klingon discutono se il risultante {De'chel:adv} debba essere considerato un avverbiale a sé stante.[1]</column>
       <column name="hidden_notes"></column>
       <column name="components">{'ej:conj}, {De':n}, {vI-:v}, {chel:v}</column>
       <column name="examples"></column>
@@ -1112,6 +1208,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1121,6 +1218,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -1136,6 +1234,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="definition_pt">nave estelar</column>
       <column name="definition_fi">tähtilaiva, tähtilaivaluokka</column>
       <column name="definition_fr">vaisseau spatial, classe de vaisseau spatial</column>
+      <column name="definition_it">astronave, classe di astronave</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1148,6 +1247,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Il est probable, que {Do':n:2,archaic,hyp} est un mot archaïque pour le mot moderne {Duj:n:1}.[1, p.20]</column>
+      <column name="notes_it">È probabile che {Do':n:2,archaic,hyp} sia una parola arcaica per il moderno {Duj:n:1}.[1, p.20]</column>
       <column name="hidden_notes"></column>
       <column name="components">{'ej:n:hyp}, {Do':n:2,archaic,hyp}</column>
       <column name="examples"></column>
@@ -1159,6 +1259,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">spaceship</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1168,6 +1269,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -1183,6 +1285,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="definition_pt">listra, faixa</column>
       <column name="definition_fi">raita</column>
       <column name="definition_fr">raie, rayure</column>
+      <column name="definition_it">striscia</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{DujtlhuQ:n}, {way:v}</column>
@@ -1195,6 +1298,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">"Stars ({Hov:n}) and ({je:conj}) Stripes".</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1206,6 +1310,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1215,6 +1320,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 24 (2017):src}</column>
     </table>
     <table name="mem">
@@ -1230,6 +1336,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="definition_pt">tumor</column>
       <column name="definition_fi">kasvain</column>
       <column name="definition_fr">tumeur</column>
+      <column name="definition_it">tumore</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1242,6 +1349,7 @@ Quand on relie plusieures phrases, seulement la conjonction finale est nécessai
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">{je:adv} "too" + {latlh:n} "more".
 
 The request which resulted in this word was categorised as a body part question by the requester, but it seems the word isn't a body part.</column>
@@ -1255,6 +1363,7 @@ The request which resulted in this word was categorised as a body part question 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">tumour</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1264,6 +1373,7 @@ The request which resulted in this word was categorised as a body part question 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -1279,6 +1389,7 @@ The request which resulted in this word was categorised as a body part question 
       <column name="definition_pt">infinito</column>
       <column name="definition_fi">ääretön</column>
       <column name="definition_fr">infini</column>
+      <column name="definition_it">infinito</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1291,6 +1402,7 @@ The request which resulted in this word was categorised as a body part question 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci peut s'utiliser partout, où un nombre s'utilise.[1]</column>
+      <column name="notes_it">Può essere usato ovunque si usi un numero.[1]</column>
       <column name="hidden_notes">Backwards of {Hay je:sen@@Hay:n:2, je:conj}. "To infinity and beyond" is the catchphrase of Buzz Lightyear in the Toy Story films.
 
 The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</column>
@@ -1305,6 +1417,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1314,6 +1427,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 28 (2021):src}</column>
     </table>
     <table name="mem">
@@ -1329,6 +1443,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="definition_pt">Frota Estelar</column>
       <column name="definition_fi">Tähtilaivasto</column>
       <column name="definition_fr">Starfleet</column>
+      <column name="definition_it">Flotta Stellare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1341,6 +1456,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'ej:n:hyp}, {yo':n}</column>
       <column name="examples"></column>
@@ -1352,6 +1468,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1361,6 +1478,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -1376,6 +1494,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="definition_pt">Comando da Frota Estelar</column>
       <column name="definition_fi">Tähtilaivaston johto</column>
       <column name="definition_fr">Starfleet Command, commandement de la flotte</column>
+      <column name="definition_it">Comando della Flotta Stellare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{'ejyo'SeH yaHnIv:n}</column>
@@ -1388,6 +1507,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'ejyo':n}, {ra'ghomquv:n}</column>
       <column name="examples"></column>
@@ -1399,6 +1519,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1408,6 +1529,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2017:src}</column>
     </table>
     <table name="mem">
@@ -1423,6 +1545,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="definition_pt">Comando de Operações da Frota Estelar</column>
       <column name="definition_fi">Tähtilaivaston laivaston johto</column>
       <column name="definition_fr">Starfleet Operations Command, commandement de Starfleet Operations</column>
+      <column name="definition_it">Comando Operazioni della Flotta Stellare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{'ejyo' ra'ghomquv:n}</column>
@@ -1435,6 +1558,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est ce que l'équivalent de Starfleet du {yo'SeH yaHnIv:n} serait appelé théoriquement.</column>
+      <column name="notes_it">Questo è come si chiamerebbe teoricamente l'equivalente della Flotta Stellare dello {yo'SeH yaHnIv:n}.</column>
       <column name="hidden_notes"></column>
       <column name="components">{'ejyo':n}, {SeH:v} or {SeH:n:hyp,nolink}, {yaH:n}, {nIv:v}</column>
       <column name="examples"></column>
@@ -1446,6 +1570,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1455,6 +1580,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2017:src}</column>
     </table>
     <table name="mem">
@@ -1470,6 +1596,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="definition_pt">Base estelar</column>
       <column name="definition_fi">tähtiasema, Tähtilaivaston avaruusasema</column>
       <column name="definition_fr">base stellaire</column>
+      <column name="definition_it">base stellare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{tengchaH:n}</column>
@@ -1482,6 +1609,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This was written as "star base" with a space in {TKD:src}.</column>
       <column name="components">{'ejyo':n}, {waw':n}</column>
       <column name="examples"></column>
@@ -1493,6 +1621,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">star base</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1502,10 +1631,10 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
-      <!-- Should be marked "sen:lyr,archaic", but it needs to be "sen:lyr" to show up in the lyrics menu. -->
       <column name="_id"></column>
       <column name="entry_name">'ej HumtaH 'ej DechtaH 'Iw</column>
       <column name="part_of_speech">sen:lyr</column>
@@ -1518,6 +1647,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="definition_pt">E o sangue estava no tornozelo (canção para beber)</column>
       <column name="definition_fi">eräs juomalaulu, Ja veri ulottui nilkkoihin</column>
       <column name="definition_fr">On avait du sang jusqu'aux chevilles (chanson à boire)</column>
+      <column name="definition_it">E il sangue era alto alla caviglia (canzone da bevuta)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{SIqral bIQtIq:n}</column>
@@ -1554,6 +1684,15 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
    La rivière Skral est devenue rouge vif
    Le jour de tous les jours
    Quand Kahless tua le vilain Molor!"</column>
+      <column name="notes_it">E' il verso d'apertura di una canzone da bevuta. Il testo e' in {no' Hol:n}, e quindi non grammaticale nel Klingon standard moderno:
+▶ {'ej HumtaH 'ej DechtaH 'Iw:sen:nolink}
+   {'ej Doq SoDtaH ghoSpa' SIqral bIQtIq:sen:nolink}
+   {'e' pa' jaj law' mo' jaj puS:sen:nolink}
+   {jaj qeylIS molor mIgh HoHchu'qu':sen:nolink}
+  "E il sangue era alto fino alla caviglia
+   E il fiume Skral scorreva rosso cremisi
+   Nel giorno sopra tutti i giorni
+   Quando Kahless uccise il malvagio Molor!"</column>
       <column name="hidden_notes">These lyrics were presumably made up by the writers of the episode, who did a much better job than usual with the Klingon language. The Klingon translation contains most of the words one would expect to find to express the ideas in the English lyrics, even if the grammar is a bit strange. This was explained (or explained away) in {KGT:src}, which notes that many songs are in some form of {no' Hol:n:nolink}.</column>
       <column name="components">{'ej:conj}, {Hum:v}, {-taH:v}, {'ej:conj}, {Dech:v}, {-taH:v}, {'Iw:n}</column>
       <column name="examples"></column>
@@ -1565,6 +1704,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">drinking song</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1574,6 +1714,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {DS9 - The Way of the Warrior:src}</column>
     </table>
     <table name="mem">
@@ -1589,6 +1730,7 @@ The example {'ejyaHlogh:adv:nolink} was given during the Q &amp; A session.</col
       <column name="definition_pt">entrar</column>
       <column name="definition_fi">mennä tai tulla sisään johonkin, astua sisään</column>
       <column name="definition_fr">entrer, rentrer</column>
+      <column name="definition_it">entrare, andare dentro</column>
       <column name="synonyms"></column>
       <column name="antonyms">{'elHa':v}</column>
       <column name="see_also">{lIt:v}, {yong:v}</column>
@@ -1607,6 +1749,9 @@ Auf dem Schild an einem Eingang steht einfach nur {'el:v:nolink}, was von {'elme
       <column name="notes_fr">L'objet est la chose qu'on entre. {-Daq:n:suff} n'est pas nécessaire.[2]
 
 Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui est abbrégé de {'elmeH He:n@@'el:v, -meH:v, He:n}.[4]</column>
+      <column name="notes_it">L'oggetto è la cosa in cui si entra. {-Daq:n:suff} non è necessario.[2]
+
+Sul cartello di una porta d'ingresso è scritto semplicemente {'el:v:nolink}, che è l'abbreviazione di {'elmeH He:n@@'el:v, -meH:v, He:n}.[4]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -1624,6 +1769,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="examples_fr">
 ▶ {HIq DaSammeH tach yI'el.:sen}
 ▶ {neHmaH Da'el net tu':sen:nolink} "Découvert en entrant la Zone Neutre."[3]</column>
+      <column name="examples_it"></column>
       <column name="search_tags">entrance</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1633,6 +1779,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}, [2] {HQ 7.4, Dec. 1998:src}, [3] {Klingon Monopoly:src}, [4] {Saarbrücken qepHom'a' 2023:src}</column>
     </table>
         <table name="mem">
@@ -1648,6 +1795,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
           <column name="definition_pt">saída</column>
           <column name="definition_fi">poistua</column>
           <column name="definition_fr">sortir</column>
+          <column name="definition_it">uscire</column>
           <column name="synonyms"></column>
           <column name="antonyms">{'el:v}</column>
           <column name="see_also"></column>
@@ -1660,6 +1808,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Sur le panneau sur une porte de sortie est écrit simplement {'elHa':v:nolink}, qui est abbrégé de {'elHa'meH He:n@@'elHa':v, -meH:v, He:n}.[1]</column>
+          <column name="notes_it">Sul cartello di una porta d'uscita è scritto semplicemente {'elHa':v:nolink}, che è l'abbreviazione di {'elHa'meH He:n@@'elHa':v, -meH:v, He:n}.[1]</column>
           <column name="hidden_notes"></column>
           <column name="components">{'el:v}, {-Ha':v}</column>
           <column name="examples"></column>
@@ -1671,6 +1820,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -1680,6 +1830,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Saarbrücken qepHom'a' 2023:src}</column>
         </table>
     <table name="mem">
@@ -1695,6 +1846,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="definition_pt">Elas</column>
       <column name="definition_fi">eräs planeetta, Elas</column>
       <column name="definition_fr">Elas</column>
+      <column name="definition_it">Elas</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Doy'yuS:n}, {telun Hovtay':n}</column>
@@ -1707,6 +1859,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1718,6 +1871,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1727,6 +1881,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -1742,6 +1897,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="definition_pt">serotonina</column>
       <column name="definition_fi">serotoniini</column>
       <column name="definition_fr">sérotonine</column>
+      <column name="definition_it">serotonina</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1754,6 +1910,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">"enter" ({'el:v}) + "omen" ({maQ:n}) = "enteramine", another name for serotonin.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1765,6 +1922,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1774,6 +1932,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 30 (2023):src}</column>
     </table>
     <table name="mem">
@@ -1789,6 +1948,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="definition_pt">bilhete, passe de entrada</column>
       <column name="definition_fi">pääsylippu</column>
       <column name="definition_fr">billet, carte d'entrée, ticket</column>
+      <column name="definition_it">biglietto, pass d'ingresso</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1801,6 +1961,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">À noter que ceci est spécifiquement un billet "d'entrée". Pour autres types de tickets, il faut considérer un autre verbe au lieu de {'el:v}.</column>
+      <column name="notes_it">Si noti che questo è specificamente un biglietto d'ingresso. Per altri tipi di biglietti, si consideri un altro verbo al posto di {'el:v}.</column>
       <column name="hidden_notes">At "By Any Other Name: An Evening of Shakespeare in Klingon", put on by the Washington Shakespeare company, the sign on the will-call tickets window said {'elmeH chaw'mey je'lu'ta'bogh:n:nolink}. This translation was supplied by MO.</column>
       <column name="components">{'el:v}, {-meH:v}, {chaw':n}</column>
       <column name="examples"></column>
@@ -1812,6 +1973,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1821,6 +1983,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KLI mailing list 2011.09.30:src}</column>
     </table>
     <table name="mem">
@@ -1836,6 +1999,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="definition_pt">visitante inesperado</column>
       <column name="definition_fi">yllätysvieras</column>
       <column name="definition_fr">visiteur inattendu</column>
+      <column name="definition_it">visitatore inatteso</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{meb:n}</column>
@@ -1848,6 +2012,7 @@ Sur le panneau sur une porte d'entrée est écrit simplement {'el:v:nolink}, qui
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">A reference to a Passover custom in which an empty cup is reserved for the prophet Elijah.
 
 This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted to the mailing list in 2007. It was written by Okrand in {'ISqu':n:name}'s notebook, and under it Lawrence Schoen had copied down the definition as "unexpected visitor". The notebook was shown to {Qov:n:name} at {qep'a' 14:src}, after which she posted it to the mailing list misspelled as {'el'I'jaH:n:nolink} with the misremembered definition "uninvited guest". The glosses "uninvited guest" and "unexpected guest" which appear in some word lists seem to be based on word-of-mouth transmission, and the written definition in {'ISqu':n:name,nolink}'s notebook has been taken as authoritative here.</column>
@@ -1861,6 +2026,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">unexpected guest, uninvited guest</column>
       <column name="search_tags_de">unerwarteter Besucher</column>
       <column name="search_tags_fa"></column>
@@ -1870,6 +2036,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 13 (2006):src}</column>
     </table>
     <table name="mem">
@@ -1885,6 +2052,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">servir bandeja</column>
       <column name="definition_fi">tarjoiluvati tai -lautanen</column>
       <column name="definition_fr">plat de service</column>
+      <column name="definition_it">vassoio da portata</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1897,6 +2065,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est typiquement fait de métal.</column>
+      <column name="notes_it">Di solito è fatto di metallo.</column>
       <column name="hidden_notes">The platter is the spinning surface of a turntable on which an "LP" (long-playing music record) is placed.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1908,6 +2077,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1917,6 +2087,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -1932,6 +2103,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">atrás, área atrás</column>
       <column name="definition_fi">takana, alue takana</column>
       <column name="definition_fr">derrière, zone derrière</column>
+      <column name="definition_it">dietro, zona dietro</column>
       <column name="synonyms"></column>
       <column name="antonyms">{tlhop:n:1}</column>
       <column name="see_also">{bIng:n}, {Dung:n}, {joj:n}, {retlh:n}, {poS:n}, {nIH:n}, {'o':n}</column>
@@ -1944,6 +2116,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Pour la partie arrière d'un objet, voir {'o':n}. Voir aussi {lurgh:n} pour autres mots sur les directions spatiales.</column>
+      <column name="notes_it">Per la parte posteriore di un oggetto, vedi {'o':n}. Vedi anche {lurgh:n} per altre parole relative alle direzioni spaziali.</column>
       <column name="hidden_notes">The explanation for {tlhop:n:2} seems to imply that {'em:n:nolink} could be used to mean "private area" (of a property), but this isn't explicitly stated.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1955,6 +2128,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">back</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1964,6 +2138,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -1979,6 +2154,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">vomitar</column>
       <column name="definition_fi">oksentaa</column>
       <column name="definition_fr">vomir</column>
+      <column name="definition_it">vomitare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{quy'Ip:n}</column>
@@ -1991,6 +2167,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">"Emesis", or "em"pty stomach.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2002,6 +2179,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2011,6 +2189,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {HQ 12.4, Dec. 2003:src}</column>
     </table>
     <table name="mem">
@@ -2026,6 +2205,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">antepassado</column>
       <column name="definition_fi">esivanhempi, esi-isä</column>
       <column name="definition_fr">ancêtre (dont on descend en ligne directe)</column>
+      <column name="definition_it">antenato (da cui si discende per linea di sangue)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{nortlham:n}</column>
       <column name="see_also">{SoS:n}, {vav:n}, {SoSnI':n}, {vavnI':n}, {'ISyar:n}</column>
@@ -2038,6 +2218,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci se réfère à un ancêtre direct dont en est descendu en lignée, tandis que {qempa':n} ({no':n}) ne sont pas nécessairement liés par le sang et se réfèrent plutôt aux ancêtres culturels ou sociétals.[1]</column>
+      <column name="notes_it">Si riferisce a un antenato diretto da cui si discende per linea di sangue, mentre i {qempa':n} ({no':n}) non sono necessariamente legati per sangue e si riferiscono piuttosto ad antenati culturali o sociali.[1]</column>
       <column name="hidden_notes">Backwards of {ghIr:v} "descend" + {me':n} "aunt" = "descendent".</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2049,6 +2230,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2058,6 +2240,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 26 (2019):src}</column>
     </table>
     <table name="mem">
@@ -2073,6 +2256,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">pino (reto)</column>
       <column name="definition_fi">nuppineula</column>
       <column name="definition_fr">épingle (droite)</column>
+      <column name="definition_it">spillo (dritto)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{vev:v}</column>
@@ -2085,6 +2269,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2096,6 +2281,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2105,6 +2291,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2016:src}</column>
     </table>
         <table name="mem">
@@ -2120,6 +2307,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
           <column name="definition_pt">pino de segurança</column>
           <column name="definition_fi">hakaneula</column>
           <column name="definition_fr">épingle de sûreté, épingle à nourrice</column>
+          <column name="definition_it">spilla di sicurezza</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also"></column>
@@ -2132,6 +2320,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Ceci se réfère à un objet qui est un objet très bizarre pour les klingons.[1]</column>
+          <column name="notes_it">Si riferisce a un oggetto che è un concetto molto strano per un klingon.[1]</column>
           <column name="hidden_notes"></column>
           <column name="components">{'emvI':n}, {ngaQ:v}</column>
           <column name="examples"></column>
@@ -2143,6 +2332,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de">Schließnadel</column>
           <column name="search_tags_fa"></column>
@@ -2152,6 +2342,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Pittsburgh Art Tour:src}</column>
         </table>
     <table name="mem">
@@ -2167,6 +2358,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">não ser algo, não-</column>
       <column name="definition_fi">ei olla (jotain), ei-</column>
       <column name="definition_fr">ne pas être quelque chose, non-</column>
+      <column name="definition_it">non essere qualcosa, non-</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Deq:v}, {roqlIpe':n}</column>
@@ -2179,6 +2371,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">The negative existential particle in Hebrew is אין (ʔen).</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2190,6 +2383,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2199,10 +2393,10 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 26 (2019):src}</column>
     </table>
     <table name="mem">
-      <!-- Something to do with "appendix"? -->
       <column name="_id"></column>
       <column name="entry_name">'enDeq</column>
       <column name="part_of_speech">n:body</column>
@@ -2215,6 +2409,7 @@ This was revealed to a small group in 2006 at {qep'a' 13:src}, but only posted t
       <column name="definition_pt">bexiga</column>
       <column name="definition_fi">virtsarakko</column>
       <column name="definition_fr">vessie</column>
+      <column name="definition_it">vescica</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{HuH:n}</column>
@@ -2233,6 +2428,9 @@ Es nimmt das Suffix {-Du':n} selbst wenn es metaphorisch benutzt wird.[2]</colum
       <column name="notes_fr">Ceci se réfère à l'organe, mais peut aussi être utilisé métaphoriquement dans d'autres contextes.
 
 Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</column>
+      <column name="notes_it">Questo si riferisce all'organo, ma può essere usato metaforicamente in altri contesti.
+
+Prende il suffisso {-Du':n} anche quando usato metaforicamente.[2]</column>
       <column name="hidden_notes">Reverse of "kidney"; the bladder is the downstream terminus of the kidneys.</column>
       <column name="components"></column>
       <column name="examples">
@@ -2245,6 +2443,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2254,6 +2453,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2018:src}, [2] {KLI mailing list 2018.11.22:src}</column>
     </table>
     <table name="mem">
@@ -2269,6 +2469,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="definition_pt">lente</column>
       <column name="definition_fi">linssi</column>
       <column name="definition_fr">lentille</column>
+      <column name="definition_it">lente</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{jo':v:2}, {jo'Ha':v}, {'al'on:n}</column>
@@ -2281,6 +2482,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2292,6 +2494,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2301,6 +2504,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr">cristallin, objectif, verre</column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 28 (2021):src}</column>
     </table>
     <table name="mem">
@@ -2316,6 +2520,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="definition_pt">medicamento</column>
       <column name="definition_fi">huume</column>
       <column name="definition_fr">drogue, stupéfiant</column>
+      <column name="definition_it">droga</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{HIq:n}</column>
@@ -2328,6 +2533,7 @@ Il prend le suffixe {-Du':n} même quand il s'utilise métaphoriquement.[2]</col
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">La plupart des {'enteDmey:n@@'enteD:n, -mey:n} sont d'usage rituelle, mais l'usage récréatif (comme l'alcool). Ce mot ne s'utilise pas pour la médécine, voir {Hergh:n}.</column>
+      <column name="notes_it">La maggior parte dei {'enteDmey:n@@'enteD:n, -mey:n} si usa in modo rituale, ma l'uso ricreativo non è inaudito (come per l'alcol). Questa parola non copre le droghe medicinali, che sono {Hergh:n}.</column>
       <column name="hidden_notes">"Bill &amp; Ted".
 
 It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink} do not overlap.</column>
@@ -2341,6 +2547,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2350,6 +2557,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -2365,6 +2573,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="definition_pt">Empreendimento</column>
       <column name="definition_fi">Enterprise</column>
       <column name="definition_fr">Enterprise</column>
+      <column name="definition_it">Enterprise</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Hov leng:n}</column>
@@ -2377,6 +2586,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">C'est le nom d'une série de vaisseaux spatiaux de la Fédération.</column>
+      <column name="notes_it">Questo è il nome di una serie di astronavi della Federazione.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2389,6 +2599,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2398,6 +2609,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {SkyBox S15:src} (reprinted in {HQ 4.3, p.4-5, Sep. 1995:src}), [2] {Star Trek V:src}</column>
     </table>
     <table name="mem">
@@ -2413,6 +2625,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="definition_pt">nuvem</column>
       <column name="definition_fi">pilvi</column>
       <column name="definition_fr">nuage</column>
+      <column name="definition_it">nuvola</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{chal:n}, {tlhoD:v}, {vI'laS:n}, {SIS:v}, {muD Dotlh:n}</column>
@@ -2425,6 +2638,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">England has a reputation for being cloudy.</column>
       <column name="components"></column>
       <column name="examples">
@@ -2442,6 +2656,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="examples_fr">
 ▶ {jul So' 'eng.:sen@@jul:n, So':v:1, 'eng:n} (Le ciel est assez couvert)[2]
 ▶ {jul tlhoDmoH 'eng.:sen@@jul:n, tlhoD:v, -moH:v, 'eng:n} (Le ciel est un peu couvert)[2]</column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2451,6 +2666,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}, [2] {qep'a' 24 (2017):src}</column>
     </table>
     <table name="mem">
@@ -2466,6 +2682,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="definition_pt">aba</column>
       <column name="definition_fi">läppä</column>
       <column name="definition_fr">rabat</column>
+      <column name="definition_it">lembo, falda</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{tel:n}</column>
@@ -2478,6 +2695,7 @@ It was clarified during the Q &amp; A session that this word and {Hergh:n:nolink
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">The request was for a "broad flexible loose-hanging mass attached at one end".
 
 In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
@@ -2491,6 +2709,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2500,6 +2719,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 30 (2023):src}</column>
     </table>
     <table name="mem">
@@ -2515,6 +2735,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">consumir sopa</column>
       <column name="definition_fi">syödä keittoa</column>
       <column name="definition_fr">consommer de la soupe</column>
+      <column name="definition_it">consumare zuppa, mangiare zuppa</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{je':v:2}</column>
@@ -2527,6 +2748,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ce verbe se réfère à une action entre {Sop:v} et {tlhutlh:v}. En particulier, il se réfère au fait de consommer {chatlh:n:1}, qui contient moins liquide que ce qu'un terrien appellerait "soupe".[1, p.206]</column>
+      <column name="notes_it">Questo verbo si riferisce a un'azione tra {Sop:v} e {tlhutlh:v}. In particolare, si riferisce al consumare {chatlh:n:1}, che contiene meno liquido di quanto un terrestre chiamerebbe "zuppa".[1, p.206]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2538,6 +2760,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">slurp</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2547,6 +2770,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -2562,6 +2786,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">beijo em estilo humano</column>
       <column name="definition_fi">suudella (kuten ihmiset suutelevat)</column>
       <column name="definition_fr">s'embrasser, donner un baiser à la manière humaine</column>
+      <column name="definition_it">baciarsi alla maniera umana</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{chop:v}</column>
@@ -2574,6 +2799,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est une expression non standard, familiére pour s'embrasser à la manière humaine. Pour s'embrasser à la manière klingonne serait {chop:v}.[1]</column>
+      <column name="notes_it">Questa è un'espressione non standard, gergale, per baciarsi alla maniera umana. Baciarsi alla maniera klingon sarebbe {chop:v}.[1]</column>
       <column name="hidden_notes">The expression {qab rem:sen@@qab:n, rem:v} would not be considered good Klingon, not even good slang.[1]</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2585,6 +2811,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2594,6 +2821,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KLI mailing list 2020.04.21:src}</column>
     </table>
     <table name="mem">
@@ -2609,6 +2837,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">pêssego</column>
       <column name="definition_fi">eräs persikkaa muistuttava hedelmä</column>
       <column name="definition_fr">pêche</column>
+      <column name="definition_it">pesca</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2621,6 +2850,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Un fruit klingon similaire à une pêche, une prune ou un abricot. Si une clarification est nécessaire pour le fruit terrien, on peut préceder avec {tera':n}.</column>
+      <column name="notes_it">Un frutto klingon simile a una pesca, una susina o un'albicocca. Se serve chiarire che si intende il frutto terrestre, si può far precedere da {tera':n}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2632,6 +2862,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">plum, apricot</column>
       <column name="search_tags_de">Pflaume, Zwetschge, Quetsche, Aprikose, Marille</column>
       <column name="search_tags_fa"></column>
@@ -2641,6 +2872,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr">prune, quetsche, abricot</column>
+      <column name="search_tags_it">susina, albicocca</column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -2656,6 +2888,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">agora mesmo, apenas alguns segundos ou minutos atrás, um momento atrás</column>
       <column name="definition_fi">juuri nyt, aivan äsken, hetki sitten</column>
       <column name="definition_fr">tout à l'heure, il y a quelques secondes ou quelques minutes, il y a un instant, juste, venir de fair qch</column>
+      <column name="definition_it">proprio ora, pochi secondi o minuti fa, un momento fa</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2668,6 +2901,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2682,6 +2916,8 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_fi"></column>
       <column name="examples_fr">
 ▶ {'eQ qagh vISop:sen:nolink} "Je viens de manger du gagh."</column>
+      <column name="examples_it">
+▶ {'eQ qagh vISop:sen:nolink} "Ho appena mangiato gagh"</column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2691,6 +2927,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2019:src}</column>
     </table>
     <table name="mem">
@@ -2706,6 +2943,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">Atchoo! Acho! (som de espirro)</column>
       <column name="definition_fi">Ätsii! (aivastuksen ääni)</column>
       <column name="definition_fr">Atchoum ! (bruit d'éternuement)</column>
+      <column name="definition_it">Etciù! (suono di uno starnuto)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2718,6 +2956,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci n'est pas vraiment un mot, mais une manière assez ordinaire pour transcrire le bruit d'un éternuement. Autres sons inventés peuvent être acceptables, si le contexte est clair.[1]</column>
+      <column name="notes_it">Questa non è davvero una parola, ma un termine piuttosto standard per trascrivere il suono di uno starnuto. Altri suoni inventati potrebbero essere accettabili se il contesto è chiaro.[1]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2729,6 +2968,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2738,6 +2978,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {The Tale of Peter Rabbit:src}</column>
     </table>
     <table name="mem">
@@ -2753,6 +2994,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">umbigo</column>
       <column name="definition_fi">napa</column>
       <column name="definition_fr">nombril</column>
+      <column name="definition_it">ombelico</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{chor:n:1}</column>
@@ -2765,6 +3007,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ne pas confondre avec {'eQway':n}.</column>
+      <column name="notes_it">Questa parola non va confusa con {'eQway':n}.</column>
       <column name="hidden_notes">"Kyle XY" was an American TV show the title character of which lacks this body part.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2776,6 +3019,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2785,6 +3029,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 18 (2011):src}, via {'ISqu':n:name}</column>
     </table>
     <table name="mem">
@@ -2800,6 +3045,7 @@ In English, the sound of "D" ({Day:n}) is often pronounced as a flap.</column>
       <column name="definition_pt">mouse (dispositivo de computador)</column>
       <column name="definition_fi">hiiri (tietokonelaite)</column>
       <column name="definition_fr">souris (d'ordinateur)</column>
+      <column name="definition_it">mouse (dispositivo per computer)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{nItlh 'echlet:n}, {'echlet Hab:n}</column>
@@ -2818,6 +3064,9 @@ Dieses Wort sollte nicht mit {'eQway:n} verwechselt werden.</column>
       <column name="notes_fr">Ceci se réfère à un périphérique d'entree d'un ordinateur. Elle a typiquement deux boutons (appelés {leQ:n}): un {poS leQ:n@@poS:n, leQ:n} et un {nIH leQ:n@@nIH:n, leQ:n}.
 
 Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
+      <column name="notes_it">Questo si riferisce a un dispositivo di input per computer. Tipicamente ha due tasti (chiamati {leQ:n}): un {poS leQ:n@@poS:n, leQ:n} e un {nIH leQ:n@@nIH:n, leQ:n}.
+
+Questa parola non va confusa con {'eQway:n}.</column>
       <column name="hidden_notes">A computer mouse is used to choose the (X,Y) coordinate on a computer screen.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2829,6 +3078,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2838,6 +3088,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2014:src}</column>
     </table>
     <table name="mem">
@@ -2853,6 +3104,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="definition_pt">tapete de mouse</column>
       <column name="definition_fi">hiirimatto</column>
       <column name="definition_fr">tapis de souris</column>
+      <column name="definition_it">tappetino per mouse</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2865,6 +3117,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'eQway':n}, {'echlet:n}</column>
       <column name="examples"></column>
@@ -2876,6 +3129,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2885,6 +3139,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2015:src}</column>
     </table>
     <table name="mem">
@@ -2900,6 +3155,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="definition_pt">ser cedo</column>
       <column name="definition_fi">olla etuajassa</column>
       <column name="definition_fr">être tôt</column>
+      <column name="definition_it">essere in anticipo</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{paS:v}, {vem'eq:n}</column>
@@ -2912,6 +3168,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2923,6 +3180,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2932,6 +3190,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -2947,6 +3206,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="definition_pt">tipo de animal</column>
       <column name="definition_fi">eräs eläin</column>
       <column name="definition_fr">type d'animal</column>
+      <column name="definition_it">tipo di animale</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{naQ 'er:n}, {Saj:n}</column>
@@ -2959,6 +3219,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Cet animal se garde comme animal de compagnie.</column>
+      <column name="notes_it">Questo animale si tiene come animale domestico.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2970,6 +3231,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2979,6 +3241,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -2994,6 +3257,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="definition_pt">alucinar</column>
       <column name="definition_fi">hallusinoida, nähdä harhanäkyjä jostain</column>
       <column name="definition_fr">halluciner</column>
+      <column name="definition_it">avere allucinazioni, allucinare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Suchtuv:n}, {jal:v}, {naj:v}</column>
@@ -3006,6 +3270,7 @@ Ce mot ne devrait pas être confondu avec {'eQway:n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">LSD is short for Lys"erg"ic Acid Diethylamide, which was first obtained from the ergot fungus.
 
 This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was officially revealed at {qep'a' 27 (2020):src}. The transitivity was confirmed during the Q &amp; A session.</column>
@@ -3019,6 +3284,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3028,6 +3294,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -3043,6 +3310,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="definition_pt">frase</column>
       <column name="definition_fi">lauseke</column>
       <column name="definition_fr">expression</column>
+      <column name="definition_it">frase, espressione</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3055,6 +3323,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">{ngeHvuymItlh 'erQen:n@@ngeHvuymItlh:n, 'erQen:n}, {'erQen SoQ:n}, {'erQen pIQHa':n}</column>
@@ -3066,6 +3335,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3075,6 +3345,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 32 (2025):src}</column>
     </table>
         <table name="mem">
@@ -3090,6 +3361,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="definition_pt">Idioma, expressão idiomática</column>
           <column name="definition_fi">idiomi, idiomaattinen ilmaus</column>
           <column name="definition_fr">idiome, locution, expression idiomatique</column>
+          <column name="definition_it">idioma, espressione idiomatica</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also"></column>
@@ -3102,6 +3374,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr"></column>
+          <column name="notes_it"></column>
           <column name="hidden_notes"></column>
           <column name="components">{'erQen:n}, {pIQHa':v}</column>
           <column name="examples"></column>
@@ -3113,6 +3386,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -3122,6 +3396,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {qep'a' 32 (2025):src}</column>
         </table>
         <table name="mem">
@@ -3137,6 +3412,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="definition_pt">cláusula</column>
           <column name="definition_fi">lause (kielioppi)</column>
           <column name="definition_fr">proposition (grammaire)</column>
+          <column name="definition_it">proposizione (grammatica)</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also">{mu'tlhegh:n}</column>
@@ -3149,6 +3425,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr">Ceci se réfère à un verbe et ses épithètes, comme les sujets, objets et autres arguments, qui peut être indépendant ou dépendant d'autres propositions.[1]</column>
+          <column name="notes_it">Si riferisce a un verbo e ai suoi modificatori, come soggetti, oggetti e altri argomenti, che possono essere indipendenti o dipendenti da altre proposizioni.[1]</column>
           <column name="hidden_notes">The annotation "(grammar)" was added to distinguish this from other senses of "clause".</column>
           <column name="components">{'erQen:n}, {SoQ:n}</column>
           <column name="examples"></column>
@@ -3160,6 +3437,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -3169,6 +3447,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {qep'a' 32 (2025):src}</column>
         </table>
     <table name="mem">
@@ -3184,6 +3463,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="definition_pt">telepatia</column>
       <column name="definition_fi">telepatia</column>
       <column name="definition_fr">télépathie</column>
+      <column name="definition_it">telepatia</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{tova'Daq:n}, {relleghDaq:n}</column>
@@ -3196,6 +3476,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci peut s'utiliser pour traduire "perception extrasensorielle". Le terme normal pour les pouvoirs psychiques en général est {renyarDaq:n}.[2]</column>
+      <column name="notes_it">Può essere usato per tradurre "percezione extrasensoriale". Il termine abituale per le capacità psichiche in generale è {renyarDaq:n}.[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3207,6 +3488,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">ESP</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3216,6 +3498,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}, [2] {qep'a' 30 (2023):src}</column>
     </table>
     <table name="mem">
@@ -3231,6 +3514,7 @@ This was rumoured to have been revealed at {qep'a' 26 (2019):src}, and was offic
       <column name="definition_pt">fim (de vara, corda, etc.), outro fim de {megh'an:n}</column>
       <column name="definition_fi">(kepin, köyden tms.) pää (vastakkainen pää on {megh'an:n})</column>
       <column name="definition_fr">extrémité (d'un bâton, une corde, etc.), autre extrémité de {megh'an:n}</column>
+      <column name="definition_it">estremità (di bastone, corda, ecc.), l'altra estremità da {megh'an:n}</column>
       <column name="synonyms">{megh'an:n}</column>
       <column name="antonyms"></column>
       <column name="see_also">{DIn:n}, {qa'rI':n}</column>
@@ -3249,6 +3533,9 @@ Dies kann umgangssprachlich für einen der Pole eines Planeten benutzt werden (s
       <column name="notes_fr">Ceci peut être ou l'une ou l'autre extremité d'une corde, d'un bâton etc., mais le moment où l'on choisit arbitrairement une extrémité pour l'appeler {'er'In:n:nolink}, l'autre extrémité s'appelle {megh'an:n:nolink}. Avant qu'on fait cette première référence, chaque extrémité peut être ou {'er'In:n:nolink} ou {megh'an:n:nolink}.
 
 Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'une planète (voir {SIq'ang:n}).[2]</column>
+      <column name="notes_it">Questo può riferirsi a entrambe le estremità di una corda, bastone o altro, ma una volta scelta arbitrariamente un'estremità da chiamare {'er'In:n:nolink}, l'altra estremità si chiama {megh'an:n:nolink}. Prima di fare questo riferimento iniziale, ciascuna estremità può essere chiamata sia {'er'In:n:nolink} che {megh'an:n:nolink}.[1]
+
+Questo può essere usato informalmente per riferirsi a uno dei due poli di un pianeta (vedi {SIq'ang:n}).[2]</column>
       <column name="hidden_notes">This is a private joke referring to a specific person.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3260,6 +3547,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3269,10 +3557,10 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {HQ 12.2, Jun. 2003:src}, [2] {Saarbrücken qepHom'a' 2025:src}</column>
     </table>
     <table name="mem">
-      <!-- "High and Low" is a famous lithograph by M.C. Escher, and an Akira Kurosawa film distributed by Janus ({jen:v} + {'eS:v}?) films. -->
       <column name="_id"></column>
       <column name="entry_name">'eS</column>
       <column name="part_of_speech">v:is</column>
@@ -3285,6 +3573,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">ser baixo (em altura)</column>
       <column name="definition_fi">olla matala</column>
       <column name="definition_fr">être bas (en hauteur)</column>
+      <column name="definition_it">essere basso (in altezza)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{jen:v}</column>
       <column name="see_also">{run:v}, {'ab:v:1}, {joD:v}</column>
@@ -3297,6 +3586,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3308,6 +3598,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3317,6 +3608,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -3332,6 +3624,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">roupa religiosa, o roupão usado por um juiz</column>
       <column name="definition_fi">uskonnollinen tai muulla tavoin rituaalinen vaate</column>
       <column name="definition_fr">vêtement religieux, robe portée par un juge</column>
+      <column name="definition_it">abito religioso, la toga indossata da un giudice</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{yIn 'eSqa':n}, {mop:n}</column>
@@ -3344,6 +3637,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est un vieux mot pour les vêtements spécialisés ou rituels (mais pas pour un uniforme).</column>
+      <column name="notes_it">Questa è una parola antica che si riferisce a indumenti specializzati o rituali (ma non a un'uniforme).</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3355,6 +3649,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3364,6 +3659,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 26 (2019):src}</column>
     </table>
     <table name="mem">
@@ -3379,6 +3675,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">orvalho</column>
       <column name="definition_fi">kaste</column>
       <column name="definition_fr">rosée</column>
+      <column name="definition_it">rugiada</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{po:n:1h}, {magh:n}</column>
@@ -3391,6 +3688,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">In Ancient Greek, "ἕρση" (hérsē) means "dew".</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3402,6 +3700,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de">Tauwasser</column>
       <column name="search_tags_fa"></column>
@@ -3411,6 +3710,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -3426,6 +3726,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">saltar, rebotear, ricochetear</column>
       <column name="definition_fi">kimmota</column>
       <column name="definition_fr">rebondir, ricocher</column>
+      <column name="definition_it">rimbalzare, fare un rimbalzo</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{ya'rIS:n}, {nar:v}, {SIl:v:extcan}</column>
@@ -3438,6 +3739,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">La chose dont le sujet rebondit est marqué de {-vo':n}.</column>
+      <column name="notes_it">La cosa da cui il soggetto rimbalza è contrassegnata con {-vo':n}.</column>
       <column name="hidden_notes">{'et:n:1} is the letter "e", which corresponds to "echo" in Greek.</column>
       <column name="components"></column>
       <column name="examples">
@@ -3485,6 +3787,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
   "Quand les yeux de la mort sont sur lui,
    La lumière réfléchit du bat'leth
    Dans les yeux mäechants du Fek'lhr."[2, p.104-105]</column>
+      <column name="examples_it"></column>
       <column name="search_tags">echo, reflect</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3494,6 +3797,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 25 (2018):src}, [2] {paq'batlh 2ed:src}</column>
     </table>
         <table name="mem">
@@ -3509,6 +3813,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="definition_pt">trampolim</column>
           <column name="definition_fi">trampoliini</column>
           <column name="definition_fr">trampoline</column>
+          <column name="definition_it">trampolino</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also"></column>
@@ -3521,6 +3826,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr"></column>
+          <column name="notes_it"></column>
           <column name="hidden_notes"></column>
           <column name="components">{'et:v}, {-wI':v}, {tlhIm:n}</column>
           <column name="examples"></column>
@@ -3532,6 +3838,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -3541,6 +3848,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {Saarbrücken qepHom'a' 2024:src}</column>
         </table>
     <table name="mem">
@@ -3556,6 +3864,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">à frente, à proa</column>
       <column name="definition_fi">keula, etuosa</column>
       <column name="definition_fr">avant, proue</column>
+      <column name="definition_it">prua, davanti</column>
       <column name="synonyms"></column>
       <column name="antonyms">{'o':n}</column>
       <column name="see_also">{poS:n}, {nIH:n}, {tlhop:n:1}</column>
@@ -3568,6 +3877,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Pour le côté de devant d'un objet, voir {logh'ob:n:2}, Pour la zone devant un objet, voir {tlhop:n:1}.</column>
+      <column name="notes_it">Per la parte frontale di un oggetto, vedi {logh'ob:n:2}; per l'area davanti a un oggetto, vedi {tlhop:n:1}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3579,6 +3889,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">bow, forward</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3588,6 +3899,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -3603,6 +3915,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">espada, lâmina</column>
       <column name="definition_fi">miekka, terä</column>
       <column name="definition_fr">lame, épée, sabre</column>
+      <column name="definition_it">spada, lama</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{yan:n}, {tIqleH:n}</column>
@@ -3615,6 +3928,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci peut aussi se référer à la lame d'un couteau ou d'une lance.</column>
+      <column name="notes_it">Questo potrebbe riferirsi anche alla lama di un coltello o di una lancia.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3626,6 +3940,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3635,6 +3950,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}, [2] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -3650,6 +3966,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">Até a melhor lâmina enferruja e fica sem brilho, a menos que seja cuidada.</column>
       <column name="definition_fi">Paraskin terä ruostuu ja tylsyy, ellei sitä hoideta.</column>
       <column name="definition_fr">Même la meilleure lame rouillera et s'émoussera si elle n'est pas entretenue.</column>
+      <column name="definition_it">Anche la migliore lama arrugginirà e diventerà opaca se non viene curata.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3662,6 +3979,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'etlh:n}, {Qorgh:v}, {-Ha':v}, {-lu':v}, {-chugh:v}, {ragh:v}, {'etlh:n}, {nIv:v}, {-qu':v}, {'ej:conj}, {jejHa':v}, {-choH:v}</column>
       <column name="examples"></column>
@@ -3673,6 +3991,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3682,6 +4001,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKW p.101:src}</column>
     </table>
     <table name="mem">
@@ -3697,6 +4017,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">patinar no gelo</column>
       <column name="definition_fi">luistin</column>
       <column name="definition_fr">patin à glace</column>
+      <column name="definition_it">pattino da ghiaccio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3709,6 +4030,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'etlh:n}, {waq:n}</column>
       <column name="examples">
@@ -3722,6 +4044,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3731,6 +4054,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2024:src}</column>
     </table>
     <table name="mem">
@@ -3746,6 +4070,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">área para noroeste, área em direção ao noroeste</column>
       <column name="definition_fi">alue luoteessa</column>
       <column name="definition_fr">zone nord-ouest, zone vers le nord-ouest</column>
+      <column name="definition_it">zona a nord-ovest, area verso nord-ovest</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{lurgh:n}, {chan:n}, {tIng:n}, {SInan:n}</column>
@@ -3758,6 +4083,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci est environ 320 degrées sur une boussole terrienne, si le nord est 0° et les degrées sont comptés dans le sens des aiguilles d'une montre.</column>
+      <column name="notes_it">Questo corrisponde approssimativamente a 320 gradi su una bussola terrestre, se il nord è 0 e i gradi sono contati in senso orario.</column>
       <column name="hidden_notes">Eva Saint Marie played the character of Eve Kendall in Alfred Hitchcock's "North-by-Northwest".</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3769,6 +4095,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3778,6 +4105,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {s.k 1999.11.21:src} (reprinted in {HQ 8.4, p.6, Dec. 1999:src})</column>
     </table>
         <table name="mem">
@@ -3793,6 +4121,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="definition_pt">{tIng 'ev:n}</column>
           <column name="definition_fi">{tIng 'ev:n}</column>
           <column name="definition_fr">{tIng 'ev:n}</column>
+          <column name="definition_it">{tIng 'ev:n}</column>
           <column name="synonyms"></column>
           <column name="antonyms"></column>
           <column name="see_also"></column>
@@ -3805,6 +4134,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="notes_pt"></column>
           <column name="notes_fi"></column>
           <column name="notes_fr"></column>
+          <column name="notes_it"></column>
           <column name="hidden_notes"></column>
           <column name="components"></column>
           <column name="examples"></column>
@@ -3816,6 +4146,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="examples_pt"></column>
           <column name="examples_fi"></column>
           <column name="examples_fr"></column>
+          <column name="examples_it"></column>
           <column name="search_tags"></column>
           <column name="search_tags_de"></column>
           <column name="search_tags_fa"></column>
@@ -3825,6 +4156,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
           <column name="search_tags_pt"></column>
           <column name="search_tags_fi"></column>
           <column name="search_tags_fr"></column>
+          <column name="search_tags_it"></column>
           <column name="source">[1] {s.k 1999.11.21:src} (reprinted in {HQ 8.4, p.6, Dec. 1999:src})</column>
         </table>
     <table name="mem">
@@ -3840,6 +4172,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">aplaudir</column>
       <column name="definition_fi">osoittaa suosiota</column>
       <column name="definition_fr">applaudir</column>
+      <column name="definition_it">applaudire</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Hoy':v}</column>
@@ -3852,6 +4185,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci s'applique sur quoi que ça soit que les klingons font pour applaudir ou montrer approbation/admiration. La manière la plus commune de se référer à l'applaudissement que font les humains est la phrase {toch yo:sen@@toch:n, yo:v} "battre la paume/les paumes".</column>
+      <column name="notes_it">Questo si applica a qualsiasi cosa i Klingon facciano per applaudire o mostrare approvazione/apprezzamento. Il modo più comune per riferirsi all'applauso che fanno gli umani è la frase {toch yo:sen@@toch:n, yo:v} "battere la mano/le mani".</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3863,6 +4197,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">clap</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3872,6 +4207,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi">taputtaa</column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -3887,6 +4223,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">subespaço</column>
       <column name="definition_fi">aliavaruus</column>
       <column name="definition_fr">subespace</column>
+      <column name="definition_it">subspazio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{logh:n}, {tlhey'at:n}</column>
@@ -3899,6 +4236,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -3916,6 +4254,9 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_fr">
 ▶ {labmeH 'evnagh Se' lo' tlhIngan QumwI'. janmey ngo' lulo'lu'DI' pIj jabbI'ID nISpu' woj.:sen:nolink}
   "Un communicateur klingon envoie un signal par radio de subespace. Les modèles plus vieux étaient susceptibles à la radiation."[2]</column>
+      <column name="examples_it">
+▶ {labmeH 'evnagh Se' lo' tlhIngan QumwI'. janmey ngo' lulo'lu'DI' pIj jabbI'ID nISpu' woj.:sen:nolink}
+  "Un comunicatore klingon invia un segnale tramite radio subspaziale. I modelli più vecchi erano soggetti a radiazioni."[2]</column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3925,6 +4266,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA:src}, [2] {SkyBox S19:src} (reprinted in {HQ 5.2, p.14, Jun. 1996:src})</column>
     </table>
     <table name="mem">
@@ -3940,6 +4282,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">rádio subespacial</column>
       <column name="definition_fi">aliavaruusradio</column>
       <column name="definition_fr">radio de subespace</column>
+      <column name="definition_it">radio subspaziale</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3952,6 +4295,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'evnagh:n}, {Se' HablI':n}</column>
       <column name="examples"></column>
@@ -3963,6 +4307,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3972,6 +4317,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {BoP:src}</column>
     </table>
     <table name="mem">
@@ -3987,6 +4333,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">animal semelhante a um tritão ou salamandra</column>
       <column name="definition_fi">eräs vesiliskon tai salamanterin kaltainen eläin</column>
       <column name="definition_fr">triton, salamandre, type d'animal (créature klingonne ressemblant à une salamandre)</column>
+      <column name="definition_it">tritone, salamandra, tipo di animale (creatura klingon simile a una salamandra)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{lung:n}</column>
@@ -3999,6 +4346,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">A newt is called an "eft" in its terrestrial juvenile phase.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -4010,6 +4358,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4019,6 +4368,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 24 (2017):src}</column>
     </table>
     <table name="mem">
@@ -4034,6 +4384,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">base (química)</column>
       <column name="definition_fi">emäs</column>
       <column name="definition_fr">base (chimie)</column>
+      <column name="definition_it">base (chimica)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{pey:n}</column>
       <column name="see_also"></column>
@@ -4046,6 +4397,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci se réfère à une classification de substances en chimie. Il n#est pas la même chose qu'"alcali", mais inclue les alcais.</column>
+      <column name="notes_it">Questo si riferisce a una classificazione di sostanze in chimica. Non è la stessa cosa di "alcali", ma include gli alcali.</column>
       <column name="hidden_notes">This was defined as "base" with an explanation. The word "chemistry" was added for clarification.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -4057,6 +4409,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">alkali</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4066,6 +4419,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 27 (2020):src}</column>
     </table>
     <table name="mem">
@@ -4081,6 +4435,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">ser bom, ser delicioso, ser gostoso, ser harmonioso</column>
       <column name="definition_fi">olla hyvän makuinen, herkullinen, maukas; olla hyvältä kuulostava, sopusointuinen</column>
       <column name="definition_fr">être bon, être délicieux, être savoureux, être harmonieux</column>
+      <column name="definition_it">essere buono, essere delizioso, essere gustoso, essere armonioso</column>
       <column name="synonyms"></column>
       <column name="antonyms">{'eyHa':v}</column>
       <column name="see_also">{jej:v}, {wejwa':n}, {DuQ:v:2}, {tlhorgh:v}, {mum:v:1}, {tIv:v}</column>
@@ -4093,6 +4448,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ce mot s'utilise pour nourriture et musique.</column>
+      <column name="notes_it">Questa parola si usa per il cibo e la musica.</column>
       <column name="hidden_notes">In English slang, "ey!" is an expression of satisfaction.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -4104,6 +4460,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4113,6 +4470,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -4128,6 +4486,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">ser indesejável, ser não delicioso</column>
       <column name="definition_fi">olla pahan makuinen</column>
       <column name="definition_fr">être peu délicieux</column>
+      <column name="definition_it">non essere delizioso, essere poco buono</column>
       <column name="synonyms"></column>
       <column name="antonyms">{'ey:v}</column>
       <column name="see_also">{jejHa':v}, {'up:v}, {ngIm:v}, {ragh:v}, {natlh:v:2}, {Qop:v:2}</column>
@@ -4140,6 +4499,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Ceci s'utilise pour la nourriture mal préparée.[1, p.84]</column>
+      <column name="notes_it">Questo si usa per il cibo preparato male.[1, p.84]</column>
       <column name="hidden_notes"></column>
       <column name="components">{'ey:v}, {-Ha':v}</column>
       <column name="examples"></column>
@@ -4151,6 +4511,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">gross, disgusting</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4160,6 +4521,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -4175,6 +4537,7 @@ Ceci peut s'utiliser familièrement pour se référer à l'un des deux pôles d'
       <column name="definition_pt">aquele, que (tópico anterior)</column>
       <column name="definition_fi">se, että (edelliseen lauseeseen tai aiheeseen viittaava pronomini)</column>
       <column name="definition_fr">ça (sujet précédent)</column>
+      <column name="definition_it">ciò (argomento precedente)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4199,6 +4562,11 @@ Dieses Pronomen darf nicht mit dem Suffix {-'e':n:suff} verwechselt werden.</col
 Normalement, {net:n:pro} s'utilise quand le sujet du verbe est indéfini, (c.a.d., {X net Y:sen:nolink} s'utilise au lieu de {X 'e' Y-lu':sen:nolink}). Cependant, ce n'est pas toujours le cas. Voir {net:n:pro} pour exemples.
 
 Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
+      <column name="notes_it">Questo pronome è usato come oggetto della seconda frase in una costruzione frase-come-oggetto. Si riferisce all'intera frase precedente. In tale costruzione, la seconda frase non prende mai un suffisso di aspetto.
+
+Normalmente, {net:n:pro} si usa quando il soggetto del verbo è indefinito (cioè si usa {X net Y:sen:nolink} invece di {X 'e' Y-lu':sen:nolink}). Tuttavia, non è sempre così. Vedi {net:n:pro} per esempi.
+
+Non confondere questo pronome con il suffisso {-'e':n:suff}.</column>
       <column name="hidden_notes">The rule that the second sentence never takes an aspect suffix was due to the backfitting of {qama'pu' jonta' neH.:sen} This rule is violated by the text on {SkyBox S25:src} and {SkyBox S26:src}.</column>
       <column name="components"></column>
       <column name="examples">
@@ -4216,6 +4584,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="examples_fr">
 ▶ {qama'pu' DIHoH 'e' luSov:sen:nolink} "Ils savent que nous tuons les prisonniers."[1]
 ▶ {yaS qIppu' 'e' vIlegh:sen:nolink} "Je l'ai vu frapper l'officier."[1]</column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de">dass</column>
       <column name="search_tags_fa"></column>
@@ -4225,6 +4594,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 6.2.5:src}</column>
     </table>
     <table name="mem">
@@ -4240,6 +4610,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="definition_pt">ao invés de</column>
       <column name="definition_fi">(jonkin) sijasta</column>
       <column name="definition_fr">au lieu de</column>
+      <column name="definition_it">invece di</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{SetqIn:adv}</column>
@@ -4252,6 +4623,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">Quand on l'utilise pour les phrases nominales, {'e':n:pro} n'est pas nécessaire grammaticalement, mais à cause de l'usage commune de la construction {'e' qa':sen:nolink}, on l'entend parfois quand même.</column>
+      <column name="notes_it">Se usato su frasi nominali {'e':n:pro} non e' necessario grammaticalmente, ma per l'uso comune della costruzione {'e' qa':sen:nolink}, viene talvolta sentito comunque.</column>
       <column name="hidden_notes"></column>
       <column name="components">{'e':n:pro}, {qa':v}</column>
       <column name="examples">
@@ -4271,6 +4643,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4284,6 +4657,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
 ▶ {jIQam; jIba' 'e' qa':sen:nolink} "Je suis debout au lieu d'être assis" ou "Je suis debout au lieu de m'asseoir" (littéralement: "Je suis debout; il remplace que je suis assis")
 ▶ {'awje' vItlhutlh; HIq ('e') qa':sen:nolink} "Je bois de la racinette au lieu d'une boisson alcoolisée" (littéralement: "Je bois de la racinette; ellel remplace une boisson alcoolisée")
 ▶ {'awje'; HIq ('e') qa':sen:nolink} "racinette au lieu d'une boisson alcoolisée" (littéralement: "racinette; elle remplace une boisson alcoolisée") pourrait être une réponse à la question {HIq Datlhutlh DaneH'a'?:sen:nolink}</column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 25 (2018):src}</column>
     </table>
     <table name="mem">
@@ -4299,6 +4673,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="definition_pt">tia (irmã do pai)</column>
       <column name="definition_fi">täti (isän sisar)</column>
       <column name="definition_fr">tante (soeur du père)</column>
+      <column name="definition_it">zia (sorella del padre)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{vav:n}, {tennuS:n}</column>
@@ -4311,6 +4686,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">L'enfant d'une {'e'mam:n:nolink} est un {lor:n:1}.</column>
+      <column name="notes_it">Il figlio di una {'e'mam:n:nolink} è un {lor:n:1}.</column>
       <column name="hidden_notes">This is a reference to "Auntie Mame", a broadway play.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -4322,6 +4698,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">father's sister</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4331,6 +4708,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {HQ 9.3, Sep. 2000:src}</column>
     </table>
     <table name="mem">
@@ -4346,6 +4724,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="definition_pt">tia (esposa do irmão do pai)</column>
       <column name="definition_fi">isän veljen vaimo</column>
       <column name="definition_fr">tante (épouse du frère du père)</column>
+      <column name="definition_it">zia (moglie del fratello del padre)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{vav:n}, {tennuS:n}</column>
@@ -4358,6 +4737,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'e'mam:n}, {'e'nal:n}</column>
       <column name="examples"></column>
@@ -4369,6 +4749,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">father's brother's wife</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4378,6 +4759,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {HQ 9.3, Sep. 2000:src}</column>
     </table>
     <table name="mem">
@@ -4393,6 +4775,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="definition_pt">alguém que se casou com a família</column>
       <column name="definition_fi">sukulainen avioliiton kautta</column>
       <column name="definition_fr">quelqu'un qui s'est marié dans la famille</column>
+      <column name="definition_it">qualcuno che è entrato nella famiglia per matrimonio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{loDnal:n}, {be'nal:n}, {'e'mamnal:n}, {tennuSnal:n}, {me'nal:n}, {'IrneHnal:n}</column>
@@ -4405,6 +4788,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{nal:n:hyp}</column>
       <column name="examples"></column>
@@ -4416,6 +4800,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">inlaw, in-law</column>
       <column name="search_tags_de">Schwieger</column>
       <column name="search_tags_fa"></column>
@@ -4425,6 +4810,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr">belle-famille</column>
+      <column name="search_tags_it">parente per matrimonio</column>
       <column name="source">[1] {HQ 9.3, Sep. 2000:src}</column>
     </table>
     <table name="mem">
@@ -4440,6 +4826,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="definition_pt">som farfalhante</column>
       <column name="definition_fi">kahina, rapina</column>
       <column name="definition_fr">bruissement, froissement</column>
+      <column name="definition_it">fruscio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{por:n}</column>
@@ -4452,6 +4839,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr">"Faire un frissement" ou "froisser, fire bruire" serait {'e'qIn tlhen:sen:nolink}, usant le verbe {tlhen:v}.[1]</column>
+      <column name="notes_it">"Fare fruscio" o "frusciare" sarebbe {'e'qIn tlhen:sen:nolink}, usando il verbo {tlhen:v}.[1]</column>
       <column name="hidden_notes">Reverse of "Nike", which has a "swoosh" logo ("swoosh" being the sound of rustling).</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -4463,6 +4851,7 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4472,5 +4861,6 @@ Ne pas confondre ce pronom avec le suffixe {-'e':n:suff}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 30 (2023):src}</column>
     </table>

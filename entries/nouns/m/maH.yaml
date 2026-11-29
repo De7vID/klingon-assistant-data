@@ -79,8 +79,7 @@ entries:
         ▶ {ghaH:n}/{''oH:n}/{chaH:n}/{bIH:n}:{maH:n:1h,nolink} = {nu-:v:pref}
 
 
-        Глагольный префикс повелительного наклонения, когда {maH:n:1h,nolink} является
-        дополнением: {gho-:v:pref}.'
+        Глагольный префикс повелительного наклонения, когда {maH:n:1h,nolink} является дополнением: {gho-:v:pref}.'
     zh_HK:
       definition: 我們
     pt:
@@ -89,6 +88,34 @@ entries:
       definition: me
     fr:
       definition: nous
+    it:
+      definition: noi
+      notes: 'E'' il plurale di {jIH:n:1h,pro}.
+
+
+        Prefissi verbali quando {maH:n:1h,nolink} e'' il soggetto:
+
+        ▶ {maH:n:1h,nolink}:{pagh:n:1h} = {ma-:v:pref}
+
+        ▶ {maH:n:1h,nolink}:{SoH:n} = {pI-:v:pref}
+
+        ▶ {maH:n:1h,nolink}:{tlhIH:n} = {re-:v:pref}
+
+        ▶ {maH:n:1h,nolink}:{ghaH:n}/{''oH:n} = {wI-:v:pref}
+
+        ▶ {maH:n:1h,nolink}:{chaH:n}/{bIH:n} = {DI-:v:pref}
+
+
+        Prefissi verbali quando {maH:n:1h,nolink} e'' il complemento oggetto:
+
+        ▶ {SoH:n}:{maH:n:1h,nolink} = {ju-:v:pref}
+
+        ▶ {tlhIH:n}:{maH:n:1h,nolink} = {che-:v:pref}
+
+        ▶ {ghaH:n}/{''oH:n}/{chaH:n}/{bIH:n}:{maH:n:1h,nolink} = {nu-:v:pref}
+
+
+        Il prefisso verbale imperativo quando {maH:n:1h,nolink} e'' il complemento oggetto e'' {gho-:v:pref}.'
 - entry_name: maH
   slug: maH_n_2
   part_of_speech: n:2,num
@@ -99,8 +126,7 @@ entries:
   section: main
   definition: ten (number-forming element)
   see_also: '{mI'':n}, {wa'':n:num}, {vatlh:n:num}'
-  notes: This is a number-forming element, and not itself a number. The number 10
-    (ten) is {wa'maH:n:num}, literally "one ten", in Klingon.
+  notes: This is a number-forming element, and not itself a number. The number 10 (ten) is {wa'maH:n:num}, literally "one ten", in Klingon.
   sources:
     raw: '[1] {TKD:src}'
     citations:
@@ -108,16 +134,14 @@ entries:
   translations:
     de:
       definition: -zig (Zahlenbildungsmorphem)
-      notes: Dies ist ein zahlenbildendes Morphem oder Element und nicht eine Zahl
-        an sich. Die Zahl 10 (zehn) ist {wa'maH:n:num}, wörtlich "ein-zig", auf klingonisch.
+      notes: Dies ist ein zahlenbildendes Morphem oder Element und nicht eine Zahl an sich. Die Zahl 10 (zehn) ist {wa'maH:n:num}, wörtlich "ein-zig", auf klingonisch.
     fa:
       definition: ده (عدد تشکیل دهنده عدد)
     sv:
       definition: tio (nummerbildande element)
     ru:
       definition: десять (числообразующий элемент)
-      notes: Заметьте, что это числообразующий элемент, а не число само по себе. Число
-        десять будет -{wa'maH:n:num}. Дословно переводится, как "один десять".
+      notes: Заметьте, что это числообразующий элемент, а не число само по себе. Число десять будет -{wa'maH:n:num}. Дословно переводится, как "один десять".
     zh_HK:
       definition: 十（數字形成元素）
     pt:
@@ -126,5 +150,7 @@ entries:
       definition: kymmenen (vain yhdyssanan jälkiosana)
     fr:
       definition: dix (morphème formant un nombre)
-      notes: Ceci est un morphème formant un nombre et pas un nombre en soi. Le nombre
-        10 (dix) est {wa'maH:n:num}, littéralement "un dix", en klingon.
+      notes: Ceci est un morphème formant un nombre et pas un nombre en soi. Le nombre 10 (dix) est {wa'maH:n:num}, littéralement "un dix", en klingon.
+    it:
+      definition: dieci (elemento che forma un numero)
+      notes: Questo è un elemento che forma un numero e non un numero in sé. Il numero 10 (dieci) è {wa'maH:n:num}, letteralmente "un dieci", in klingon.

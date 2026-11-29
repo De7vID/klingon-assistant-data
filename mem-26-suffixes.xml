@@ -11,6 +11,7 @@
       <column name="definition_pt">ele/ela-nenhum, ele/ela-ele/ela, ele/ela-eles, eles-nenhum, eles-eles</column>
       <column name="definition_fi">hän/se-ei mitään, hän/se-häntä/sitä/heitä/niitä, he/ne-ei mitään, he/ne-heitä/niitä</column>
       <column name="definition_fr">il/elle-aucun, il/elle-lui/elle, il/elle-eux, ils-aucun, ils-eux</column>
+      <column name="definition_it">lui/lei/esso-nessuno, lui/lei/esso-lui/lei/esso, lui/lei/esso-loro, loro-nessuno, loro-loro</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{lu-:v:pref}</column>
@@ -31,6 +32,15 @@ Note that the prefix for "they-him/her/it" is {lu-:v:pref}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' il prefisso verbale vuoto. Seguendo la notazione in {TKD:src}, qui e' indicato con {0:v:pref,nolink}.
+
+{ghaH:n}/{'oH:n}:{pagh:n:1h} = {0:v:pref,nolink}
+{ghaH:n}/{'oH:n}:{ghaH:n}/{'oH:n} = {0:v:pref,nolink}
+{ghaH:n}/{'oH:n}:{chaH:n}/{bIH:n} = {0:v:pref,nolink}
+{chaH:n}/{bIH:n}:{pagh:n:1h} = {0:v:pref,nolink}
+{chaH:n}/{bIH:n}:{chaH:n}/{bIH:n} = {0:v:pref,nolink}
+
+Nota che il prefisso per "loro-lui/lei/esso" e' {lu-:v:pref}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -42,6 +52,7 @@ Note that the prefix for "they-him/her/it" is {lu-:v:pref}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">he-none, she-none, it-none, he-him, he-her, he-it, she-him, she-her, she-it, he-them, she-them, it-them</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -51,6 +62,7 @@ Note that the prefix for "they-him/her/it" is {lu-:v:pref}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD:src}</column>
     </table>
     <table name="mem">
@@ -66,6 +78,7 @@ Note that the prefix for "they-him/her/it" is {lu-:v:pref}.</column>
       <column name="definition_pt">aumentativo (substantivo tipo 1)</column>
       <column name="definition_fi">augmentatiivi (substantiiviliite 1)</column>
       <column name="definition_fr">augmentatif (nom type 1)</column>
+      <column name="definition_it">accrescitivo (nome tipo 1)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{-Hom:n}</column>
       <column name="see_also"></column>
@@ -80,6 +93,9 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Il sostantivo formato con {-'a':n:suff,nolink} si riferisce a qualcosa che e' piu' grande, piu' importante, o piu' potente del sostantivo senza il suffisso.
+
+Nota che il sostantivo con {-'a':n:suff,nolink} non deve essere migliore del sostantivo nudo in ogni modo possibile, solo in un modo che sia significativo per quel sostantivo. Per esempio un {mIv'a':n} non e' necessariamente piu' grande di un {mIv:n:1}, e un {toy'wI''a':n} probabilmente e' peggio sotto molti aspetti rispetto a un {toy'wI':n}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -110,6 +126,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 1</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -119,6 +136,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.1:src}</column>
     </table>
     <table name="mem">
@@ -134,6 +152,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="definition_pt">diminutivo (substantivo tipo 1)</column>
       <column name="definition_fi">vähättelevä diminutiivi (substantiiviliite 1)</column>
       <column name="definition_fr">diminutif (nom type 1)</column>
+      <column name="definition_it">diminutivo (nome tipo 1)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{-'a':n}</column>
       <column name="see_also"></column>
@@ -146,6 +165,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Il sostantivo formato con {-Hom:n:suff,nolink} si riferisce a qualcosa che e' piu' piccolo, meno importante o meno potente del sostantivo senza il suffisso.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -172,6 +192,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 1</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -181,6 +202,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.1:src}</column>
     </table>
     <table name="mem">
@@ -196,6 +218,7 @@ Note that the noun with {-'a':n:suff,nolink} need not be better than the bare no
       <column name="definition_pt">carinho (substantivo tipo 1)</column>
       <column name="definition_fi">hellittelevä diminutiivi (substantiiviliite 1)</column>
       <column name="definition_fr">affection (nom type 1)</column>
+      <column name="definition_it">affetto (nome tipo 1)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -210,6 +233,9 @@ It is suspected that a {qaghwI':n} is inserted before this suffix if the noun en
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' un suffisso usato raramente, che indica affetto. Di solito si attacca a una parola per un parente, o talvolta a un animale come un animale domestico.
+
+Si sospetta che un {qaghwI':n} venga inserito prima di questo suffisso se il sostantivo termina in vocale, ma non si conoscono esempi.</column>
       <column name="hidden_notes">In {Star Trek VI:src}, Azetbur was supposed to say {vavwI':n@@vav:n, -wI':n}. But this was said very softly, and sounded like {vavoy:n:nolink}, leading to the creation of this suffix.
 
 By coincidence, this sounds like the Cantonese word for "love" (愛).</column>
@@ -225,6 +251,7 @@ By coincidence, this sounds like the Cantonese word for "love" (愛).</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 1, -'oy</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -234,6 +261,7 @@ By coincidence, this sounds like the Cantonese word for "love" (愛).</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA 3.3.1:src}, [2] {KGT p.198:src}</column>
     </table>
     <table name="mem">
@@ -249,6 +277,7 @@ By coincidence, this sounds like the Cantonese word for "love" (愛).</column>
       <column name="definition_pt">plural (seres capazes de usar a linguagem) (substantivo tipo 2)</column>
       <column name="definition_fi">monikko (henkilöt, kielenkäyttäjät) (substantiiviliite 2)</column>
       <column name="definition_fr">pluriel (êtres capables d'utiliser un langage) (nom type 2)</column>
+      <column name="definition_it">plurale (esseri capaci di usare il linguaggio) (nome tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-mey:n}</column>
@@ -263,6 +292,9 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso si attacca a un sostantivo che si riferisce a esseri capaci di linguaggio quando c'e' piu' di uno di quel tipo di essere.
+
+Nota che l'uso di {-pu':n:suff,nolink} e' una proprieta' del sostantivo, non necessariamente delle cose a cui si riferisce. Per esempio, un gruppo di Klingon rimasti incapaci di parlare, o un gruppo di bambini Klingon troppo piccoli per capire il linguaggio, verrebbero comunque chiamati {tlhInganpu':n:nolink}.[2]</column>
       <column name="hidden_notes">The subject of the {KLI mailing list:src} message where this is explained was "long weekend with MO".</column>
       <column name="components"></column>
       <column name="examples">
@@ -275,6 +307,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -284,6 +317,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.2:src}, [2] {KLI mailing list 1998.05.28:src}</column>
     </table>
     <table name="mem">
@@ -299,6 +333,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="definition_pt">plural (parte do corpo) (substantivo tipo 2)</column>
       <column name="definition_fi">monikko (ruumiinosat) (substantiiviliite 2)</column>
       <column name="definition_fr">pluriel (parties du corps) (nom type 2)</column>
+      <column name="definition_it">plurale (parte del corpo) (nome tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-mey:n}</column>
@@ -311,6 +346,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso si usa per formare il plurale delle parti del corpo, sia che appartengano a esseri capaci di linguaggio sia a qualsiasi altro animale. Tuttavia, se una parte del corpo si separa da un essere e si trasforma in qualcosa che non e' piu' principalmente una parte del corpo, si usa invece {-mey:n:suff,nolink}. Per esempio, il plurale di {veDDIr:n} "pelliccia" e' {veDDIrmey:n:nolink} invece di {veDDIrDu':n:nolink}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -323,6 +359,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -332,6 +369,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.2:src}</column>
     </table>
     <table name="mem">
@@ -347,6 +385,7 @@ Note that whether {-pu':n:suff,nolink} is used is a property of the noun, and no
       <column name="definition_pt">plural (geral) (substantivo tipo 2)</column>
       <column name="definition_fi">monikko (yleinen) (substantiiviliite 2)</column>
       <column name="definition_fr">pluriel (général) (nom type 2)</column>
+      <column name="definition_it">plurale (generale) (nome tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-pu':n}, {-Du':n}</column>
@@ -363,6 +402,11 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' il suffisso generico per un sostantivo che non e' ne' un essere capace di linguaggio ne' una parte del corpo.
+
+Quando questo suffisso si usa per esseri capaci di usare il linguaggio (invece di {-pu':n:nolink}), aggiunge al significato la nozione di "sparsi qua e la'". Questo suffisso non si puo' usare per le parti del corpo (vedi {-Du':n:nolink}), ma questa regola viene talvolta violata dai poeti.
+
+Alcuni sostantivi sono intrinsecamente plurali nel significato, con forme singolari del tutto distinte. Questi sostantivi intrinsecamente plurali sono trattati come grammaticalmente singolari, nel senso che si usano per essi pronomi e prefissi verbali singolari. Quando il suffisso {-mey:n:nolink} si applica alle forme singolari di questi sostantivi, la parola plurale risultante porta la connotazione di "sparsi qua e la'".</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -379,6 +423,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -388,6 +433,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.2:src}</column>
     </table>
     <table name="mem">
@@ -403,6 +449,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">assim chamado (substantivo tipo 3)</column>
       <column name="definition_fi">niin sanottu (substantiiviliite 3)</column>
       <column name="definition_fr">soi-disant, prétendu (nom type 3)</column>
+      <column name="definition_it">cosiddetto (nome tipo 3)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -415,6 +462,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che il sostantivo e' usato in modo falso o ironico.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -427,6 +475,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 3</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -436,6 +485,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.3:src}</column>
     </table>
     <table name="mem">
@@ -451,6 +501,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">aparente (substantivo tipo 3)</column>
       <column name="definition_fi">ilmeisesti (substantiiviliite 3)</column>
       <column name="definition_fr">présumé (nom type 3)</column>
+      <column name="definition_it">apparente (nome tipo 3)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -463,6 +514,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che chi parla pensa che l'oggetto indicato dal sostantivo sia descritto accuratamente da esso, ma ha qualche dubbio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -475,6 +527,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 3</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -484,6 +537,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.3:src}</column>
     </table>
     <table name="mem">
@@ -499,6 +553,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">definitivo (substantivo tipo 3)</column>
       <column name="definition_fi">selvästi (substantiiviliite 3)</column>
       <column name="definition_fr">certain, sûr (nom type 3)</column>
+      <column name="definition_it">definito (nome tipo 3)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -511,6 +566,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che chi parla non ha dubbi che l'oggetto indicato dal sostantivo sia descritto accuratamente da esso.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -523,6 +579,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 3</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -532,6 +589,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.3:src}</column>
     </table>
     <table name="mem">
@@ -547,6 +605,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">meu (substantivo tipo 4)</column>
       <column name="definition_fi">minun, -ni (substantiiviliite 4)</column>
       <column name="definition_fr">mon, ma, mes (nom type 4)</column>
+      <column name="definition_it">mio (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-wI':n}, {jIH:n:1,pro}</column>
@@ -559,6 +618,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' considerato spregiativo usare questo suffisso su un sostantivo che si riferisce a un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -570,6 +630,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -579,6 +640,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -594,6 +656,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">meu (substantivo capaz de usar a linguagem) (substantivo tipo 4)</column>
       <column name="definition_fi">minun, -ni (henkilöstä, kielenkäyttäjästä) (substantiiviliite 4)</column>
       <column name="definition_fr">mon, ma, mes (nom capable d'utiliser un langage) (nom type 4)</column>
+      <column name="definition_it">mio (essere capace di linguaggio) (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-wIj:n}, {jIH:n:1,pro}</column>
@@ -606,6 +669,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Vedi sotto {-pu':n:suff} per una spiegazione di quando un sostantivo e' considerato un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -617,6 +681,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -626,6 +691,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -641,6 +707,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">nosso (substantivo type 4)</column>
       <column name="definition_fi">meidän, -mme (substantiiviliite 4)</column>
       <column name="definition_fr">notre, nos (nom type 4)</column>
+      <column name="definition_it">nostro (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-ma':n}, {maH:n:1h,pro}</column>
@@ -653,6 +720,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' considerato spregiativo usare questo suffisso su un sostantivo che si riferisce a un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -664,6 +732,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -673,6 +742,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -688,6 +758,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">nosso (substantivo capaz de usar a linguagem) (substantivo tipo 4)</column>
       <column name="definition_fi">meidän, -mme (henkilöstä, kielenkäyttäjästä) (substantiiviliite 4)</column>
       <column name="definition_fr">notre, nos (nom capable d'utiliser un langage) (nom type 4)</column>
+      <column name="definition_it">nostro (essere capace di linguaggio) (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-maj:n}, {maH:n:1h,pro}</column>
@@ -700,6 +771,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Vedi sotto {-pu':n:suff} per una spiegazione di quando un sostantivo e' considerato un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -711,6 +783,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -720,6 +793,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -735,6 +809,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">seu/teu (substantivo tipo 4)</column>
       <column name="definition_fi">sinun, -si (substantiiviliite 4)</column>
       <column name="definition_fr">ton, ta, tes (nom type 4)</column>
+      <column name="definition_it">tuo (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-lI':n}, {SoH:n}</column>
@@ -747,6 +822,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' considerato spregiativo usare questo suffisso su un sostantivo che si riferisce a un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -758,6 +834,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -767,6 +844,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -782,6 +860,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">seu/teu (substantivo capaz de usar a linguagem) (substantivo tipo 4)</column>
       <column name="definition_fi">sinun, -si (henkilöstä, kielenkäyttäjästä) (substantiiviliite 4)</column>
       <column name="definition_fr">ton, ta, tes (nom capable d'utiliser un langage) (nom type 4)</column>
+      <column name="definition_it">tuo (essere capace di linguaggio) (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-lIj:n}, {SoH:n}</column>
@@ -794,6 +873,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Vedi sotto {-pu':n:suff} per una spiegazione di quando un sostantivo e' considerato un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -805,6 +885,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -814,6 +895,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -829,6 +911,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">seus/vosso (plural) (substantivo tipo 4)</column>
       <column name="definition_fi">teidän, -nne (substantiiviliite 4)</column>
       <column name="definition_fr">votre, vos (nom type 4)</column>
+      <column name="definition_it">vostro (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-ra':n}, {tlhIH:n}</column>
@@ -841,6 +924,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' considerato spregiativo usare questo suffisso su un sostantivo che si riferisce a un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -852,6 +936,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -861,6 +946,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -876,6 +962,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">seus/vosso (plural) (substantivo capaz de usar o idioma) (substantivo tipo 4)</column>
       <column name="definition_fi">teidän, -nne (henkilöstä, kielenkäyttäjästä) (substantiiviliite 4)</column>
       <column name="definition_fr">votre, vos (nom capable d'utiliser un langage) (nom type 4)</column>
+      <column name="definition_it">vostro (essere capace di linguaggio) (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-raj:n}, {tlhIH:n}</column>
@@ -888,6 +975,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Vedi sotto {-pu':n:suff} per una spiegazione di quando un sostantivo e' considerato un essere capace di linguaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -899,6 +987,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -908,6 +997,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -923,6 +1013,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">dele, dela (substantivo tipo 4)</column>
       <column name="definition_fi">hänen, sen, -nsa/-nsä (substantiiviliite 4)</column>
       <column name="definition_fr">son, sa, ses (nom type 4)</column>
+      <column name="definition_it">suo, sua (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{'oH:n}, {ghaH:n}</column>
@@ -935,6 +1026,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -946,6 +1038,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -955,6 +1048,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -970,6 +1064,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">deles / delas (substantivo tipo 4)</column>
       <column name="definition_fi">heidän, -nsa/-nsä (substantiiviliite 4)</column>
       <column name="definition_fr">leur, leurs (nom type 4)</column>
+      <column name="definition_it">loro (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{bIH:n}, {chaH:n}</column>
@@ -982,6 +1077,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -993,6 +1089,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1002,6 +1099,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
@@ -1017,6 +1115,7 @@ Some nouns are inherently plural in meaning, with singular forms which are utter
       <column name="definition_pt">esse (substantivo tipo 4)</column>
       <column name="definition_fi">tämä, nämä (substantiiviliite 4)</column>
       <column name="definition_fr">ce ...-ci (nom type 4)</column>
+      <column name="definition_it">questo (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-vetlh:n}</column>
@@ -1031,6 +1130,9 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Indica che il sostantivo si riferisce a un oggetto vicino o che e' il soggetto della conversazione.[1]
+
+Per la maggior parte delle parole che indicano un periodo di tempo fisso, questo suffisso indica il periodo attuale: {DISvam:n:nolink} "l'anno in corso", {jarvam:n:nolink} "il mese in corso", {Hoghvam:n:nolink} "la settimana in corso", ecc. Tuttavia {jajvam:n} "il giorno in corso" non e' del tutto intercambiabile con {DaHjaj:n} "oggi".[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1042,6 +1144,7 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1051,6 +1154,7 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}, [2] {msn 1997.06.29:src}</column>
     </table>
     <table name="mem">
@@ -1066,6 +1170,7 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="definition_pt">aquele (substantivo tipo 4)</column>
       <column name="definition_fi">tuo, nuo (substantiiviliite 4)</column>
       <column name="definition_fr">ce ...-là (nom type 4)</column>
+      <column name="definition_it">quello (nome tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-vam:n}</column>
@@ -1078,6 +1183,7 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Indica che il sostantivo si riferisce a un oggetto che non e' nelle vicinanze o che viene ripreso come argomento della conversazione.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1089,6 +1195,7 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1098,10 +1205,10 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.4:src}</column>
     </table>
     <table name="mem">
-      <!-- This article has some info on the similarity of {-Daq} to the Mutsun suffix. https://www.santacruzsentinel.com/2013/11/09/klingons-connection-star-trek-helps-revitalize-ohlone-language/ -->
       <column name="_id"></column>
       <column name="entry_name">-Daq</column>
       <column name="part_of_speech">n:suff,klcp1</column>
@@ -1114,6 +1221,7 @@ For most words designating a fixed period of time, this suffix indicates the cur
       <column name="definition_pt">locativo (substantivo tipo 5)</column>
       <column name="definition_fi">lokatiivi, -ssa/-ssä, -:n (substantiiviliite 5)</column>
       <column name="definition_fr">locatif (nom type 5)</column>
+      <column name="definition_it">locativo (nome tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{-vo':n:suff}</column>
       <column name="see_also">{Daq:n:1}, {naDev:n}, {pa':n:2}, {Dat:n}, {chegh:v}</column>
@@ -1130,6 +1238,11 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che un'azione avviene (o e' avvenuta o avverra') nelle vicinanze del sostantivo a cui e' attaccato.[1] Tipicamente si puo' usare solo per luoghi fisici.[2]
+
+Alcuni verbi hanno nozioni locative nel loro significato, e bisogna fare attenzione usando {-Daq:n:suff,nolink} con tali verbi. Vedi {ghoS:v:1} e {jaH:v} per maggiori dettagli. Con verbi di sparo, come {baH:v} e {bach:v}, {-Daq:n:suff,nolink} segna il bersaglio.
+
+Quando un verbo si usa come aggettivo, questo suffisso e gli altri suffissi di tipo 5 si attaccano al verbo invece che al sostantivo.</column>
       <column name="hidden_notes">This was influenced by the locative "-tak" in the Mutsun language, which Marc Okrand wrote his Ph.D. dissertation on.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1141,6 +1254,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1150,6 +1264,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.5, 3.4, 4.4:src}, [2] {s.k 1998.03.23:src}</column>
     </table>
     <table name="mem">
@@ -1165,6 +1280,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="definition_pt">de (substantivo tipo 5)</column>
       <column name="definition_fi">elatiivi, -sta/-stä (substantiiviliite 5)</column>
       <column name="definition_fr">de (venant, sortant d'un lieu) (nom type 5)</column>
+      <column name="definition_it">da (nome tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{-Daq:n:suff}</column>
       <column name="see_also">{chegh:v}</column>
@@ -1177,6 +1293,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso si usa quando l'azione va in una direzione lontana dal sostantivo a cui e' attaccato.[1] Si puo' tipicamente usare solo per luoghi fisici.[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1188,6 +1305,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1197,6 +1315,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.5:src}, [2] {s.k 1998.03.23:src}</column>
     </table>
     <table name="mem">
@@ -1212,6 +1331,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="definition_pt">porque, devido a (substantivo tipo 5)</column>
       <column name="definition_fi">kausatiivi, koska, vuoksi (substantiiviliite 5)</column>
       <column name="definition_fr">à cause de (nom type 5)</column>
+      <column name="definition_it">perché, a causa di (nome tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1224,6 +1344,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Esiste un suffisso verbale {-mo':v} con lo stesso significato.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1235,6 +1356,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1244,6 +1366,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.5:src}</column>
     </table>
     <table name="mem">
@@ -1259,6 +1382,7 @@ When a verb is used adjectivally, this suffix and the other type 5 noun suffixes
       <column name="definition_pt">para (substantivo tipo 5)</column>
       <column name="definition_fi">datiivi, -lle (substantiiviliite 5)</column>
       <column name="definition_fr">pour, objet indirect (nom type 5)</column>
+      <column name="definition_it">per (nome tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{vI'Hop:n}</column>
@@ -1275,6 +1399,11 @@ See {qawmoH:v} for an explanation of how this suffix is used with the verb suffi
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che il sostantivo a cui e' attaccato e' il beneficiario dell'azione.
+
+Si usa per indicare il complemento indiretto quando il complemento oggetto e' il destinatario dell'azione. ({TKDA 6.8:src})
+
+Vedi {qawmoH:v} per una spiegazione di come questo suffisso si usa col suffisso verbale {-moH:v}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1286,6 +1415,7 @@ See {qawmoH:v} for an explanation of how this suffix is used with the verb suffi
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1295,6 +1425,7 @@ See {qawmoH:v} for an explanation of how this suffix is used with the verb suffi
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.5:src}</column>
     </table>
     <table name="mem">
@@ -1310,6 +1441,7 @@ See {qawmoH:v} for an explanation of how this suffix is used with the verb suffi
       <column name="definition_pt">tópico (substantivo tipo 5)</column>
       <column name="definition_fi">aiheellistin (substantiiviliite 5)</column>
       <column name="definition_fr">thème (nom type 5)</column>
+      <column name="definition_it">tema (nome tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1330,6 +1462,15 @@ Do not confuse this suffix with the pronoun {'e':n:pro}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso enfatizza che il sostantivo a cui e' attaccato e' l'argomento della frase.[1] Si usa coi pronomi per formare costruzioni "essere".[2] Si usa anche per chiarire quale sostantivo sia quello principale in una frase relativa (vedi {-bogh:v}).[4]
+
+Se il sostantivo complemento oggetto e' marcato con {-'e':n:suff,nolink}, puo' venire prima degli avverbiali, che precedono comunque il verbo.[3]
+
+Per usare {-'e':n:suff,nolink} su una serie di sostantivi (cioe' sostantivi uniti con uno tra {je:conj}, {joq:conj}, o {ghap:conj}), deve essere attaccato a ciascun sostantivo individualmente.[4] Cio' puo' accadere se ci sono piu' sostantivi principali in una frase relativa, o se il soggetto di una costruzione "essere" consiste di piu' cose.
+
+Nel dialetto morskano (vedi {mo'rISqa':n}), questo suffisso non si usa per marcare il soggetto nelle costruzioni "essere". Se il suffisso si usa in tale frase, svolge la sua solita funzione di enfasi.[5]
+
+Non confondere questo suffisso col pronome {'e':n:pro}.</column>
       <column name="hidden_notes">The example from {TKD:src} contains an error: the {jI-:sen:nolink} prefix was omitted by mistake.[7]
 
 In {HQ 4.2:src}, this suffix is also described as a focus marker.[4]</column>
@@ -1347,6 +1488,7 @@ In {HQ 4.2:src}, this suffix is also described as a focus marker.[4]</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">noun type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1356,6 +1498,7 @@ In {HQ 4.2:src}, this suffix is also described as a focus marker.[4]</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.3.5:src}, [2] {TKD 6.3:src}, [3] {TKDA 6.7:src}, [4] {HQ 4.2, p.5-6, Jun. 1995:src}, [5] {KGT p.23:src}, [6] {SkyBox cards:src}, [7] {KLI mailing list 2021.12.21:src}</column>
     </table>
     <table name="mem">
@@ -1371,6 +1514,7 @@ In {HQ 4.2:src}, this suffix is also described as a focus marker.[4]</column>
       <column name="definition_pt">si mesmo (verbal tipo 1)</column>
       <column name="definition_fi">itseään (verbipääte 1)</column>
       <column name="definition_fr">soi-même (verbe type 1)</column>
+      <column name="definition_it">se stesso (verbo tipo 1)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1385,6 +1529,9 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Quando si usa questo suffisso, il prefisso verbale deve indicare "nessun complemento oggetto".[1]
+
+Per macchine, dispositivi meccanici, porte automatiche, ecc., questo suffisso puo' indicare che qualcosa accade "automaticamente".[2]</column>
       <column name="hidden_notes">"Ego".</column>
       <column name="components"></column>
       <column name="examples">
@@ -1409,6 +1556,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 1, I-me, you-you, he-him, she-her, it-it, we-us, they-them</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1418,6 +1566,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.1:src}, [2] {Saarbrücken qepHom'a' 2021:src}</column>
     </table>
     <table name="mem">
@@ -1433,6 +1582,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">um ao outro (verbal tipo 1)</column>
       <column name="definition_fi">toisiaan (verbipääte 1)</column>
       <column name="definition_fr">l'un l'autre, les uns les autres (verbe type 1)</column>
+      <column name="definition_it">l'un l'altro, a vicenda (verbo tipo 1)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1445,6 +1595,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso si usa solo con soggetti plurali. Quando si usa questo suffisso, il prefisso verbale deve indicare "nessun complemento oggetto".</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1456,6 +1607,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 1, we-us, you-you, they-them</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1465,6 +1617,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.1:src}</column>
     </table>
     <table name="mem">
@@ -1480,6 +1633,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">necessidade (verbal tipo 2)</column>
       <column name="definition_fi">tarve (verbipääte 2)</column>
       <column name="definition_fr">devoir, falloir (verbe type 2)</column>
+      <column name="definition_it">aver bisogno di, dovere (verbo tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{tlheb:v}</column>
@@ -1492,6 +1646,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che il soggetto ha bisogno di compiere l'azione.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1503,6 +1658,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1512,6 +1668,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.2:src}</column>
     </table>
     <table name="mem">
@@ -1527,6 +1684,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">querendo (verbal tipo 2)</column>
       <column name="definition_fi">halukas (verbipääte 2)</column>
       <column name="definition_fr">disposé (verbe type 2)</column>
+      <column name="definition_it">disposto (verbo tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1539,6 +1697,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che il soggetto e' disposto a compiere l'azione.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1550,6 +1709,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1559,6 +1719,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.2:src}</column>
     </table>
     <table name="mem">
@@ -1574,6 +1735,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">pronto, preparado (referente aos seres) (verbal tipo 2)</column>
       <column name="definition_fi">valmis (henkilöstä) (verbipääte 2)</column>
       <column name="definition_fr">prêt, préparé (se référant aux êtres) (verbe type 2)</column>
+      <column name="definition_it">pronto, preparato (riferito a esseri) (verbo tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1586,6 +1748,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Il verbo {ghuS:v:0} non prende mai il suffisso {-rup:v:suff,nolink}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1597,6 +1760,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1606,6 +1770,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.2:src}</column>
     </table>
     <table name="mem">
@@ -1621,6 +1786,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">pronto, preparado (referindo a dispositivos) (verbal tipo 2)</column>
       <column name="definition_fi">valmis (asiasta) (verbipääte 2)</column>
       <column name="definition_fr">prêt, configuré (se référant aux appareils) (verbe de type 2)</column>
+      <column name="definition_it">pronto, predisposto (riferito a dispositivi) (verbo tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1633,6 +1799,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -1645,6 +1812,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1654,6 +1822,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.2:src}</column>
     </table>
     <table name="mem">
@@ -1669,6 +1838,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">com medo (verbal tipo 2)</column>
       <column name="definition_fi">pelokas (verbipääte 2)</column>
       <column name="definition_fr">avoir peur (verbe type 2)</column>
+      <column name="definition_it">avere paura (verbo tipo 2)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1681,6 +1851,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso si usa raramente con un soggetto in prima persona, poiche' e' culturalmente tabu.[1]</column>
       <column name="hidden_notes">It's not clear if the taboo still applies if this suffix is negated with {-be':v:suff}. The taboo is described on p.37. Three example sentences on p.49 illustrating the rover {-qu':v:suff} use the prefix {pI-:v:pref} with {-vIp:v:suff,nolink} and {-be':v:suff,nolink} without mentioning it.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1692,6 +1863,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 2</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1701,6 +1873,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.2:src}</column>
     </table>
     <table name="mem">
@@ -1716,6 +1889,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">mudança de estado, mudança de direção (verbal tipo 3)</column>
       <column name="definition_fi">alkaa tehdä, muuttua (tilassa, suunnassa) (verbipääte 3)</column>
       <column name="definition_fr">changement d'état, changement de direction (verbe type 3)</column>
+      <column name="definition_it">cambiamento di stato, cambiamento di direzione (verbo tipo 3)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{choH:v}</column>
@@ -1728,6 +1902,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che l'azione descritta dal verbo comporta un cambiamento rispetto allo stato delle cose precedente all'azione. La traduzione italiana di questo suffisso puo' essere "diventare" o "cominciare a".</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1739,6 +1914,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 3, become, begin to</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1748,6 +1924,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.3:src}</column>
     </table>
     <table name="mem">
@@ -1763,6 +1940,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">resumir, fazer novamente (verbal tipo 3)</column>
       <column name="definition_fi">jatkaa, tehdä uudestaan (verbipääte 3)</column>
       <column name="definition_fr">reprendre, refaire (verbe type 3)</column>
+      <column name="definition_it">riprendere, rifare (verbo tipo 3)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1775,6 +1953,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso implica che l'azione era in corso, poi si e' interrotta, e poi e' ricominciata.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1786,6 +1965,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 3</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1795,6 +1975,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.3:src}</column>
     </table>
     <table name="mem">
@@ -1810,6 +1991,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">causa (verbal tipo 4)</column>
       <column name="definition_fi">aiheuttaa, -taa (verbipääte 4)</column>
       <column name="definition_fr">faire faire qch, causatif (verbe type 4)</column>
+      <column name="definition_it">far fare, causativo (verbo tipo 4)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1822,6 +2004,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Vedi {qawmoH:v} per un esempio di come usarlo con un verbo che regge un complemento oggetto.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -1840,6 +2023,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 4</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1849,6 +2033,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.4:src}, [2] {SkyBox S20:src} (reprinted in {HQ 5.2, p.14, Jun. 1996:src}), [3] {paq'batlh 2ed p.174-175:src}</column>
     </table>
     <table name="mem">
@@ -1864,6 +2049,7 @@ For machines, mechanical devices, automatic doors, etc., this suffix can indicat
       <column name="definition_pt">sujeito indefinido (verbal tipo 5)</column>
       <column name="definition_fi">määrittelemätön tekijä (verbipääte 5)</column>
       <column name="definition_fr">sujet indéfini (on) (verbe type 5)</column>
+      <column name="definition_it">soggetto indefinito (verbo tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{tu'lu':v}, {vay':n}</column>
@@ -1878,6 +2064,9 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che il soggetto e' sconosciuto, indefinito, o generico. Si usa solo con prefissi che normalmente indicano un complemento oggetto di terza persona singolare ({vI-:v}, {Da-:v}, {wI-:v}, {bo-:v}, e {lu-:v}; e anche {0:v:pref}). Usati con questo suffisso, questi prefissi cambiano significato cosi' che invece di indicare persona e numero del soggetto, indicano persona e numero del complemento oggetto.[1]
+
+Usi multipli di {-lu'} in una frase complessa si riferiscono allo stesso soggetto indefinito.[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -1890,6 +2079,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1899,6 +2089,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.5:src}, [2] {KLI mailing list 2022.06.11:src}</column>
     </table>
     <table name="mem">
@@ -1914,6 +2105,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="definition_pt">capaz, poder (verbal tipo 5)</column>
       <column name="definition_fi">voida, osata (verbipääte 5)</column>
       <column name="definition_fr">pouvoir, savoir, être capable de (verbe type 5)</column>
+      <column name="definition_it">potere, essere capace (verbo tipo 5)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{laH:n}</column>
@@ -1926,6 +2118,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1937,6 +2130,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 5</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1946,6 +2140,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.5:src}</column>
     </table>
     <table name="mem">
@@ -1961,6 +2156,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="definition_pt">pode-se (verbal tipo 5 - não gramatical)</column>
       <column name="definition_fi">osataan, voidaan (verbipääte 5, kieliopin vastainen)</column>
       <column name="definition_fr">on peut (verbe de type 5 - agrammatical)</column>
+      <column name="definition_it">si può (verbo tipo 5 - agrammaticale)</column>
       <column name="synonyms">{-la':v}</column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1973,6 +2169,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Alcuni parlanti usano questo per combinare {-lu':v} e {-laH:v} in un solo suffisso, per esprimere contemporaneamente soggetto indefinito e capacita'. Nessuno accetta questa costruzione come grammaticale, ma la sua scorrettezza e' cio' che le da' forza retorica. Dovrebbe essere evitata a meno che non si sia molto a proprio agio con le sfumature dello stile Klingon.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -1984,6 +2181,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1993,6 +2191,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.181:src}</column>
     </table>
     <table name="mem">
@@ -2008,6 +2207,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="definition_pt">pode-se (verbal tipo 5 - não gramatical)</column>
       <column name="definition_fi">osataan, voidaan (verbipääte 5, kieliopin vastainen)</column>
       <column name="definition_fr">on peut (verbe de type 5 - agrammatical)</column>
+      <column name="definition_it">si può (verbo tipo 5 - agrammaticale)</column>
       <column name="synonyms">{-luH:v}</column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2020,6 +2220,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Alcuni parlanti usano questo per combinare {-lu':v} e {-laH:v} in un solo suffisso, per esprimere contemporaneamente soggetto indefinito e capacita'. Nessuno accetta questa costruzione come grammaticale, ma la sua scorrettezza e' cio' che le da' forza retorica. Dovrebbe essere evitata a meno che non si sia molto a proprio agio con le sfumature dello stile Klingon.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2031,6 +2232,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2040,6 +2242,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.181:src}</column>
     </table>
     <table name="mem">
@@ -2055,6 +2258,7 @@ Multiple uses of {-lu'} in a complex sentence refer back to the same indefinite 
       <column name="definition_pt">claramente, perfeitamente (verbal tipo 6)</column>
       <column name="definition_fi">täydellisesti (verbipääte 6)</column>
       <column name="definition_fr">clairement, parfaitement (verbe de type 6)</column>
+      <column name="definition_it">chiaramente, perfettamente (verbo tipo 6)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2069,6 +2273,9 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Usato con alcuni verbi di combattimento, questo suffisso implica che il combattimento si risolve con la morte (vedi {Suvchu':v}, {Hay'chu':v}).[2, p.49]
+
+Usato con {chuH:v:1}, significa che l'obiettivo e' effettivamente colpito dalla lancia lanciata.[2, p.64]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2082,6 +2289,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 6, completely, fully</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2091,6 +2299,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.6:src}, [2] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -2106,6 +2315,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="definition_pt">certamente, sem dúvida (verbal tipo 6)</column>
       <column name="definition_fi">varmasti, kiistatta (verbipääte 6)</column>
       <column name="definition_fr">certainement, sans aucun doute (type de verbe 6)</column>
+      <column name="definition_it">certamente, senza dubbio (verbo tipo 6)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2118,6 +2328,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2129,6 +2340,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 6</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2138,6 +2350,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.6:src}</column>
     </table>
     <table name="mem">
@@ -2153,6 +2366,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="definition_pt">obviamente (verbal tipo 6)</column>
       <column name="definition_fi">selvästi (verbipääte 6)</column>
       <column name="definition_fr">évidemment (verbe type 6)</column>
+      <column name="definition_it">ovviamente (verbo tipo 6)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2165,6 +2379,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che chi parla pensa che l'affermazione sia ovvia per l'ascoltatore.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2176,6 +2391,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 6</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2185,6 +2401,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA 4.2.6:src}</column>
     </table>
     <table name="mem">
@@ -2200,6 +2417,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="definition_pt">aparentemente (verbal tipo 6)</column>
       <column name="definition_fi">ilmeisesti (verbipääte 6)</column>
       <column name="definition_fr">apparemment (verbe type 6)</column>
+      <column name="definition_it">apparentemente, a quanto pare (verbo tipo 6)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2212,6 +2430,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso esprime incertezza da parte di chi parla. Si puo' tradurre come "penso" o "sospetto".</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2223,6 +2442,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 6, suspect, think</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2232,6 +2452,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.6:src}</column>
     </table>
     <table name="mem">
@@ -2247,6 +2468,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="definition_pt">perfeito (verbal tipo 7)</column>
       <column name="definition_fi">perfektiivi (verbipääte 7)</column>
       <column name="definition_fr">perfectif (verbe type 7)</column>
+      <column name="definition_it">perfettivo (verbo tipo 7)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2259,6 +2481,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che un'azione e' completata.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2270,6 +2493,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 7</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2279,6 +2503,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.7:src}</column>
     </table>
     <table name="mem">
@@ -2294,6 +2519,7 @@ When used with {chuH:v:1}, it means the target is actually hit by the thrown spe
       <column name="definition_pt">concluído, feito (verbal tipo 7)</column>
       <column name="definition_fi">suoritettu, tehty (intentionaali) (verbipääte 7)</column>
       <column name="definition_fr">accompli, fini (verbe type 7)</column>
+      <column name="definition_it">compiuto, fatto (verbo tipo 7)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2308,6 +2534,9 @@ There is a special verbal construction, {rIntaH:v}, which denotes a similar mean
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che un'azione e' completata, e l'attivita' e' stata compiuta deliberatamente.
+
+Esiste una costruzione verbale speciale, {rIntaH:v}, che denota un significato simile, ma con l'ulteriore connotazione di definitivita'.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2319,6 +2548,7 @@ There is a special verbal construction, {rIntaH:v}, which denotes a similar mean
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 7</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2328,6 +2558,7 @@ There is a special verbal construction, {rIntaH:v}, which denotes a similar mean
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.7:src}</column>
     </table>
     <table name="mem">
@@ -2343,6 +2574,7 @@ There is a special verbal construction, {rIntaH:v}, which denotes a similar mean
       <column name="definition_pt">contínuo (verbal tipo 7)</column>
       <column name="definition_fi">imperfektiivi, jatkuva tekeminen (verbipääte 7)</column>
       <column name="definition_fr">continu (verbe type 7)</column>
+      <column name="definition_it">continuo (verbo tipo 7)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-vIS:v:suff}</column>
@@ -2357,6 +2589,9 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che l'azione e' in corso.
+
+Usando un pronome come costruzione "essere" per identificare la posizione di qualcosa, e' piu' comune usare {-taH:v:nolink} parlando di cose piuttosto mobili e omettere per cose generalmente immobili o raramente spostate, ma e' solo una tendenza, non una regola.[3]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2370,6 +2605,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 7, always</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2379,6 +2615,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.7:src}, [2] {KGT p.25:src}, [3] {KLI mailing list 2020.02.11:src}</column>
     </table>
     <table name="mem">
@@ -2394,6 +2631,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="definition_pt">progresso (verbal tipo 7)</column>
       <column name="definition_fi">progressiivi, edistyminen (verbipääte 7)</column>
       <column name="definition_fr">en cours (verbe type 7)</column>
+      <column name="definition_it">in corso, progressivo (verbo tipo 7)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2406,6 +2644,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che l'azione e' in corso e procede verso un obiettivo o punto di arresto conosciuto.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2417,6 +2656,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 7</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2426,6 +2666,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.7:src}</column>
     </table>
     <table name="mem">
@@ -2441,6 +2682,7 @@ When using a pronoun as a "to be" construction to identify the location of somet
       <column name="definition_pt">honorífico (verbal tipo 8)</column>
       <column name="definition_fi">kunnioitus (verbipääte 8)</column>
       <column name="definition_fr">honorifique (verbe type 8)</column>
+      <column name="definition_it">onorifico (verbo tipo 8)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{yI':v}</column>
@@ -2455,6 +2697,9 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso viene usato raramente dai Klingon. Di solito esprime estrema cortesia o deferenza, e normalmente si usa solo rivolgendosi a un superiore.[1]
+
+Questo suffisso si usa anche con alcuni verbi di combattimento per indicare che il verbo si riferisce a un attacco suicida. Per esempio {HIvneS:v} implica che il suicidio fa parte del piano d'attacco, e analogamente {HubneS:v} implica che il suicidio fa parte del piano di difesa.[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2468,6 +2713,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">honourific, verb type 8</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2477,6 +2723,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.8:src}, [2] {KGT p.49:src}, [3] {PK:src}</column>
     </table>
     <table name="mem">
@@ -2492,6 +2739,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">quando, assim que (verbal tipo 9)</column>
       <column name="definition_fi">heti kun (verbipääte 9)</column>
       <column name="definition_fr">quand, dès que (verbe type 9)</column>
+      <column name="definition_it">quando, non appena (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2504,6 +2752,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2515,6 +2764,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2524,6 +2774,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9, 6.2.2:src}</column>
     </table>
     <table name="mem">
@@ -2539,6 +2790,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">se (verbal tipo 9)</column>
       <column name="definition_fi">jos (verbipääte 9)</column>
       <column name="definition_fr">si (verbe type 9)</column>
+      <column name="definition_it">se (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2551,6 +2803,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2562,6 +2815,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2571,6 +2825,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9, 6.2.2:src}</column>
     </table>
     <table name="mem">
@@ -2586,6 +2841,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">antes de (verbal tipo 9)</column>
       <column name="definition_fi">ennen kun (verbipääte 9)</column>
       <column name="definition_fr">avant de (type de verbe 9)</column>
+      <column name="definition_it">prima di (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2598,6 +2854,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2610,6 +2867,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2619,6 +2877,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9, 6.2.2:src}</column>
     </table>
     <table name="mem">
@@ -2634,6 +2893,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">enquanto (verbal tipo 9)</column>
       <column name="definition_fi">kun, -en, -essa (verbipääte 9)</column>
       <column name="definition_fr">pendant que (verbe type 9)</column>
+      <column name="definition_it">mentre (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2646,6 +2906,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Si usa sempre con il suffisso di tipo 7 {-taH:v}.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2657,6 +2918,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2666,6 +2928,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9, 6.2.2:src}</column>
     </table>
     <table name="mem">
@@ -2681,6 +2944,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">devido a, por causa de (verbal tipo 9)</column>
       <column name="definition_fi">koska (verbipääte 9)</column>
       <column name="definition_fr">parce que, à cause de (type de verbe 9)</column>
+      <column name="definition_it">a causa di, per colpa di (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2693,6 +2957,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Esiste un suffisso nominale {-mo':n} con lo stesso significato.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2704,6 +2969,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2713,6 +2979,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA 4.2.9:src}</column>
     </table>
     <table name="mem">
@@ -2728,6 +2995,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">o qual (verbal tipo 9)</column>
       <column name="definition_fi">joka (verbipääte 9)</column>
       <column name="definition_fr">qui, que (marque proposition relative) (type de verbe 9)</column>
+      <column name="definition_it">che, il quale (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2740,6 +3008,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2751,6 +3020,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2760,6 +3030,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9, 6.2.3:src}</column>
     </table>
     <table name="mem">
@@ -2775,6 +3046,7 @@ This suffix is also used with some verbs of fighting to indicate that the verb r
       <column name="definition_pt">para, com a finalidade de, a fim de (verbal tipo 9)</column>
       <column name="definition_fi">jotta, -ksi (verbipääte 9)</column>
       <column name="definition_fr">pour, pour que, dans le but de, afin de (type de verbe 9)</column>
+      <column name="definition_it">per, allo scopo di, per poter (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2789,6 +3061,9 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">La frase di scopo precede sempre il sostantivo o verbo di cui descrive lo scopo.[1]
+
+Esiste un articolo in {HQ 7.3:src} che esamina le frasi {-meH:v:suff,nolink} che modificano sostantivi.[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2800,6 +3075,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2809,6 +3085,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9, 6.2.4:src}, [2] {HQ 7.3, p.6, Sep. 1998:src}</column>
     </table>
     <table name="mem">
@@ -2824,6 +3101,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="definition_pt">interrogativo (verbal tipo 9)</column>
       <column name="definition_fi">interrogatiivi (verbipääte 9)</column>
       <column name="definition_fr">interrogatif (verbe type 9)</column>
+      <column name="definition_it">interrogativo (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{HIja':excl}, {HISlaH:excl}, {ghobe':excl}</column>
@@ -2836,6 +3114,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">While the interrogative suffix cannot be used on a noun, in {Star Trek V:src}, a surprised Captain Klaa says the line {'entepray''a'?:sen:nolink} which is captioned "Enterprise?" In the episode {DSC - Si vis pacem, para bellum:src} (whose Klingon lines were not written by Marc Okrand), Kol says {QIn'a'?:sen:nolink} which is captioned as "A message?" If these are instances of the interrogative suffix being attached to nouns, the grammar has not been explained.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2847,6 +3126,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2856,6 +3136,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.2.9:src}</column>
     </table>
     <table name="mem">
@@ -2871,6 +3152,7 @@ There is an article in {HQ 7.3:src} which examines {-meH:v:suff,nolink} clauses 
       <column name="definition_pt">que (desejo) (verbal tipo 9)</column>
       <column name="definition_fi">jussiivi, -koon/-koot (verbipääte 9)</column>
       <column name="definition_fr">puisse (vœux) (verbe type 9)</column>
+      <column name="definition_it">possa, che (augurio) (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{jIn:v}</column>
@@ -2885,6 +3167,9 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso esprime un desiderio o augurio da parte di chi parla che qualcosa avvenga nel futuro.[1]
+
+Questo suffisso si attacca al verbo nei toast, che va sempre per ultimo tranne nei dialetti di {Sa'Qej Sep:n} e {noHva'Dut Sep:n}.[2]</column>
       <column name="hidden_notes">It is stated in {TKDA:src} that when this suffix is used, there is never a Type 7 aspect suffix.[1] However, this "rule" is contradicted by canon, as can be seen from the examples. It was later explained that there are circumstances under which {-taH:v} is allowed with {-jaj:v:nolink}, though it wasn't explained what those circumstances were.[3]</column>
       <column name="components"></column>
       <column name="examples">
@@ -2898,6 +3183,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2907,6 +3193,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA 4.2.9:src}, [2] {KGT p.25-26:src}, [3] {KLI mailing list 2022.06.11:src}</column>
     </table>
     <table name="mem">
@@ -2922,6 +3209,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="definition_pt">quem faz, coisa que faz (verbal tipo 9)</column>
       <column name="definition_fi">joka tekee, -ja/-jä (verbipääte 9)</column>
       <column name="definition_fr">celui qui fait/est, chose qui fait/est (type de verbe 9)</column>
+      <column name="definition_it">colui che fa/è, cosa che fa/è (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2934,6 +3222,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2945,6 +3234,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2954,6 +3244,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 3.2.2, 4.2.9:src}</column>
     </table>
     <table name="mem">
@@ -2969,6 +3260,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="definition_pt">nominalizador (verbal tipo 9)</column>
       <column name="definition_fi">substantivisoija, -uus/-yys (verbipääte 9)</column>
       <column name="definition_fr">nominaliseur (verbe type 9)</column>
+      <column name="definition_it">nominalizzatore (verbo tipo 9)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2981,6 +3273,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämän päätteen kanssa pitää käyttää ainakin yhtä toista päätettä, eikä verbissä tällöin saa olla etuliitettä. Se vastaa suomen -uus/-yys-päätettä tai -minen-päätettä.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso generalmente non si usa su un verbo senza un altro suffisso, o su uno con un prefisso. Quando e' attaccato a un verbo stativo, da' un significato come "-ita'", mentre su un verbo attivo significa qualcosa come "-zione".[2]</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples">
@@ -2997,6 +3290,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">nominaliser, verb type 9</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3006,6 +3300,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKDA 4.2.9:src}, [2] {HQ 3.3, p.10-13, Sep. 1994:src}</column>
     </table>
     <table name="mem">
@@ -3021,6 +3316,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="definition_pt">não (verbal tipo R)</column>
       <column name="definition_fi">ei (seikkailija)</column>
       <column name="definition_fr">ne pas (verbe type R)</column>
+      <column name="definition_it">non (verbo tipo R)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-Qo':v:suff}</column>
@@ -3033,6 +3329,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Segue il concetto che nega. Non si puo' usare per formare imperativi negativi, cioe' non si puo' usare per significare "non fare" (per cui usa invece {-Qo':v})[1; 3]. Tuttavia un comando come {HIleghbe'moH:sen:nolink} e' possibile.[3; 4] Questo suffisso si puo' applicare a verbi usati come aggettivi.[2]</column>
       <column name="hidden_notes">In 2017, it was clarified that {-be':v:suff,nolink} can appear in an imperative construction to form a command meaning "do not-X!", and that the proscription in {TKD:src} (which says "The suffix {-be':v:suff,nolink} cannot be used with imperative verbs") is about when the meaning of the command is "don't do X!" (in which case {-Qo':v:suff,nolink} must be used). A shortened, edited version of the explanation (without examples) first appeared at {qep'a' 24 (2017):src}. A longer version of the explanation was subsequently included in the {Saarbrücken qepHom'a' 2017:src} booklet, which is where the example sentence {HIleghbe'moH:sen:nolink} appears.</column>
       <column name="components"></column>
       <column name="examples">
@@ -3045,6 +3342,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">rover, verb type R</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3054,6 +3352,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.3:src}, [2] {PK:src}, [3] {qep'a' 24 (2017):src}, [4] {Saarbrücken qepHom'a' 2017:src}</column>
     </table>
     <table name="mem">
@@ -3069,6 +3368,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="definition_pt">não!, não vou! (verbal tipo R)</column>
       <column name="definition_fi">kieltäytyminen (seikkailija)</column>
       <column name="definition_fr">ne le fais pas !, refus (type de verbe R)</column>
+      <column name="definition_it">non farlo!, non lo farò! (verbo tipo R)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{-be':v:suff}, {Qo':excl}</column>
@@ -3081,6 +3381,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso si usa per indicare il rifiuto. Si usa anche negli imperativi. Occupa sempre l'ultima posizione, a meno che non sia seguito da un suffisso di tipo 9.</column>
       <column name="hidden_notes"></column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3092,6 +3393,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">rover, verb type R</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3101,6 +3403,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.3:src}</column>
     </table>
     <table name="mem">
@@ -3116,6 +3419,7 @@ This suffix is attached to the verb in toasts, which always comes last except in
       <column name="definition_pt">desfazer, fazer de forma incorreta (verbal type R)</column>
       <column name="definition_fi">vastakohta, tehdä väärin (seikkailija)</column>
       <column name="definition_fr">défaire, faire incorrectement, faire l'opposé (verbe de type R)</column>
+      <column name="definition_it">disfare, fare in modo errato (verbo tipo R)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3130,6 +3434,9 @@ This suffix can be applied to some adverbials, but not to all of them.[2; 3] The
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso indica che qualcosa fatto in precedenza viene ora disfatto, o che qualcosa viene fatto male. Pur essendo classificato come rover, questo suffisso si trova immediatamente dopo il verbo, prima di qualsiasi altro suffisso.[1]
+
+Questo suffisso si puo' applicare ad alcuni avverbiali, ma non a tutti.[2; 3] L'espressione {Duj ngaDHa':n} mostra che si puo' applicare anche a verbi usati come aggettivi.[4]</column>
       <column name="hidden_notes">While {-Ha':v:suff,nolink} can mean different things on different verbs, it appears to favour a fixed meaning for any particular verb, depending on whether the quality or action described by the verb has an opposite or a reversal. That meaning is determined by a greater degree of negativity than {-be':v:suff}. While this suffix is defined as "undo, do wrongly", most instances of this suffix actually denote an opposite rather than an undoing or an erroneous action. See {KLI mailing list 2019.03.22:src} for an analysis.</column>
       <column name="components"></column>
       <column name="examples">
@@ -3142,6 +3449,7 @@ This suffix can be applied to some adverbials, but not to all of them.[2; 3] The
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">rover, verb type R</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3151,6 +3459,7 @@ This suffix can be applied to some adverbials, but not to all of them.[2; 3] The
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.3:src}, [2] {HQ 4.4, p.11:src}, [3] {qep'a' 19 (2012):src} ({KLI mailing list 2012.08.30:src}), [4] {KGT:src}</column>
     </table>
     <table name="mem">
@@ -3166,6 +3475,7 @@ This suffix can be applied to some adverbials, but not to all of them.[2; 3] The
       <column name="definition_pt">enfático (verbal tipo R)</column>
       <column name="definition_fi">(korostaa edellistä morfeemia); erittäin, hyvin; liian (seikkailija)</column>
       <column name="definition_fr">emphatique (verbe de type R)</column>
+      <column name="definition_it">enfatico (verbo tipo R)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3180,6 +3490,9 @@ It can follow verbs used adjectivally, in which case it means "very".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo suffisso enfatizza cio' che lo precede immediatamente.
+
+Puo' seguire verbi usati in modo aggettivale, nel qual caso significa "molto".</column>
       <column name="hidden_notes">According to {TKD 4.4:src}, when a verb is used adjectivally, it can have no suffix other than noun type 5 except for {-qu':v:suff}. However, this has been contradicted by subsequent canon, e.g., {SuvwI' quvHa':n:nolink} from {HQ 12.3:src}, {Duj ngaDHa':n} from {KGT:src}, and {wa'maH yIHmey lI'be':n:nolink} from {PK:src}.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -3191,6 +3504,7 @@ It can follow verbs used adjectivally, in which case it means "very".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">rover, verb type R</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3200,5 +3514,6 @@ It can follow verbs used adjectivally, in which case it means "very".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD 4.3, 4.4:src}</column>
     </table>

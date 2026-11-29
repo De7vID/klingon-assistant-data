@@ -9,8 +9,7 @@ entries:
   status: canonical
   section: main
   definition: book
-  see_also: '{ghItlh:n}, {Se''vIr:n}, {yorgh:n}, {HommaH:n}, {bertlham ''echlet:n},
-    {bI''reS ''echlet:n}, {wIlHay:n}'
+  see_also: '{ghItlh:n}, {Se''vIr:n}, {yorgh:n}, {HommaH:n}, {bertlham ''echlet:n}, {bI''reS ''echlet:n}, {wIlHay:n}'
   hidden_notes: The Klingon Dictionary was published by Pocket Books. See also {buq:n}.
   sources:
     raw: '[1] {TKD:src}, [2] {TNK:src}'
@@ -34,6 +33,8 @@ entries:
       definition: kirja
     fr:
       definition: livre
+    it:
+      definition: libro
 - entry_name: paq
   slug: paq_n_2
   part_of_speech: n:2,name,fic
@@ -45,8 +46,7 @@ entries:
   status: canonical
   section: main
   definition: Pok
-  notes: The son of Torghn ({torghen:n:name}), and the main character of the holodeck
-    simulation in {KCD:src}.
+  notes: The son of Torghn ({torghen:n:name}), and the main character of the holodeck simulation in {KCD:src}.
   sources:
     raw: '[1] {KCD:src}'
     citations:
@@ -69,3 +69,6 @@ entries:
       definition: Pok
     fr:
       definition: Pok
+    it:
+      definition: Pok
+      notes: Il figlio di Torghn ({torghen:n:name}), e il personaggio principale della simulazione in olodeck in {KCD:src}.
