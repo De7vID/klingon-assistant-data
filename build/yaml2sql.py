@@ -34,9 +34,10 @@ COLUMN_ORDER = [
     'definition_pt', 'notes_pt', 'examples_pt', 'search_tags_pt',
     'definition_fi', 'notes_fi', 'examples_fi', 'search_tags_fi',
     'definition_fr', 'notes_fr', 'examples_fr', 'search_tags_fr',
+    'definition_it', 'notes_it', 'examples_it', 'search_tags_it',
 ]
 
-LANGUAGES = ['de', 'fa', 'sv', 'ru', 'zh_HK', 'pt', 'fi', 'fr']
+LANGUAGES = ['de', 'fa', 'sv', 'ru', 'zh_HK', 'pt', 'fi', 'fr', 'it']
 
 
 # ==============================================================================
@@ -212,7 +213,11 @@ def generate_sql_header() -> str:
         "\"definition_fr\" TEXT,"
         "\"notes_fr\" TEXT,"
         "\"examples_fr\" TEXT,"
-        "\"search_tags_fr\" TEXT"
+        "\"search_tags_fr\" TEXT,"
+        "\"definition_it\" TEXT,"
+        "\"notes_it\" TEXT,"
+        "\"examples_it\" TEXT,"
+        "\"search_tags_it\" TEXT"
         ");\n"
     )
 

@@ -1,11 +1,3 @@
-    <!-- This file is for simple stand-alone examples. These include sentences or complex nouns
-         which appear in canon, but are used as illustrative examples to explain some word or
-         concept and thus are not really a primary entry. Another category of examples are
-         constructions which don't appear in canon, but which are non-controversial and which might
-         be useful for the purposes of illustration or searching. -->
-
-    <!-- Section: Beginner's Conversation -->
-    <!-- TODO: Maybe organise them in other than alphabetical order. -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">bIghung'a'?</column>
@@ -19,6 +11,7 @@
       <column name="definition_pt">Você está com fome?</column>
       <column name="definition_fi">Oletko nälkäinen?</column>
       <column name="definition_fr">Avez-vous faim?</column>
+      <column name="definition_it">Hai fame?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{bI'oj'a'?:sen}</column>
@@ -37,6 +30,9 @@ To answer in the negative, say {ghobe':excl} or {jISop vIneHbe'} "I don't want t
 
 Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jISop vIneHbe'} "en halua syödä".</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Per rispondere affermativamente, dire {HIja':excl} "si'" oppure {jISop vIneH} "voglio mangiare."
+
+Per rispondere negativamente, dire {ghobe':excl} oppure {jISop vIneHbe'} "non voglio mangiare."</column>
       <column name="hidden_notes"></column>
       <column name="components">{bI-:v}, {ghung:v}, {-'a':v}</column>
       <column name="examples"></column>
@@ -48,6 +44,7 @@ Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jISop vIneHbe'} "en ha
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -57,6 +54,7 @@ Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jISop vIneHbe'} "en ha
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -72,6 +70,7 @@ Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jISop vIneHbe'} "en ha
       <column name="definition_pt">Você está com sede?</column>
       <column name="definition_fi">Oletko janoinen?</column>
       <column name="definition_fr">As-tu soif?</column>
+      <column name="definition_it">Hai sete?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{bIghung'a'?:sen}</column>
@@ -90,6 +89,9 @@ To answer in the negative, say {ghobe':excl} or {jItlhutlh vIneHbe'} "I don't wa
 
 Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jItlhutlh vIneHbe'} "en halua juoda".</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Per rispondere affermativamente, dire {HIja':excl} "si'" oppure {jItlhutlh vIneH} "voglio bere."
+
+Per rispondere negativamente, dire {ghobe':excl} oppure {jItlhutlh vIneHbe'} "non voglio bere."</column>
       <column name="hidden_notes"></column>
       <column name="components">{bI-:v}, {'oj:v}, {-'a':v}</column>
       <column name="examples"></column>
@@ -101,6 +103,7 @@ Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jItlhutlh vIneHbe'} "e
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -110,6 +113,7 @@ Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jItlhutlh vIneHbe'} "e
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -125,6 +129,7 @@ Jos haluat vastata kieltävästi, sano {ghobe':excl} tai {jItlhutlh vIneHbe'} "e
       <column name="definition_pt">Você me honra.</column>
       <column name="definition_fi">Sinä kunnioitat minua.</column>
       <column name="definition_fr">Vous m'honorez.</column>
+      <column name="definition_it">Mi onori.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -141,6 +146,9 @@ If the person you're speaking to is your superior, consider adding {-neS:v:suff}
 
 Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questa frase si usa parlando a una persona. Parlando a un gruppo di persone, dire {tuquvmoH.:sen@@tu-:v, quv:v, -moH:v}
+
+Se la persona a cui si parla e' superiore, considerare di aggiungere {-neS:v:suff}.</column>
       <column name="hidden_notes"></column>
       <column name="components">{cho-:v}, {quvmoH:v}</column>
       <column name="examples"></column>
@@ -152,6 +160,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">You honour me.</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -161,6 +170,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -176,6 +186,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="definition_pt">Você me entende?</column>
       <column name="definition_fi">Ymmärrätkö minua?</column>
       <column name="definition_fr">Est-ce que tu me comprends?</column>
+      <column name="definition_it">Mi capisci?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">
@@ -191,6 +202,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{cho-:v}, {yaj:v}, {-'a':v}</column>
       <column name="examples"></column>
@@ -202,6 +214,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -211,6 +224,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -226,6 +240,7 @@ Jos puhuttelet ylempääsi, harkitse {-neS:v:suff}-päätteen lisäämistä.</co
       <column name="definition_pt">Eu escoltarei você para ....</column>
       <column name="definition_fi">Saatan sinut ...:lle.</column>
       <column name="definition_fr">Je vous accompagnerai jusqu'à... .</column>
+      <column name="definition_it">Ti scorterò fino a ... .</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Dor:v:1}</column>
@@ -242,8 +257,10 @@ To answer in the negative, say {Qo':excl} "no, I refuse".</column>
 
 Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Per rispondere affermativamente, dire {luq:excl} "okay".
+
+Per rispondere negativamente, dire {Qo':excl} "no, mi rifiuto".</column>
       <column name="hidden_notes"></column>
-      <!-- This is needed because the analyser won't pick up {-Daq} with no attached noun. -->
       <column name="components">{-Daq:n:suff}, {qa-:v:pref}, {Dor:v:1}</column>
       <column name="examples">
 ▶ {pa'lIjDaq qaDor.:sen:nolink} "I will escort you to your quarters."
@@ -257,6 +274,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -266,6 +284,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -281,6 +300,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Isto é um ... .</column>
       <column name="definition_fi">Tämä on ... .</column>
       <column name="definition_fr">C'est un ... .</column>
+      <column name="definition_it">Questo è un ... .</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Dochvam nuq?:sen}</column>
@@ -293,6 +313,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{'oH:n:pro}, {Doch:n}, {-vam:n}, {-'e':n}</column>
       <column name="examples"></column>
@@ -304,6 +325,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -313,6 +335,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -328,6 +351,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">vamos lá, vamos para ... !</column>
       <column name="definition_fi">Tule, mennään ...:lle.</column>
       <column name="definition_fr">Venez, allons à... !</column>
+      <column name="definition_it">Vieni, andiamo a ... !</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{jaH:v}</column>
@@ -346,6 +370,9 @@ To answer in the negative, say {Qo':excl} "no, I refuse".</column>
 
 Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Per rispondere affermativamente, dire {luq:excl} "okay".
+
+Per rispondere negativamente, dire {Qo':excl} "no, mi rifiuto".</column>
       <column name="hidden_notes"></column>
       <column name="components">{Ha':excl}, {wI-:v}, {jaH:v}</column>
       <column name="examples">
@@ -369,6 +396,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
 ▶ {Ha', tach wIjaH!:sen:nolink} "Tule, mennään baariin!"
 ▶ {Ha', vaS'a' wIjaH!:sen:nolink} "Tule, mennään Suureen Saliin."</column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -378,6 +406,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -393,6 +422,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Quais idiomas você fala?</column>
       <column name="definition_fi">Mitä kieliä puhut?</column>
       <column name="definition_fr">Quelle langues parlez vous?</column>
+      <column name="definition_it">Quali lingue parli?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -405,6 +435,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi">Klingonissa tämä on pikemminkin komento kuin kysymys. Se tarkoittaa kirjaimellisesti: "Nimeä kielet, joita puhut!"</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">In Klingon, e' un comando e non una domanda. Significa letteralmente "Identifica le lingue che parli!"</column>
       <column name="hidden_notes"></column>
       <column name="components">{Hol:n}, {-mey:n}, {Da-:v}, {jatlh:v}, {-bogh:v}, {tI-:v}, {ngu':v}</column>
       <column name="examples"></column>
@@ -416,6 +447,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -425,6 +457,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -440,6 +473,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Você gostou da sua viagem?</column>
       <column name="definition_fi">Nautitko matkastasi?</column>
       <column name="definition_fr">Avez-vous apprécié votre voyage ?</column>
+      <column name="definition_it">Ti è piaciuto il tuo viaggio?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -452,6 +486,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi">{HIja':excl} ja {ghobe':excl} ovat mahdollisia vastauksia.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Le possibili risposte sono {HIja':excl} e {ghobe':excl}.</column>
       <column name="hidden_notes"></column>
       <column name="components">{leng:n}, {-lIj:n}, {Da-:v}, {tIv:v}, {-'a':v}</column>
       <column name="examples"></column>
@@ -463,6 +498,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -472,10 +508,10 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
-      <!-- Explicit components are needed because the analyser won't pick up {-'e'} with no attached noun. -->
       <column name="_id"></column>
       <column name="entry_name">nuqDaq 'oH ...'e'?</column>
       <column name="part_of_speech">sen:bc,tmpl</column>
@@ -488,6 +524,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Onde é o/a ...?</column>
       <column name="definition_fi">Missä ... on?</column>
       <column name="definition_fr">Où est un/le... ?</column>
+      <column name="definition_it">Dov'è un/il ...?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -500,6 +537,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi">Jos kysymys koskee henkilöä eikä asiaa, käytä {'oH:n}-sanan sijaan sanaa {ghaH:n}. {nuqDaq ghaH ...'e'?:sen:nolink} "Missä ... on?"</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Per chiedere dove si trova una persona, si dovrebbe usare {ghaH:n} invece di {'oH:n}. {nuqDaq ghaH ...'e'?:sen:nolink} "Dove e' ...?"</column>
       <column name="hidden_notes"></column>
       <column name="components">{nuqDaq:ques}, {'oH:n:pro}, {-'e':n:suff}</column>
       <column name="examples">
@@ -523,6 +561,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
 ▶ {nuqDaq 'oH juHlIj'e'?:sen} "Missä asut? Missä kotisi on?"
 ▶ {nuqDaq 'oH Qe' QaQ'e'?:sen} "Missä olisi hyvä ravintola?"</column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -532,6 +571,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -547,6 +587,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Onde você mora? Onde fica sua casa?</column>
       <column name="definition_fi">Missä asut? Missä kotisi on?</column>
       <column name="definition_fr">Où habites-tu? Où est ta maison?</column>
+      <column name="definition_it">Dove abiti? Dov'è casa tua?</column>
       <column name="synonyms">
 ▶ {Daq DaDabbogh yIngu'!:sen}</column>
       <column name="antonyms"></column>
@@ -560,6 +601,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{nuqDaq:ques}, {'oH:n:pro}, {juH:n}, {-lIj:n}, {-'e':n:suff}</column>
       <column name="examples"></column>
@@ -571,6 +613,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -580,6 +623,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -595,6 +639,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Qual é seu nome?</column>
       <column name="definition_fi">Mikä sinun nimesi on?</column>
       <column name="definition_fr">Quel est ton nom?</column>
+      <column name="definition_it">Come ti chiami?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{... 'oH pongwIj'e'.:sen}, {SoH 'Iv?:sen}</column>
@@ -607,6 +652,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{nuq:ques}, {'oH:n}, {pong:n}, {-lIj:n}, {-'e':n}</column>
       <column name="examples"></column>
@@ -618,6 +664,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -627,6 +674,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -642,6 +690,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="definition_pt">Sinto-me honrado em conhecê-lo.</column>
       <column name="definition_fi">On kunnia tavata sinut.</column>
       <column name="definition_fr">Je suis honoré de vous rencontrer.</column>
+      <column name="definition_it">Sono onorato di conoscerti.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -654,6 +703,7 @@ Jos haluat vastata kieltävästi, sano {Qo':excl} "ei, kieltäydyn".</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">In {TKD:src}, {qaleghneS:sen:nolink} is translated as "I am honored to see you", and is used as an example of the suffix {-neS:v:suff}, which expresses "extreme politeness or deference" and is used "rather infrequently by Klingons". Beginners should probably avoid using this suffix, or at least not make a habit of using it.
 
 Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honored to meet you", and this parallels {qaleghneS:sen:nolink} in that it means something like "I meet you, your honor" and is only spoken to a social superior. Other websites further compound this error by misspelling the phrase as {qaqItlhneS:sen:nolink}. A sentence like {qaqIHmo' jIquv:sen:nolink} has a similar meaning, but doesn't have the excessively deferential overtones.</column>
@@ -667,6 +717,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">qaqItlhneS</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -676,6 +727,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -691,6 +743,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">O que está acontecendo? O que está acontecendo?</column>
       <column name="definition_fi">Mitä tapahtuu? Miten menee?</column>
       <column name="definition_fr">Ce qui se passe? Quoi de neuf?</column>
+      <column name="definition_it">Cosa sta succedendo? Che succede?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -703,6 +756,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This sentence doesn't appear exactly in canon, but {qaStaH nuq jay'?:sen:nolink} "What the #$*@ is happening?" appears on {TKD p.177:src}.</column>
       <column name="components">{qaS:v}, {-taH:v}, {nuq:ques}</column>
       <column name="examples"></column>
@@ -714,6 +768,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -723,6 +778,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -738,6 +794,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">Eu te saúdo!</column>
       <column name="definition_fi">Tervehdin sinua!</column>
       <column name="definition_fr">Je vous salue!</column>
+      <column name="definition_it">Ti saluto!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -750,6 +807,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="notes_pt"></column>
       <column name="notes_fi">Useita henkilöitä tervehditään sanomalla {Savan!:sen}</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Si usa quando ci si rivolge a una sola persona. Per salutare piu' persone, dire {Savan!:sen}</column>
       <column name="hidden_notes"></column>
       <column name="components">{qa-:v:pref}, {van:v:1}</column>
       <column name="examples"></column>
@@ -761,6 +819,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -770,6 +829,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -785,6 +845,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">Falar devagar!</column>
       <column name="definition_fi">Puhu hitaasti!</column>
       <column name="definition_fr">Parle lentement!</column>
+      <column name="definition_it">Parla lentamente!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{jIyajbe'.:sen}</column>
@@ -797,6 +858,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{QIt:adv}, {yI-:v}, {jatlh:v}</column>
       <column name="examples"></column>
@@ -808,6 +870,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -817,6 +880,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -832,6 +896,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">Eu vos saúdo, eu vos saúdo a todos!</column>
       <column name="definition_fi">Tervehdin teitä!</column>
       <column name="definition_fr">Je vous salue, je vous salue tous !</column>
+      <column name="definition_it">Vi saluto, vi saluto tutti!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -844,6 +909,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="notes_pt"></column>
       <column name="notes_fi">Yhtä henkilöä tervehditään sanomalla {qavan!:sen}</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Si usa quando ci si rivolge a piu' persone. Per salutare una sola persona, dire {qavan!:sen}</column>
       <column name="hidden_notes"></column>
       <column name="components">{Sa-:v:pref}, {van:v:1}</column>
       <column name="examples"></column>
@@ -855,6 +921,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -864,6 +931,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -879,6 +947,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">A guerra de insultos definitivamente começou.</column>
       <column name="definition_fi">Kiroussota on ehdottomasti alkanut.</column>
       <column name="definition_fr">La guerre des malédictions a définitivement commencé.</column>
+      <column name="definition_it">La guerra delle maledizioni è decisamente iniziata.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -891,6 +960,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{tagh:v}, {-bej:v}, {mu'qaD veS:n}</column>
       <column name="examples"></column>
@@ -902,6 +972,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -911,6 +982,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {PK:src}</column>
     </table>
     <table name="mem">
@@ -926,6 +998,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">Que os jogos comecem!</column>
       <column name="definition_fi">Pelit alkakoon!</column>
       <column name="definition_fr">Que les jeux commencent!</column>
+      <column name="definition_it">Che i giochi comincino!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -938,6 +1011,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">At {qep'a' wejDIch:src}, Dr. Okrand gave a brief speech in Klingon, which ended in this sentence. (He also provided the English translation.)</column>
       <column name="components">{tagh:v}, {-jaj:v}, {Quj:n}, {-mey:n}</column>
       <column name="examples"></column>
@@ -949,6 +1023,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -958,6 +1033,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 3 (1996):src}</column>
     </table>
     <table name="mem">
@@ -973,6 +1049,7 @@ Some websites suggest using {qaqIHneS:sen@@qa-:v, qIH:v, -neS:v} for "I am honor
       <column name="definition_pt">Você me honra, todos vocês me honram.</column>
       <column name="definition_fi">Te kunnioitatte minua.</column>
       <column name="definition_fr">Vous m'honorez, vous m'honorez tous.</column>
+      <column name="definition_it">Mi onorate, mi onorate tutti.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -989,6 +1066,9 @@ If the people you're speaking to are your superiors, consider adding {-neS:v:suf
 
 Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questa frase si usa parlando a piu' persone. Parlando a una sola persona, dire {choquvmoH.:sen}
+
+Se le persone a cui si parla sono superiori, considerare di aggiungere {-neS:v:suff}.</column>
       <column name="hidden_notes"></column>
       <column name="components">{tu-:v}, {quvmoH:v}</column>
       <column name="examples"></column>
@@ -1000,6 +1080,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">You honour me, you all honour me.</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1009,6 +1090,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1024,6 +1106,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">Eu aprendo Klingon.</column>
       <column name="definition_fi">Opettelen klingonia.</column>
       <column name="definition_fr">J'apprends le Klingon.</column>
+      <column name="definition_it">Imparo il klingon.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{tlhIngan Hol Dajatlh'a'?:sen}</column>
@@ -1040,6 +1123,9 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
 ▶ {tlhIngan Hol vIghojtaH.:sen:nolink} "Opettelen klingonia (jatkuvasti)."
 ▶ {tlhIngan Hol vIghojlI'.:sen:nolink} "Opettelen klingonia (etenen kohti tunnettua tavoitetta)."</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Considera di usare un suffisso verbale di tipo 7 come {-taH:v:suff} o {-lI':v:suff}:
+▶ {tlhIngan Hol vIghojtaH.:sen:nolink} "Sto imparando il Klingon (in corso)."
+▶ {tlhIngan Hol vIghojlI'.:sen:nolink} "Sto imparando il Klingon (procedendo verso un obiettivo noto)."</column>
       <column name="hidden_notes"></column>
       <column name="components">{tlhIngan Hol:n}, {vI-:v}, {ghoj:v}</column>
       <column name="examples"></column>
@@ -1051,6 +1137,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1060,6 +1147,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1075,6 +1163,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">Escreva, anote</column>
       <column name="definition_fi">Kirjoita se ylös.</column>
       <column name="definition_fr">Écris le.</column>
+      <column name="definition_it">Scrivilo.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1087,6 +1176,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{yI-:v}, {ghItlh:v}</column>
       <column name="examples"></column>
@@ -1098,6 +1188,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1107,14 +1198,9 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
-
-    <!-- Section: Verbs with suffixes -->
-    <!-- This section is for verbs with suffixes which are more convenient to look up using
-         words not in the English definition of the root verb, and which have not been
-         defined independently in canon. (For example, {QeymoH:v} and {ngammoH:v} do not belong
-         here.) -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">beQmoH</column>
@@ -1128,6 +1214,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">aplainar</column>
       <column name="definition_fi">tasoittaa, litistää</column>
       <column name="definition_fr">aplatir</column>
+      <column name="definition_it">spianare, appiattire</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{gho':v}, {tap:v}</column>
@@ -1140,6 +1227,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{beQ:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1151,6 +1239,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1160,6 +1249,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1175,6 +1265,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">esfriar (algo)</column>
       <column name="definition_fi">viilentää, jäähdyttää</column>
       <column name="definition_fr">se détendre, refroidir (quelque chose)</column>
+      <column name="definition_it">rinfrescare, raffreddare (qualcosa)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{tujmoH:v}</column>
       <column name="see_also"></column>
@@ -1187,6 +1278,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{bIr:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1198,6 +1290,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1207,6 +1300,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1222,6 +1316,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">fortalecer</column>
       <column name="definition_fi">vahvistaa, voimistaa</column>
       <column name="definition_fr">renforcer</column>
+      <column name="definition_it">rinforzare, potenziare</column>
       <column name="synonyms">{rach:v}</column>
       <column name="antonyms">{pujmoH:v}</column>
       <column name="see_also"></column>
@@ -1234,6 +1329,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{HoS:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1245,6 +1341,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1254,6 +1351,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1269,6 +1367,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">encolher (algo)</column>
       <column name="definition_fi">kutistaa, pienentää</column>
       <column name="definition_fr">rétrécir (quelque chose)</column>
+      <column name="definition_it">rimpicciolire (qualcosa)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{tInmoH:v}</column>
       <column name="see_also"></column>
@@ -1281,6 +1380,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{mach:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1292,6 +1392,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1301,6 +1402,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1316,6 +1418,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">demitir</column>
       <column name="definition_fi">lähettää pois</column>
       <column name="definition_fr">renvoyer, annuler l'invocation</column>
+      <column name="definition_it">congedare, annullare la convocazione</column>
       <column name="synonyms"></column>
       <column name="antonyms">{rIt:v}</column>
       <column name="see_also">{ghomHa':v}</column>
@@ -1328,6 +1431,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{rIt:v}, {-Ha':v}</column>
       <column name="examples"></column>
@@ -1339,6 +1443,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1348,6 +1453,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1363,6 +1469,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">informar</column>
       <column name="definition_fi">antaa tietoa, tiedottaa, ilmoittaa</column>
       <column name="definition_fr">informer</column>
+      <column name="definition_it">informare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{ja':v}</column>
@@ -1375,6 +1482,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi">Katso artikkeli {qawmoH:v} malliksi siitä, miten tällaista verbiä käytetään.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Vedi {qawmoH:v} per un esempio di come usare un verbo come questo.</column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{Sov:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1386,6 +1494,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">tell</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1395,6 +1504,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1410,6 +1520,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">aumentar, ampliar</column>
       <column name="definition_fi">suurentaa</column>
       <column name="definition_fr">agrandir</column>
+      <column name="definition_it">ingrandire</column>
       <column name="synonyms"></column>
       <column name="antonyms">{machmoH:v}</column>
       <column name="see_also">{Sach:v:1}</column>
@@ -1422,6 +1533,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{tIn:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1433,6 +1545,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">embiggen</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1442,6 +1555,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1457,6 +1571,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">aquecer (algo)</column>
       <column name="definition_fi">lämmittää</column>
       <column name="definition_fr">chauffer (quelque chose)</column>
+      <column name="definition_it">riscaldare (qualcosa)</column>
       <column name="synonyms"></column>
       <column name="antonyms">{bIrmoH:v}</column>
       <column name="see_also"></column>
@@ -1469,6 +1584,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{tuj:v}, {-moH:v}</column>
       <column name="examples"></column>
@@ -1480,6 +1596,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1489,15 +1606,9 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
-
-    <!-- Section: Compound nouns, nouns formed using {-wI':v}, and other noun phrases -->
-    <!-- This section is for complex nouns which are more convenient to look up using words not
-         in the English definitions of the individual components, which may not have been defined
-         independently in canon either explicitly or implicitly. (For example, {tamlertej:n} does
-         not belong here because it is implicitly defined via {tamlerQeD:n}. Similarly, numbers
-         such as {cha'maH:n:num} are implicitly defined by the rules of number formation.) -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">cho'tay</column>
@@ -1511,6 +1622,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">Rito de Sucessão</column>
       <column name="definition_fi">vallanperimysrituaali</column>
       <column name="definition_fr">Rite de succession</column>
+      <column name="definition_it">Rito di Successione</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{cho':n}, {tay:n:2}, {SonchIy:n}, {ja'chuq:n}</column>
@@ -1523,6 +1635,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi">Tätä sanaa ei ole käytetty kaanonissa. Se noudattaa kuitenkin muiden {tay:n:2}-sanojen mallia ja on siksi sisällytetty tähän viitteeksi.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questa parola non appare nel canone. Tuttavia segue lo schema delle altre parole {tay:n:2}, ed e' inclusa qui per riferimento.</column>
       <column name="hidden_notes"></column>
       <column name="components">{cho':n}, {tay:n:2}</column>
       <column name="examples"></column>
@@ -1534,6 +1647,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1543,6 +1657,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1558,6 +1673,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">adjetivo</column>
       <column name="definition_fi">adjektiivi</column>
       <column name="definition_fr">adjectif</column>
+      <column name="definition_it">aggettivo</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{wot DelwI':n}, {wot tam:n}</column>
@@ -1570,6 +1686,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' come un linguista Klingon potrebbe descrivere il concetto di aggettivo di un'altra lingua.</column>
       <column name="hidden_notes"></column>
       <column name="components">{DIp:n}, {Del:v}, {-wI':v}</column>
       <column name="examples"></column>
@@ -1581,6 +1698,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1590,6 +1708,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {to'qIpo'na paq chap:src}, [2] {qep'a' 29 (2022):src}</column>
     </table>
     <table name="mem">
@@ -1605,6 +1724,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">velocímetro</column>
       <column name="definition_fi">nopeusmittari</column>
       <column name="definition_fr">compteur de vitesse</column>
+      <column name="definition_it">tachimetro</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{'Iv juvwI':n}</column>
@@ -1617,6 +1737,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This term does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{Do:n}, {juv:v}, {-wI':v}</column>
       <column name="examples"></column>
@@ -1628,6 +1749,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1637,6 +1759,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1652,6 +1775,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">mensagem instantânea</column>
       <column name="definition_fi">pikaviesti</column>
       <column name="definition_fr">message instantané</column>
+      <column name="definition_it">messaggio istantaneo</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1664,6 +1788,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This is not canonical but is apparently widely known, after the model of {Do Qe':n}.</column>
       <column name="components">{Do:n}, {QIn:n:1}</column>
       <column name="examples"></column>
@@ -1675,6 +1800,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1684,6 +1810,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1699,6 +1826,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">classificação mínima de segurança</column>
       <column name="definition_fi">vähimmäisturvaluokitus</column>
       <column name="definition_fr">cote de sécurité minimale</column>
+      <column name="definition_it">classificazione di sicurezza minima</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1711,6 +1839,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This is not explicitly defined, but its meaning is clear from the example.</column>
       <column name="components">{Hung:n}, {buv:n}, {rav:n:2}</column>
       <column name="examples">
@@ -1724,6 +1853,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1733,6 +1863,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {BoP:src}</column>
     </table>
     <table name="mem">
@@ -1748,6 +1879,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">seguro de cancelamento de viagem</column>
       <column name="definition_fi">matkanperuutusvakuutus</column>
       <column name="definition_fr">assurance annulation de voyage</column>
+      <column name="definition_it">assicurazione di annullamento viaggio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1760,6 +1892,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi">"Matkanperuutusvakuutus" oli vieras käsite Maltzille, eikä hän ollut kuullut sellaisesta aiemmin, mutta hän sanoi, että klingoninen ymmärtävän sanan {leng chach mab:n:nolink} "matkahätäsopimus" viittaavan sopimukseen siitä, kuka on vastuussa mistä, jos jokin menee pieleen matkan aikana.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">"Assicurazione per annullamento del viaggio" era un concetto strano per Maltz, e non un termine o frase che avesse mai sentito prima, ma disse che {leng chach mab:n:nolink} "contratto di emergenza di viaggio" sarebbe capito dai Klingon come un accordo su chi e' responsabile di cosa se qualcosa va male durante un viaggio.</column>
       <column name="hidden_notes"></column>
       <column name="components">{leng:n}, {chach:n}, {mab:n:1}</column>
       <column name="examples"></column>
@@ -1771,6 +1904,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1780,6 +1914,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2016:src}</column>
     </table>
     <table name="mem">
@@ -1795,6 +1930,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">década</column>
       <column name="definition_fi">vuosikymmen</column>
       <column name="definition_fr">décennie</column>
+      <column name="definition_it">decennio</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1807,6 +1943,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi">Tätä sanaa ei ole käytetty kaanonissa, mutta se noudattaa {vatlh DIS poH:n}in ja muiden vastaavien mallia. Tämä artikkeli on tarkoitettu vain viitteeksi.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo termine non e' stato usato nel canone, ma il suo significato si deduce per analogia con {vatlh DIS poH:n}, ecc. Questa voce e' qui solo per comodita' di riferimento.</column>
       <column name="hidden_notes">In {HQ 8.3:src}, where it talks about time periods ago or from now, the explanation covers "days, months, and years" and "longer time periods, such as a century", but skips over decades.</column>
       <column name="components">{maH:n:2,num}, {DIS:n:2}, {poH:n}</column>
       <column name="examples"></column>
@@ -1818,6 +1955,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1827,6 +1965,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1842,6 +1981,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">{qoro'na javtIm:n}</column>
       <column name="definition_fi">{qoro'na javtIm:n}</column>
       <column name="definition_fr">{qoro'na javtIm:n}</column>
+      <column name="definition_it">{qoro'na javtIm:n}</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1854,6 +1994,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This is not canonical, but came into general use in the Terran year 2020 and is widely understood.</column>
       <column name="components">{mIv'a':n}, {javtIm:n}</column>
       <column name="examples"></column>
@@ -1865,6 +2006,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">covid-19</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1874,6 +2016,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1889,6 +2032,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">carrasco</column>
       <column name="definition_fi">pyöveli, teloittaja</column>
       <column name="definition_fr">bourreau</column>
+      <column name="definition_it">boia</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1901,6 +2045,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{muH:v}, {-wI':v}</column>
       <column name="examples"></column>
@@ -1912,6 +2057,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1921,6 +2067,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -1936,6 +2083,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">idade minima</column>
       <column name="definition_fi">vähimmäisikä</column>
       <column name="definition_fr">âge minimum</column>
+      <column name="definition_it">età minima</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1948,6 +2096,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This is not explicitly defined, but its meaning is clear from the example.</column>
       <column name="components">{nen:n}, {rav:n:2}</column>
       <column name="examples">
@@ -1960,6 +2109,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -1969,6 +2119,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Klingon Monopoly:src}</column>
     </table>
     <table name="mem">
@@ -1984,6 +2135,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">primeiro contato</column>
       <column name="definition_fi">ensimmäinen yhteys</column>
       <column name="definition_fr">premier contact</column>
+      <column name="definition_it">primo contatto</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -1996,6 +2148,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This is also the name of the eighth {Star Trek:src} film.</column>
       <column name="components">{neqjung:n}, {wa'DIch:n}</column>
       <column name="examples"></column>
@@ -2007,6 +2160,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2016,6 +2170,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {qep'a' 28 (2021):src}</column>
     </table>
     <table name="mem">
@@ -2031,6 +2186,7 @@ Jos puhuttelet ylempiäsi, harkitse {-neS:v:suff}-päätteen käyttämistä.</co
       <column name="definition_pt">navio experimental</column>
       <column name="definition_fi">koealus</column>
       <column name="definition_fr">navire expérimental</column>
+      <column name="definition_it">nave sperimentale</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{QongmeH Duj:n}</column>
@@ -2045,6 +2201,9 @@ See the full example under {So'wI':n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Non e' una costruzione fissa, ecco perche' il numero {wa':n:num} segue {ngongmeH:v@@ngong:v, -meH:v} e precede {Duj:n:1} nella frase di esempio.[2]
+
+Vedi l'esempio completo sotto {So'wI':n}.</column>
       <column name="hidden_notes">The example sentence did not have an English translation on the {SkyBox S33:src} card itself, but an English translation was provided in the {Saarbrücken qepHom'a' 2021:src} booklet. This entry is here for ease of reference only, as it isn't a fixed construction.</column>
       <column name="components">{ngong:v}, {-meH:v}, {Duj:n:1}</column>
       <column name="examples">
@@ -2057,6 +2216,7 @@ See the full example under {So'wI':n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">prototype</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2066,6 +2226,7 @@ See the full example under {So'wI':n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {SkyBox S33:src} (reprinted in {HQ 6.2, p.9, Jun. 1997:src}), [2] {Saarbrücken qepHom'a' 2021:src}</column>
     </table>
     <table name="mem">
@@ -2081,6 +2242,7 @@ See the full example under {So'wI':n}.</column>
       <column name="definition_pt">A próxima geração</column>
       <column name="definition_fi">Uusi sukupolvi (TNG)</column>
       <column name="definition_fr">La prochaine génération</column>
+      <column name="definition_it">"The Next Generation"</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Hov leng:n}</column>
@@ -2093,6 +2255,7 @@ See the full example under {So'wI':n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This phrase does not appear in canon, but it is an obvious derivation from canonical terms.</column>
       <column name="components">{puq poH:n}, {veb:v}</column>
       <column name="examples"></column>
@@ -2104,6 +2267,7 @@ See the full example under {So'wI':n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2113,6 +2277,7 @@ See the full example under {So'wI':n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2128,6 +2293,7 @@ See the full example under {So'wI':n}.</column>
       <column name="definition_pt">tampão para os ouvidos</column>
       <column name="definition_fi">korvatulppa</column>
       <column name="definition_fr">bouchon d'oreille</column>
+      <column name="definition_it">tappo auricolare</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2140,6 +2306,7 @@ See the full example under {So'wI':n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This construction doesn't appear in canon, but during a discussion of {qorghwI':n} at {Saarbrücken qepHom'a' 2013:src}, everyone immediately knew what it meant.</column>
       <column name="components">{qogh:n:2}, {qorghwI':n}</column>
       <column name="examples"></column>
@@ -2151,6 +2318,7 @@ See the full example under {So'wI':n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2160,6 +2328,7 @@ See the full example under {So'wI':n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2175,6 +2344,7 @@ See the full example under {So'wI':n}.</column>
       <column name="definition_pt">andróide</column>
       <column name="definition_fi">androidi</column>
       <column name="definition_fr">Android</column>
+      <column name="definition_it">androide</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{ghogh HablI':n}</column>
@@ -2187,6 +2357,7 @@ See the full example under {So'wI':n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Un {yoqqoq:n@@yoq:n, -qoq:n} sarebbe, ovviamente, un "cosiddetto umanoide".</column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{qoq:n}, {yoq:n}</column>
       <column name="examples"></column>
@@ -2198,6 +2369,7 @@ See the full example under {So'wI':n}.</column>
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2207,6 +2379,7 @@ See the full example under {So'wI':n}.</column>
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2222,6 +2395,7 @@ See the full example under {So'wI':n}.</column>
       <column name="definition_pt">navio dorminhoco</column>
       <column name="definition_fi">makuulaiva</column>
       <column name="definition_fr">navire couchette</column>
+      <column name="definition_it">nave a cuccette</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{qItI'nga':n}, {ngongmeH Duj:n}</column>
@@ -2234,6 +2408,7 @@ See the full example under {So'wI':n}.</column>
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questa non è una costruzione fissa, motivo per cui {qItI'nga':n} segue {QongmeH:v@@Qong:v, -meH:v} e precede {Duj:n:1} nella frase di esempio.[2]</column>
       <column name="hidden_notes">This term does not appear as such in canon, but {QongmeH qItI'nga' Duj:n:nolink} appears as the translation of "a sleeper ship of this [K'Tinga] class" in {SkyBox S15:src}.[1]
 
 This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} booklet, but the same comment there that {ngongmeH Duj:n:nolink} is not a fixed construction clearly applies here as well.[2]</column>
@@ -2251,6 +2426,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2260,6 +2436,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {SkyBox S15:src} (reprinted in {HQ 4.3, p.4-5, Sep. 1995:src}), [2] {Saarbrücken qepHom'a' 2021:src}</column>
     </table>
     <table name="mem">
@@ -2275,6 +2452,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">advérbio</column>
       <column name="definition_fi">adverbi</column>
       <column name="definition_fr">adverbe (pas en klingon)</column>
+      <column name="definition_it">avverbio (non esiste in klingon)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{DIp DelwI':n}, {qunI':n}</column>
@@ -2287,6 +2465,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo è il modo in cui un linguista klingon potrebbe descrivere il concetto di avverbio di un'altra lingua.</column>
       <column name="hidden_notes"></column>
       <column name="components">{wot:n}, {Del:v}, {-wI':v}</column>
       <column name="examples"></column>
@@ -2298,6 +2477,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2307,6 +2487,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {to'qIpo'na paq chap:src}, [2] {qep'a' 29 (2022):src}</column>
     </table>
     <table name="mem">
@@ -2322,6 +2503,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">escova</column>
       <column name="definition_fi">harja</column>
       <column name="definition_fr">brosse</column>
+      <column name="definition_it">spazzola</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{teywI':n}, {SIprat:n}</column>
@@ -2334,6 +2516,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon by itself, but can be inferred from {jIb yachwI':n}.</column>
       <column name="components">{yach:v:1}, {-wI':v}</column>
       <column name="examples"></column>
@@ -2345,6 +2528,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2354,6 +2538,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2369,6 +2554,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">unha do dedo do pé</column>
       <column name="definition_fi">varpaankynsi</column>
       <column name="definition_fr">ongle</column>
+      <column name="definition_it">unghia del piede</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{nItlhpach:n:1}</column>
@@ -2381,6 +2567,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">{yaDpach:n@@nolink} (without a space) has never appeared in canon, but some people use it on the basis that it is obvious by analogy with {nItlhpach:n:1}. ({yaD pach:n:nolink} has never appeared in canon either, but is just a noun-noun construction as described in {TKD 3.4:src}.)</column>
       <column name="components">{yaD:n:1}, {pach:n}</column>
       <column name="examples"></column>
@@ -2392,6 +2579,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">nail, yaDpach</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2401,6 +2589,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2416,6 +2605,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">altímetro</column>
       <column name="definition_fi">korkeusmittari</column>
       <column name="definition_fr">altimètre</column>
+      <column name="definition_it">altimetro</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{Do juvwI':n}</column>
@@ -2428,6 +2618,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This term does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components">{'Iv:n:2h}, {juv:v}, {-wI':v}</column>
       <column name="examples"></column>
@@ -2439,6 +2630,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2448,12 +2640,9 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
-
-    <!-- Section: Adverbials with {-Ha'} -->
-    <!-- Some constructions have more obvious meanings than others. Those with unclear meanings are
-         marked as hypothetical. -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">motlhHa'</column>
@@ -2467,6 +2656,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">invulgarmente, atipicamente, não como o esperado</column>
       <column name="definition_fi">epätavallisesti, epätyypillisesti, ei odotetulla tavalla</column>
       <column name="definition_fr">inhabituellement, atypique, pas comme prévu</column>
+      <column name="definition_it">insolitamente, atipicamente, non come previsto</column>
       <column name="synonyms"></column>
       <column name="antonyms">{motlh:adv}</column>
       <column name="see_also">{-Ha':v:suff}</column>
@@ -2479,6 +2669,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2490,6 +2681,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2499,6 +2691,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2514,6 +2707,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">gradualmente</column>
       <column name="definition_fi">vähitellen</column>
       <column name="definition_fr">progressivement</column>
+      <column name="definition_it">gradualmente</column>
       <column name="synonyms"></column>
       <column name="antonyms">{pay':adv}</column>
       <column name="see_also">{-Ha':v:suff}</column>
@@ -2526,6 +2720,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2537,6 +2732,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2546,6 +2742,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2561,6 +2758,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">há algum tempo atrás, há muito tempo?</column>
       <column name="definition_fi">jonkin aikaa sitten, kauan sitten?</column>
       <column name="definition_fr">il y a quelque temps, il y a longtemps ?</column>
+      <column name="definition_it">un po' di tempo fa, molto tempo fa?</column>
       <column name="synonyms"></column>
       <column name="antonyms">{qen:adv}</column>
       <column name="see_also">{-Ha':v:suff}</column>
@@ -2573,6 +2771,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi">Harkitse ilmauksen {ben law':sen@@ben:n:1, law':v} käyttämistä tämän sijasta.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Considera di usare {ben law':sen@@ben:n:1, law':v}.</column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2584,6 +2783,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2593,6 +2793,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2608,6 +2809,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">mais cedo do que o esperado, inicialmente, a princípio?</column>
       <column name="definition_fi">odotettua aikaisemmin, aluksi, ensin?</column>
       <column name="definition_fr">plus tôt que prévu, au début, au début ?</column>
+      <column name="definition_it">prima del previsto, inizialmente, dapprima?</column>
       <column name="synonyms"></column>
       <column name="antonyms">{tagha':adv}</column>
       <column name="see_also">{-Ha':v:suff}, {wejHa':adv}</column>
@@ -2620,6 +2822,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2631,6 +2834,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2640,6 +2844,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2655,6 +2860,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">exatamente, sério?</column>
       <column name="definition_fi">tarkalleen, aivan</column>
       <column name="definition_fr">exactement, vraiment, tout à fait ?</column>
+      <column name="definition_it">esattamente, davvero, abbastanza?</column>
       <column name="synonyms"></column>
       <column name="antonyms">{tlhoS:adv}</column>
       <column name="see_also">{-Ha':v:suff}</column>
@@ -2667,6 +2873,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2678,6 +2885,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2687,6 +2895,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2702,6 +2911,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">insuficientemente, inadequadamente, muito pouco?</column>
       <column name="definition_fi">puutteellisesti, riittämättömästi, liian vähän?</column>
       <column name="definition_fr">insuffisamment, de façon inadéquate, pas assez ?</column>
+      <column name="definition_it">inadeguatamente, insufficientemente, troppo poco?</column>
       <column name="synonyms"></column>
       <column name="antonyms">{tlhoy:adv}</column>
       <column name="see_also">{-Ha':v:suff}</column>
@@ -2714,6 +2924,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This word does not appear in canon. This entry is here for ease of reference only.</column>
       <column name="components"></column>
       <column name="examples"></column>
@@ -2725,6 +2936,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2734,10 +2946,9 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
-
-    <!-- Section: Phrases from fan clubs, etc. -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">jagh 'Iw vIpoQ.</column>
@@ -2751,6 +2962,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">Eu exijo o sangue do inimigo</column>
       <column name="definition_fi">Vaadin vihollisen verta.</column>
       <column name="definition_fr">J'exige le sang de l'ennemi.</column>
+      <column name="definition_it">Esigo il sangue del nemico.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2763,6 +2975,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This sentence does not appear in canon. It is included here because it is used in some fan ceremonies.</column>
       <column name="components">{jagh:n}, {'Iw:n}, {vI-:v}, {poQ:v}</column>
       <column name="examples"></column>
@@ -2774,6 +2987,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">nentay</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2783,6 +2997,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2798,6 +3013,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">Esta batalha é minha batalha.</column>
       <column name="definition_fi">Tämä taistelu on minun taisteluni.</column>
       <column name="definition_fr">Cette bataille est ma bataille.</column>
+      <column name="definition_it">Questa battaglia è la mia battaglia.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2810,6 +3026,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This sentence does not appear in canon. It is included here because it is used in some fan ceremonies.</column>
       <column name="components">{may':n}, {-wIj:n}, {'oH:n:pro}, {may':n}, {-vam:n}, {-'e':n}</column>
       <column name="examples"></column>
@@ -2821,6 +3038,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">nentay</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2830,6 +3048,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -2845,6 +3064,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">O corpo do inimigo morto está na frente dos meus pés.</column>
       <column name="definition_fi">Kuolleen vihollisen ruumis on jalkojeni edessä.</column>
       <column name="definition_fr">Le corps de l’ennemi mort repose devant mes pieds.</column>
+      <column name="definition_it">Il corpo del nemico morto giace davanti ai miei piedi.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2857,6 +3077,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This sentence does not appear in canon. It is included here because it is used in some fan ceremonies.</column>
       <column name="components">{qam:n}, {-Du':n}, {-wIj:n}, {-Daq:n}, {Hegh:v}, {-pu':v}, {-bogh:v}, {jagh:n}, {tu'lu':v}</column>
       <column name="examples"></column>
@@ -2868,6 +3089,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">nentay</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -2877,10 +3099,9 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
-
-    <!-- Section: Song lyrics -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">HIchop!</column>
@@ -2894,6 +3115,7 @@ This was not explicitly mentioned in the {Saarbrücken qepHom'a' 2021:src} bookl
       <column name="definition_pt">Morde-me! (canção)</column>
       <column name="definition_fi">Suutele minua! (laulu)</column>
       <column name="definition_fr">Mords moi! (chanson)</column>
+      <column name="definition_it">Mordimi! (canzone)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -2983,6 +3205,47 @@ Katso se Jen Usellisin esittämänä, tuottajana Improvised Star Trek: {YouTube 
 
 Osta koko Warrior Woman -albumi: {Google Play -Kauppa:url:https://play.google.com/store/music/album/The_Klingon_Pop_Warrior_Warrior_Woman?Id=Bwiodbf4hmegoplslpyfcjb7woq}</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' un classico del karaoke Klingon.
+
+▶ {HIchop:sen@@HI-:v, chop:v}
+   {rol ghajbogh tIrvo' HIghoS:sen@@rol:n, ghaj:v, -bogh:v, tIr:n, -vo':n, HI-:v, ghoS:v:1}
+   {Hoch ram SuDbogh tI SuD retlhDaq:sen@@Hoch:n, ram:n, SuD:v:1, -bogh:v, tI:n, SuD:v:1, retlh:n, -Daq:n}
+   {DIng, DIng, qammaj tIDIngmoH:sen@@DIng:v, DIng:v, qam:n, -maj:n, tI-:v, DIng:v, -moH:v}
+   {waqvetlh tItuQ 'ej paHvam vItuQ jIH:sen@@waq:n, -vetlh:n, tI-:v, tuQ:v, 'ej:conj, paH:n, -vam:n, vI-:v, tuQ:v, jIH:n:1}
+
+   {HIchop:sen:nolink}
+   {'ej choS chIS bIngDaq HIchop:sen@@'ej:conj, choS:n, chIS:v, bIng:n, -Daq:n, HI-:v, chop:v}
+   {HIDev:sen@@HI-:v, Dev:v}
+   {ravDaq Hov Huv bIngDaq:sen@@rav:n:1, -Daq:n, Hov:n, Huv:v:1, bIng:n, -Daq:n}
+   {jIHvaD ghIt yIpep:sen@@jIH:n:1, -vaD:n, ghIt:n:1, yI-:v, pep:v}
+   {DaH QoQ yIchu':sen@@DaH:adv, QoQ:n, yI-:v, chu':v:3}
+   {'ej mI'jaj wewbogh ghew:sen@@'ej:conj, mI':v, -jaj:v, wew:v, -bogh:v, ghew:n}
+   {bochtaHmo' maS chIS:sen@@boch:v, -taH:v, -mo':v, maS:n, chIS:v}
+   {DaH HIchop:sen@@DaH:adv, HI-:v, chop:v}
+
+   {HIchop:sen:nolink}
+   {Duj puylu'pu'bogh retlhDaq:sen@@Duj:n:1, puy:v, -lu':v, -pu':v, -bogh:v, retlh:n, -Daq:n}
+   {bang bom tIbom:sen@@bang bom:n, tI-:v, bom:v}
+   {jagh Hom tIjaD:sen@@jagh:n, Hom:n:1, tI-:v, jaD:v}
+   {HIchuH:sen@@HI-:v, chuH:v:1}
+   {tIqwIj'e' qa'ang:sen@@tIq:n, -wIj:n, -'e':n, qa-:v, 'ang:v}
+   {He 'angbogh vavlI' pu'jIn tIQ wItlha'}
+
+   {HIchop:sen:nolink}
+   {'ej choS chIS bIngDaq HIchop:sen:nolink}
+   {HIDev:sen:nolink}
+   {ravDaq Hov Huv bIngDaq:sen:nolink}
+   {jIHvaD ghIt yIpep:sen:nolink}
+   {DaH QoQ yIchu':sen:nolink}
+   {'ej mI'jaj wewbogh ghew:sen:nolink}
+   {bochtaHmo' maS chIS:sen:nolink}
+   {DaH HIchop:sen:nolink}
+
+Il testo e' stato tradotto da Robyn Stewart, Chris Lipscombe, Christopher Kidder-Mostrom, Jeremy Cowan, e Ali Kidder-Mostrom del Klingon Christmas Carol.
+
+Guarda un'esecuzione di Jen Usellis, prodotta da Improvised Star Trek: {YouTube video:url:http://youtu.be/v2bjc6U0tjI}
+
+Acquista l'album completo "Warrior Woman": {Google Play store:url:https://play.google.com/store/music/album/The_Klingon_Pop_Warrior_Warrior_Woman?id=Bwiodbf4hmegoplslpyfcjb7woq}</column>
       <column name="hidden_notes">This song is a translation of "Kiss Me" by the band Sixpence None the Richer.</column>
       <column name="components">{HI-:v}, {chop:v}</column>
       <column name="examples"></column>
@@ -2994,6 +3257,7 @@ Osta koko Warrior Woman -albumi: {Google Play -Kauppa:url:https://play.google.co
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3003,6 +3267,7 @@ Osta koko Warrior Woman -albumi: {Google Play -Kauppa:url:https://play.google.co
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3018,6 +3283,7 @@ Osta koko Warrior Woman -albumi: {Google Play -Kauppa:url:https://play.google.co
       <column name="definition_pt">Um Hino Imperial</column>
       <column name="definition_fi">Eläköön keisarikunta (Keisarillinen hymni)</column>
       <column name="definition_fr">Un hymne impérial</column>
+      <column name="definition_it">Un inno imperiale</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{van bom:n}, {Qoy qeylIS puqloD:sen:lyr}</column>
@@ -3076,6 +3342,30 @@ Sanat ovat:
    {vaj taHjaj wo', vaj taHjaj wo', 'u' HeHDaq tlhIngan juHqo'vo':sen:nolink}
    {vaj taHjaj taHjaj taHjaj taHjaj taHjaj tlhIngan wo'!:sen:nolink}</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' l'inno (non ufficiale) del {tlhIngan Hol yejHaD:n}, che e' stato cantato a ogni {qep'a':n:nolink}.
+
+Il testo e' il seguente:
+▶ {taHjaj wo', 'ej taHjaj voDleHma'!:sen:nolink}
+   {wItoy'mo', vaj nuquvmoHjaj ta'!:sen:nolink}
+   {Dun wo'maj, 'ej Qochchugh vay':sen:nolink}
+   {vaj DaSmeymaj bIngDaq chaH DIbeQmoHchu' jay'!:sen:nolink}
+
+   {taHjaj wo', 'ej taHjaj maH!:sen:nolink}
+   {bechjaj jaghma', Heghjaj chaH!:sen:nolink}
+   {wItoy'bej net Sov net Sov!:sen:nolink}
+   {val 'ej may voDleHma' pov!:sen:nolink}
+   {Dun wo'vam, juHmaj, not Dej.:sen:nolink}
+   {Qochchugh vay' vaj Doghqu'bej!:sen:nolink}
+   {DaSmeymaj bIngDaq chaH DIbeQmoHchu' jay'!:sen:nolink}
+
+   {maSopnISbe', matlhutlhnISbe', 'ej maDo'chugh, matlhuHnISbe'.:sen:nolink}
+   {Doch neH wIta'nISbogh 'oH tlhIngan wo''a' HoSghaj toy'ghach'e'.:sen:nolink}
+   {may''a'meyDaq, veS'a'meyDaq, 'ej reH 'ej reH yay'a'meyDaq:sen:nolink}
+   {Qapla' wIchav, 'ej batlh wISuq, 'ej tlhIngan wo' nIvghach wImaq.:sen:nolink}
+   {matoy'rupchu', maSuvlaHchu', maHeghqangchu', 'utchugh 'utmo'.:sen:nolink}
+   {'ach Heghmaj yIpIHQo', ghaytan wa'DIch jagh'e' wIHeghmoHmo'.:sen:nolink}
+   {vaj taHjaj wo', vaj taHjaj wo', 'u' HeHDaq tlhIngan juHqo'vo':sen:nolink}
+   {vaj taHjaj taHjaj taHjaj taHjaj taHjaj tlhIngan wo'!:sen:nolink}</column>
       <column name="hidden_notes">This song was composed by Rich Yampell, a.k.a. {HoD Qanqor:n:name,nolink}. Note that ordinarily, a rank such as {HoD:n} follows the name in Klingon, but {HoD Qanqor:n:name,nolink} comes from a region where one's rank precedes one's name.</column>
       <column name="components">{taH:v:1}, {-jaj:v}, {wo':n}</column>
       <column name="examples"></column>
@@ -3087,6 +3377,7 @@ Sanat ovat:
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3096,6 +3387,7 @@ Sanat ovat:
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3111,6 +3403,7 @@ Sanat ovat:
       <column name="definition_pt">Estações do amor (canção)</column>
       <column name="definition_fi">Seasons of Love (laulu)</column>
       <column name="definition_fr">Saisons d'amour (chanson)</column>
+      <column name="definition_it">Seasons of Love (canzone)</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3157,6 +3450,24 @@ Watch this song performed by Rachel Bloom: {YouTube video:url:http://youtu.be/Y3
 
 Katso tämä kappale Rachel Bloomin esittämänä: {YouTube-video:url:http://youtu.be/Y3Q2HXXRlBM}</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">E' una canzone del musical terrestre "Rent". Il titolo Klingon di questa canzone significa letteralmente "525.600 minuti".
+
+▶ {vaghbIp cha'netlh vaghSaD javvatlh tup,:sen@@vagh:n:1, bIp:n, cha':n, netlh:n, vagh:n:1, SaD:n, jav:n:1, vatlh:n}
+   {lo'laHbogh vaghbIp cha'netlh vaghSaD poHmey,:sen@@lo'laH:v, -bogh:v, vagh:n:1, bIp:n, cha':n, netlh:n, vagh:n:1, SaD:n, poH:n, -mey:n}
+   {vaghbIp cha'netlh vaghSaD javvatlh tup.:sen:nolink}
+   {chay' DIS DajuvlaH?:sen@@chay':ques, DIS:n:2, Da-:v, juv:v, -laH:v}
+
+   {bIjuvmeH pemmey, povmey, ramjepmey, qa'vIn HIvje'mey,:sen@@bI-:v, juv:v, -meH:v, pem:n, -mey:n, pov:n, -mey:n, ramjep:n:1, -mey:n, qa'vIn:n, HIvje':n, -mey:n}
+   {'ujmey, qelI'qammey, naD, QeH ghap Dalo'laH.:sen@@'uj:n, -mey:n, qelI'qam:n, -mey:n, naD:n, QeH:n, ghap:conj, Da-:v, lo':v, -laH:v}
+   {vaghbIp cha'netlh vaghSaD javvatlh tup Dalo'laH.:sen@@vagh:n:1, bIp:n, cha':n, netlh:n, vagh:n:1, SaD:n, jav:n:1, vatlh:n, Da-:v, lo':v, -laH:v}
+   {chay' wa' yIn DIS DajuvlaH?:sen@@chay':ques, wa':n, yIn:n, DIS:n:2, Da-:v, juv:v, -laH:v}
+
+   {parmaq Dalo'laH'a'?:sen@@parmaq:n, Da-:v, lo':v, -laH:v, -'a':v}
+   {parmaq Dalo'laH'a'?:sen:nolink}
+   {parmaq Dalo'laH'a'?:sen:nolink}
+   {bIjuvmeH parmaq yIlo'.:sen@@bI-:v, juv:v, -meH:v, parmaq:n, yI-:v, lo':v}
+
+Guarda questa canzone eseguita da Rachel Bloom: {YouTube video:url:http://youtu.be/Y3Q2HXXRlBM}</column>
       <column name="hidden_notes"></column>
       <column name="components">{vagh:n:1,num}, {bIp:n:num}, {cha':n:num}, {netlh:n:num}, {vagh:n:1,num}, {SaD:n:num}, {jav:n:1,num}, {vatlh:n:num}, {tup:n}</column>
       <column name="examples"></column>
@@ -3168,6 +3479,7 @@ Katso tämä kappale Rachel Bloomin esittämänä: {YouTube-video:url:http://you
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3177,6 +3489,7 @@ Katso tämä kappale Rachel Bloomin esittämänä: {YouTube-video:url:http://you
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3192,6 +3505,7 @@ Katso tämä kappale Rachel Bloomin esittämänä: {YouTube-video:url:http://you
       <column name="definition_pt">A música Tribble</column>
       <column name="definition_fi">Tribble-laulu</column>
       <column name="definition_fr">La chanson du Tribble</column>
+      <column name="definition_it">La canzone del Tribble</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3236,6 +3550,39 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Fu cantata per la prima volta al {qep'a' SochDIch:sen:nolink}.
+
+▶ {ben law' HoD Huj vIqIH.:sen:nolink}
+   {SuvwI' ghaH. Doj 'ej 'IH.:sen:nolink}
+   {vIqotlhbe'. peHar tlhIH.:sen:nolink}
+   {'ach jIHvaD nuq nob? yIH.:sen:nolink}
+
+   {yIH! yIH! reH vImuS jIH.:sen:nolink}
+   {yIH! yIH! va! mumuS bIH.:sen:nolink}
+   {qatlh qaSpu'? qatlh muQIH?:sen:nolink}
+   {maw''a' yaSvam? - jIpIH.:sen:nolink}
+
+   {pay' jach. SajDaj vInIH.:sen:nolink}
+   {taQmo' HoSDo' vIpIH.:sen:nolink}
+   {Do'Ha' jIboH. jIwIH.:sen:nolink}
+   {HIchwIj vIQeq. vIrIH.:sen:nolink}
+
+   {yIH! yIH! reH vImuS jIH.:sen:nolink}
+   {yIH! yIH! va! mumuS bIH.:sen:nolink}
+   {qatlh qaSpu'? qatlh muQIH?:sen:nolink}
+   {maw''a' yaSvam? - jIpIH.:sen:nolink}
+
+   {HeghchoHbe' HoD. 'ach ghIH.:sen:nolink}
+   {Saj 'ay'Du''e', Dat vIH.:sen:nolink}
+   {machqu'. 'ach nIteb QIH.:sen:nolink}
+   {DaH Hegh. jIpaybe' jIH.:sen:nolink}
+
+   {yIH! yIH! va! vImuS jIH.:sen:nolink}
+   {yIH! yIH! reH mumuS bIH.:sen:nolink}
+   {qatlh qaSpu'? qatlh nulIH?:sen:nolink}
+   {ghomHa'DI' 'ay'Du'. - 'IH.:sen:nolink}
+
+Il testo e' di Lawrence Schoen, e la musica che lo accompagna e' di Rich Yampell.</column>
       <column name="hidden_notes"></column>
       <column name="components">{yIH:n}, {bom:n}</column>
       <column name="examples"></column>
@@ -3247,6 +3594,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3256,10 +3604,9 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
-
-    <!-- Section: Other -->
     <table name="mem">
       <column name="_id"></column>
       <column name="entry_name">bangwI' SoH.</column>
@@ -3273,6 +3620,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Você é meu amado (ente pessoas que se amam).</column>
       <column name="definition_fi">Olet kultani.</column>
       <column name="definition_fr">Tu es mon amour (un bien-aimé).</column>
+      <column name="definition_it">Tu sei il mio amore.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">
@@ -3287,6 +3635,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{bang:n}, {-wI':n}, {SoH:n:pro}</column>
       <column name="examples"></column>
@@ -3298,6 +3647,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">I love you.</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3307,6 +3657,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3322,6 +3673,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Aceitei o registro de batalha da tripulação.</column>
       <column name="definition_fi">Olen hyväksynyt miehistön taistelutiedot.</column>
       <column name="definition_fr">J'ai accepté le rapport de bataille de l'équipage.</column>
+      <column name="definition_it">Ho accettato il resoconto di battaglia dell'equipaggio.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{DaH yaS wa'DIch vIgheS.:sen}</column>
@@ -3334,6 +3686,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{beq:n}, {may' ta:n}, {vI-:v}, {laj:v}, {-pu':v}</column>
       <column name="examples"></column>
@@ -3345,6 +3698,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3354,6 +3708,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.184:src}</column>
     </table>
     <table name="mem">
@@ -3369,6 +3724,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Sair livre da cadeia.</column>
       <column name="definition_fi">Poistuttuasi vankilasta et anna yhtäkään sotilasta. (Vapaudu vankilasta ilmaiseksi.)</column>
       <column name="definition_fr">Sortir de prison gratuitement.</column>
+      <column name="definition_it">Esci di prigione gratis.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3381,6 +3737,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{bIghHa':n}, {Da-:v}, {mej:v}, {-DI':v}, {pagh:n:2,num}, {QaS:n:1}, {yI-:v}, {nob:v}</column>
       <column name="examples"></column>
@@ -3392,6 +3749,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3401,6 +3759,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3416,6 +3775,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">frase verbal sem sentido</column>
       <column name="definition_fi">merkityksetön taivutettu verbi</column>
       <column name="definition_fr">phrase verbale dénuée de sens</column>
+      <column name="definition_it">frase verbale senza senso</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{wot:n}, {mojaq:n}, {QaghHommeyHeylIjmo':n}</column>
@@ -3428,6 +3788,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi">Tässä verbissä on yksi pääte kustakin päätetyypistä. Se ei oikeastaan ​​tarkoita mitään.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo è un verbo con uno di ogni tipo di suffisso. Non significa davvero nulla.</column>
       <column name="hidden_notes">The invention of this verbal phrase is attributed to Mark Shoulson.</column>
       <column name="components">{bI-:v}, {Qong:v}, {-'egh:v}, {-qang:v}, {-choH:v}, {-moH:v}, {-laH:v}, {-chu':v}, {-pu':v}, {-neS:v}, {-chugh:v}</column>
       <column name="examples"></column>
@@ -3439,6 +3800,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3448,6 +3810,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3463,6 +3826,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Você é muito bonita.</column>
       <column name="definition_fi">Olet hyvin kaunis.</column>
       <column name="definition_fr">Tu es très belle.</column>
+      <column name="definition_it">Sei molto bella.</column>
       <column name="synonyms">Du bist wunderschön.</column>
       <column name="antonyms"></column>
       <column name="see_also">{bImoHqu'.:sen}</column>
@@ -3475,6 +3839,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This sentence doesn't appear in canon. It is here for symmetry with {bImoHqu'.:sen}</column>
       <column name="components">{bI-:v}, {'IH:v}, {-qu':v}</column>
       <column name="examples"></column>
@@ -3486,6 +3851,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3495,6 +3861,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3510,6 +3877,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Fique com o troco.</column>
       <column name="definition_fi">Pitäkää loput.</column>
       <column name="definition_fr">Gardez la monnaie.</column>
+      <column name="definition_it">Tieni il resto.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3522,6 +3890,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Si potrebbe dire quando si paga un mercante. Se avesse senso, potrebbe anche essere {chuv yI'uch:sen@@chuv:n:2, yI-:v, 'uch:v:1}.[1]</column>
       <column name="hidden_notes"></column>
       <column name="components">{chuv:n:2}, {-mey:n}, {tI-:v}, {'uch:v:1}</column>
       <column name="examples"></column>
@@ -3533,6 +3902,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3542,6 +3912,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2020:src}</column>
     </table>
     <table name="mem">
@@ -3557,6 +3928,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Eu agora tomo meu lugar como primeiro oficial.</column>
       <column name="definition_fi">Otan nyt paikkani yliperämiehenä.</column>
       <column name="definition_fr">Je prends désormais ma place de premier officier.</column>
+      <column name="definition_it">Ora prendo il mio posto come primo ufficiale.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{beq may' ta vIlajpu'.:sen}</column>
@@ -3569,6 +3941,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä tarkoittaa kirjaimellisesti "Otan nyt yliperämiehen tehtävät".</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Significa letteralmente "Ora assumo le responsabilita' di primo ufficiale."</column>
       <column name="hidden_notes"></column>
       <column name="components">{DaH:adv}, {yaS wa'DIch:n}, {vI-:v}, {gheS:v}</column>
       <column name="examples"></column>
@@ -3580,6 +3953,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3589,6 +3963,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.182:src}</column>
     </table>
     <table name="mem">
@@ -3604,6 +3979,7 @@ The lyrics are by Lawrence Schoen, and the accompanying music is by Rich Yampell
       <column name="definition_pt">Onde você mora?</column>
       <column name="definition_fi">Missä asut?</column>
       <column name="definition_fr">Où habites-tu?</column>
+      <column name="definition_it">Dove vivi?</column>
       <column name="synonyms">
 ▶ {nuqDaq 'oH juHlIj'e'?:sen}</column>
       <column name="antonyms"></column>
@@ -3621,6 +3997,9 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it">In Klingon e' un comando piuttosto che una domanda. Significa letteralmente "Identifica il luogo in cui vivi!"[1]
+
+Un modo accettabile di formulare questa richiesta come domanda e' {nuq DaDab?:sen:nolink}[1]</column>
       <column name="hidden_notes"></column>
       <column name="components">{Daq:n:1}, {Da-:v}, {Dab:v}, {-bogh:v}, {yI-:v}, {ngu':v}</column>
       <column name="examples"></column>
@@ -3632,6 +4011,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">address</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3641,6 +4021,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {s.k 1999.07.19:src}</column>
     </table>
     <table name="mem">
@@ -3656,6 +4037,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Dispensado!</column>
       <column name="definition_fi">Poistukaa!</column>
       <column name="definition_fr">Rejeté !</column>
+      <column name="definition_it">Congedato!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{ghomHa':v}</column>
@@ -3668,6 +4050,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">In {DS9 - Sons and Daughters:src}, Worf dismisses a group of crewmen with {yIghomHa'!:sen:nolink} Since he was addressing multiple people, it should have been {peghomHa'!:sen:nolink} Furthermore, since he was addressing subordinates, he should probably have used clipped Klingon, i.e., {ghomHa'!:sen:nolink}</column>
       <column name="components">{ghomHa':v}</column>
       <column name="examples"></column>
@@ -3679,6 +4062,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3688,6 +4072,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {DS9 - Sons and Daughters:src}</column>
     </table>
     <table name="mem">
@@ -3703,6 +4088,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Eu aceito suas vidas em minhas mãos.</column>
       <column name="definition_fi">Hyväksyn elämänne minun käsiini.</column>
       <column name="definition_fr">J'accepte vos vies entre mes mains.</column>
+      <column name="definition_it">Accetto le vostre vite nelle mie mani.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3715,6 +4101,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä on vastaus ilmaukseen {juDev 'ej Dujvam ra'wI' DagheS 'e' vItlhob.:sen}. Sitä seuraa {no' Hol:n} -lause {Delaq Do':excl}.[1]</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Si dice in risposta a {juDev 'ej Dujvam ra'wI' DagheS 'e' vItlhob.:sen} Segue la frase in {no' Hol:n} {Delaq Do':excl}.[1]</column>
       <column name="hidden_notes"></column>
       <column name="components">{ghop:n}, {-Du':n}, {-wIj:n}, {-Daq:n}, {yIn:n}, {-mey:n}, {-raj:n}, {vI-:v}, {laj:v}</column>
       <column name="examples"></column>
@@ -3726,6 +4113,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3735,6 +4123,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.184:src}</column>
     </table>
     <table name="mem">
@@ -3750,6 +4139,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Qual é o seu mês favorito?</column>
       <column name="definition_fi">Mikä on suosikkikuukautesi?</column>
       <column name="definition_fr">Quel est votre mois préféré?</column>
+      <column name="definition_it">Qual è il tuo mese preferito?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3762,6 +4152,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{jar:n}, {Da-:v}, {maS:v}, {-qu':v}, {-bogh:v}, {yI-:v}, {ngu':v}</column>
       <column name="examples"></column>
@@ -3773,6 +4164,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3782,6 +4174,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {msn 1996.12.12:src}</column>
     </table>
     <table name="mem">
@@ -3797,6 +4190,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Peço-lhe para nos liderar como comandante deste navio.</column>
       <column name="definition_fi">Pyydän sinua johtamaan meitä tämän aluksen komentajana.</column>
       <column name="definition_fr">Je vous demande de nous diriger en tant que commandant de ce navire.</column>
+      <column name="definition_it">Ti chiedo di guidarci come comandante di questa nave.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3809,6 +4203,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä tarkoittaa kirjaimellisesti "Pyydän sinua johtamaan meitä ja ottamaan tämän aluksen komentajan tehtävät". Vastaus on {ghopDu'wIjDaq yInmeyraj vIlaj.:sen}[1]</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Significa letteralmente "Richiedo che ci guidi e che assuma i compiti di comandante di questa nave." La risposta e' {ghopDu'wIjDaq yInmeyraj vIlaj.:sen}[1]</column>
       <column name="hidden_notes">{ju-:v}, {Dev:v}, {'ej:conj}, {Duj:n:1}, {ra'wI':n}, {Da-:v}, {gheS:v}, {'e':n}, {vI-:v}, {tlhob:v}</column>
       <column name="components">{ju-:v}, {Dev:v}, {'ej:conj}, {Duj:n:1}, {-vam:n}, {ra'wI':n}, {Da-:v}, {gheS:v}, {'e':n:pro}, {vI-:v}, {tlhob:v}</column>
       <column name="examples"></column>
@@ -3820,6 +4215,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3829,6 +4225,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.184:src}</column>
     </table>
     <table name="mem">
@@ -3844,6 +4241,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Estou me sentindo com sorte.</column>
       <column name="definition_fi">Kokeilen onneani.</column>
       <column name="definition_fr">Je me sens chanceux.</column>
+      <column name="definition_it">Mi sento fortunato.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3856,6 +4254,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä tarkoittaa kirjaimellisesti "Olen valmis ottamaan riskin". Lause viittaa erääseen suosittuun hakukoneeseen, {Googleen:url:http://www.google.com/}.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Significa letteralmente "Sono pronto a correre un rischio." Questa frase e' associata al popolare motore di ricerca {Google:url:http://www.google.com/}.</column>
       <column name="hidden_notes"></column>
       <column name="components">{jI-:v}, {SuD:v:2}, {-rup:v}</column>
       <column name="examples"></column>
@@ -3867,6 +4266,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3876,10 +4276,10 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
-      <!-- The link to {ben:n:1} in the analysis is not a mistake. -->
       <column name="_id"></column>
       <column name="entry_name">loSmaH ben jIboghpu'.</column>
       <column name="part_of_speech">sen:phr</column>
@@ -3892,6 +4292,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Tenho 40 anos de idade.</column>
       <column name="definition_fi">Olen 40-vuotias.</column>
       <column name="definition_fr">J'ai 40 ans.</column>
+      <column name="definition_it">Ho 40 anni.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3904,6 +4305,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{loSmaH:n}, {ben:n:1}, {jI-:v}, {bogh:v}, {-pu':v}</column>
       <column name="examples"></column>
@@ -3915,6 +4317,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3924,6 +4327,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {msn 1996.12.12:src}</column>
     </table>
     <table name="mem">
@@ -3939,6 +4343,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Meu hovercraft está cheio de enguias.</column>
       <column name="definition_fi">Sukkulani on täynnä matoja.</column>
       <column name="definition_fr">Mon aéroglisseur est plein d'anguilles.</column>
+      <column name="definition_it">Il mio hovercraft è pieno di anguille.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3951,6 +4356,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{lupDujHom:n}, {-wIj:n}, {lu-:v}, {buy':v}, {-moH:v}, {ghargh:n}, {-mey:n}</column>
       <column name="examples"></column>
@@ -3962,6 +4368,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -3971,6 +4378,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -3986,6 +4394,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Todo o combustível foi consumido.</column>
       <column name="definition_fi">Kaikki polttoaine on kulutettu.</column>
       <column name="definition_fr">Tout le carburant a été consommé.</column>
+      <column name="definition_it">Tutto il carburante è stato consumato.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -3998,6 +4407,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{nIn:n}, {Hoch:n}, {natlh:v:1}, {-lu':v}, {-pu':v}</column>
       <column name="examples"></column>
@@ -4009,6 +4419,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4018,6 +4429,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.155:src}</column>
     </table>
     <table name="mem">
@@ -4033,6 +4445,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Qual arma você quer?</column>
       <column name="definition_fi">Minkä aseen haluat?</column>
       <column name="definition_fr">Quelle arme veux-tu ?</column>
+      <column name="definition_it">Quale arma vuoi?</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4045,6 +4458,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{nuH:n:1}, {Da-:v}, {neH:v}, {-bogh:v}, {yI-:v}, {ngu':v}</column>
       <column name="examples"></column>
@@ -4056,6 +4470,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4065,6 +4480,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.105:src}</column>
     </table>
     <table name="mem">
@@ -4080,6 +4496,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Eles não acabaram conosco.</column>
       <column name="definition_fi">He eivät ole tuhonneet meitä kokonaan.</column>
       <column name="definition_fr">Ils ne nous ont pas achevés.</column>
+      <column name="definition_it">Non ci hanno finiti.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4092,6 +4509,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{nu-:v}, {Qaw':v}, {-qu':v}, {-be':v}</column>
       <column name="examples"></column>
@@ -4103,6 +4521,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4112,6 +4531,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD p.48:src}</column>
     </table>
     <table name="mem">
@@ -4127,6 +4547,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Um guerreiro Klingon nunca se rende.</column>
       <column name="definition_fi">Klingonisoturi ei koskaan antaudu.</column>
       <column name="definition_fr">Un guerrier Klingon ne se rend jamais.</column>
+      <column name="definition_it">Un guerriero Klingon non si arrende mai.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4139,6 +4560,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä tarkoittaa kirjaimellisesti "Klingonisoturi antautuu nolla kertaa".</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Significa letteralmente "Un guerriero Klingon si arrende zero volte".</column>
       <column name="hidden_notes"></column>
       <column name="components">{paghlogh:adv}, {jegh:v}, {tlhIngan:n}, {SuvwI':n}</column>
       <column name="examples"></column>
@@ -4150,6 +4572,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4159,6 +4582,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {KGT p.178:src}</column>
     </table>
     <table name="mem">
@@ -4174,6 +4598,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Você é meu amor (companheiro romântico).</column>
       <column name="definition_fi">Olet rakkaani.</column>
       <column name="definition_fr">Tu es mon amour (compagnon romantique).</column>
+      <column name="definition_it">Tu sei il mio amore (compagno/a romantico/a).</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">
@@ -4188,6 +4613,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{parmaqqay:n}, {-wI':n}, {SoH:n:pro}</column>
       <column name="examples"></column>
@@ -4199,6 +4625,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">I love you.</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4208,6 +4635,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -4223,6 +4651,7 @@ An acceptable way to phrase this demand as a question is {nuq DaDab?:sen:nolink}
       <column name="definition_pt">Eu te amo.</column>
       <column name="definition_fi">Rakastan sinua.</column>
       <column name="definition_fr">Je t'aime.</column>
+      <column name="definition_it">Ti amo.</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">
@@ -4243,6 +4672,9 @@ Contrary to some unreliable sources, the phrase "Urkuk lu Stalga" does not mean 
 
 Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan sinua, vauva" klingoniksi. Itse asiassa se ei ole klingonia ollenkaan. Rakkaan kutsuminen vauvaksi (katso {ghu:n}) ei myöskään ole hyvää klingonia.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Il verbo {muSHa':v} non indica necessariamente amore romantico, per cui vedi il sostantivo {parmaq:n}.
+
+Contrariamente ad alcune fonti non attendibili, la frase "Urkuk lu Stalga" non significa "ti amo, bebe'" in Klingon. Anzi, non e' Klingon per nulla. Chiamare qualcuno bebe' (vedi {ghu:n}) non e' considerato un segno di affetto in Klingon.</column>
       <column name="hidden_notes"></column>
       <column name="components">{qa-:v}, {muSHa':v}</column>
       <column name="examples"></column>
@@ -4254,6 +4686,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags">Urkuk lu Stalga</column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4263,6 +4696,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -4278,6 +4712,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="definition_pt">Feliz Aniversário!</column>
       <column name="definition_fi">Hyvää syntymäpäivää!</column>
       <column name="definition_fr">Joyeux anniversaire!</column>
+      <column name="definition_it">Buon compleanno!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4290,6 +4725,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä tarkoittaa kirjaimellisesti "Toivon, että nautit syntymäpäivästäsi". Jos haluat toivottaa hyvää syntymäpäivää useille henkilöille, sano {qoSraj botIvjaj!}</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Significa letteralmente "che tu possa goderti il tuo compleanno!" Per augurare buon compleanno a piu' persone, dire {qoSraj botIvjaj!}</column>
       <column name="hidden_notes"></column>
       <column name="components">{qoS:n}, {-lIj:n}, {Da-:v}, {tIv:v}, {-jaj:v}</column>
       <column name="examples"></column>
@@ -4301,6 +4737,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4310,6 +4747,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>
     <table name="mem">
@@ -4325,6 +4763,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="definition_pt">devido a seus aparentes erros menores</column>
       <column name="definition_fi">ilmeisten pienten virheidesi vuoksi</column>
       <column name="definition_fr">en raison de vos erreurs mineures apparentes</column>
+      <column name="definition_it">a causa dei tuoi apparenti piccoli errori</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also">{DIp:n}, {mojaq:n}, {bIQong'eghqangchoHmoHlaHchu'pu'neSchugh:v}</column>
@@ -4337,6 +4776,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="notes_pt"></column>
       <column name="notes_fi">Tämä on {TKD:src}:ssä esimerkki substantiivista, jolla on kaikki viisi mahdollista liitettä.</column>
       <column name="notes_fr"></column>
+      <column name="notes_it">Questo è usato in {TKD:src} come esempio di un sostantivo con tutti i cinque tipi di suffisso.</column>
       <column name="hidden_notes"></column>
       <column name="components">{Qagh:n}, {-Hom:n}, {-mey:n}, {-Hey:n}, {-lIj:n}, {-mo':n}</column>
       <column name="examples"></column>
@@ -4348,6 +4788,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4357,6 +4798,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {TKD p.29:src}</column>
     </table>
     <table name="mem">
@@ -4372,6 +4814,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="definition_pt">meu irmão de 10 anos</column>
       <column name="definition_fi">10-vuotias veljeni</column>
       <column name="definition_fr">mon frère de 10 ans</column>
+      <column name="definition_it">mio fratello di 10 anni</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4384,6 +4827,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes"></column>
       <column name="components">{wa'maH:n:num}, {ben:n:2}, {loDnI':n}, {-wI':n}</column>
       <column name="examples"></column>
@@ -4395,6 +4839,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4404,6 +4849,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source">[1] {Saarbrücken qepHom'a' 2015:src}</column>
     </table>
     <table name="mem">
@@ -4419,6 +4865,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="definition_pt">Não seja bobo!</column>
       <column name="definition_fi">Älä ole typerä!</column>
       <column name="definition_fr">Ne soyez pas stupide !</column>
+      <column name="definition_it">Non essere sciocco!</column>
       <column name="synonyms"></column>
       <column name="antonyms"></column>
       <column name="see_also"></column>
@@ -4431,6 +4878,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="notes_pt"></column>
       <column name="notes_fi"></column>
       <column name="notes_fr"></column>
+      <column name="notes_it"></column>
       <column name="hidden_notes">This is one of the example Klingon phrases on the KLI web site.</column>
       <column name="components">{yI-:v}, {Dogh:v}, {-Qo':v}</column>
       <column name="examples"></column>
@@ -4442,6 +4890,7 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="examples_pt"></column>
       <column name="examples_fi"></column>
       <column name="examples_fr"></column>
+      <column name="examples_it"></column>
       <column name="search_tags"></column>
       <column name="search_tags_de"></column>
       <column name="search_tags_fa"></column>
@@ -4451,5 +4900,6 @@ Toisin kuin jotkut väittävät, lause "Urkuk lu Stalga" ei tarkoita "rakastan s
       <column name="search_tags_pt"></column>
       <column name="search_tags_fi"></column>
       <column name="search_tags_fr"></column>
+      <column name="search_tags_it"></column>
       <column name="source"></column>
     </table>

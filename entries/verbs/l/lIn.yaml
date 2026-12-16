@@ -9,15 +9,10 @@ entries:
   section: main
   definition: share
   see_also: '{bon:v}, {lInchuq:sen}'
-  notes: 'When {A:sen:nolink} and {B:sen:nolink} share {C:sen:nolink} with each other,
-    the construction is {C lulIn A B je:sen:nolink} (or {C lIn A B je:sen:nolink}
-    if {C:sen:nolink} is plural). In this case, the speaker is non-committal about
-    whether {A:sen:nolink} or {B:sen:nolink} is the one who decided to do the sharing
-    with the other.[1]
+  notes: 'When {A:sen:nolink} and {B:sen:nolink} share {C:sen:nolink} with each other, the construction is {C lulIn A B je:sen:nolink} (or {C lIn A B je:sen:nolink} if {C:sen:nolink} is plural). In this case, the speaker is non-committal about whether {A:sen:nolink} or {B:sen:nolink} is the one who decided to do the sharing with the other.[1]
 
 
-    When a computer (or computer system) is online, it''s said to be "sharing". See
-    {lIn:v:2}.'
+    When a computer (or computer system) is online, it''s said to be "sharing". See {lIn:v:2}.'
   sources:
     raw: '[1] {Saarbrücken qepHom''a'' 2016:src}'
     citations:
@@ -38,16 +33,18 @@ entries:
       definition: compartilhar
     fi:
       definition: jakaa (keskenään)
-      notes: 'Kun {A:sen:nolink} ja {B:sen:nolink} jakavat {C:sen:nolink}:n keskenään,
-        rakenne on {C lulIn A B je:sen:nolink} (tai {C lIn A B je:sen:nolink}, jos
-        {C:sen:nolink} on monikko). Puhuja ei ota kantaa siihen, jakaako {A:sen:nolink}
-        {B:sen:nolink}:lle vai toisin päin.
+      notes: 'Kun {A:sen:nolink} ja {B:sen:nolink} jakavat {C:sen:nolink}:n keskenään, rakenne on {C lulIn A B je:sen:nolink} (tai {C lIn A B je:sen:nolink}, jos {C:sen:nolink} on monikko). Puhuja ei ota kantaa siihen, jakaako {A:sen:nolink} {B:sen:nolink}:lle vai toisin päin.
 
 
-        Kun tietokone (tai tietokonejärjestelmä) on verkossa, sanotaan että se "jakaa".
-        Katso {lIn:v:2}.[1]'
+        Kun tietokone (tai tietokonejärjestelmä) on verkossa, sanotaan että se "jakaa". Katso {lIn:v:2}.[1]'
     fr:
       definition: partager
+    it:
+      definition: condividere
+      notes: 'Quando {A:sen:nolink} e {B:sen:nolink} condividono {C:sen:nolink} tra loro, la costruzione e'' {C lulIn A B je:sen:nolink} (o {C lIn A B je:sen:nolink} se {C:sen:nolink} e'' plurale). In questo caso, chi parla non si pronuncia su se {A:sen:nolink} o {B:sen:nolink} sia chi ha deciso di condividere con l''altro.[1]
+
+
+        Quando un computer (o sistema informatico) e'' online, si dice che "condivide". Vedi {lIn:v:2}.'
 - entry_name: lIn
   slug: lIn_v_2
   part_of_speech: v:2,t_c
@@ -58,13 +55,11 @@ entries:
   section: main
   definition: go online (connect to computer network)
   antonyms: '{lInHa'':v}'
-  notes: This is just the application of {lIn:v:1} to a computer networking context.
-    Klingons think of a computer (or computer system) which is online as "sharing".
+  notes: This is just the application of {lIn:v:1} to a computer networking context. Klingons think of a computer (or computer system) which is online as "sharing".
   hidden_notes: 'On"lin"e.
 
 
-    The definition was not given. It''s just explained that going online would use
-    the verb {lIn:v:2,nolink}.'
+    The definition was not given. It''s just explained that going online would use the verb {lIn:v:2,nolink}.'
   sources:
     raw: '[1] {KLI mailing list 2018.02.25:src}'
     citations:
@@ -87,3 +82,6 @@ entries:
       definition: muodostaa yhteys tietoverkkoon, siirtyä online-tilaan
     fr:
       definition: aller en ligne (se connecter au réseau informatique)
+    it:
+      definition: andare online (connettersi alla rete informatica)
+      notes: E' semplicemente l'applicazione di {lIn:v:1} a un contesto di rete informatica. I Klingon pensano a un computer (o sistema informatico) online come "che condivide".

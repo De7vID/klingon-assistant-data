@@ -7,11 +7,8 @@ entry:
   status: canonical
   section: main
   definition: Show me your face!
-  notes: This command is used to challenge someone to a duel. It is often shortened
-    to {HI'ang!:sen:nolink} See {Hay':v} for more details.
-  hidden_notes: The Klingon version of this sentence has no punctuation as printed
-    on {KGT p.68:src}, but the English one has an exclamation mark. The exclamation
-    mark has been added for consistency.
+  notes: This command is used to challenge someone to a duel. It is often shortened to {HI'ang!:sen:nolink} See {Hay':v} for more details.
+  hidden_notes: The Klingon version of this sentence has no punctuation as printed on {KGT p.68:src}, but the English one has an exclamation mark. The exclamation mark has been added for consistency.
   components: '{qab:n}, {-lIj:n}, {HI-:v}, {''ang:v}'
   sources:
     raw: '[1] {KGT p.68:src}'
@@ -35,3 +32,6 @@ entry:
       definition: Näytä kasvosi minulle!
     fr:
       definition: Montre moi ton visage!
+    it:
+      definition: Mostrami il tuo volto!
+      notes: Questo comando si usa per sfidare qualcuno a duello. Spesso si abbrevia in {HI'ang!:sen:nolink} Vedi {Hay':v} per maggiori dettagli.
